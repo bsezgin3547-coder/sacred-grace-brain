@@ -27,6 +27,7 @@ Tasarım hedefleri ve sayılar uygulama kanıtı sayılmaz. 0.21 sürümündeki 
 - [[17-Etkiler|17 · Elitler, durum etkileri ve dirençler]]
 - [[18-Ekipman|18 · Ekipman, setler ve lanetli takılar]]
 - [[19-Iksirler|19 · İksirler ve simya]]
+- [[20-Vurus|20 · Savaş hissi ve tepkiler]]
 - [[Guc|Güç ve gelişim]]
 - [[Savas|Savaş]]
 - [[Emanetler|Kutsal güçler]]

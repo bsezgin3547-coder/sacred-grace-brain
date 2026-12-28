@@ -2,7 +2,7 @@
 
 [[Dizin]] · Karar defteri 0.21 / satır 310–326
 
-Normal saldırı uzakta kutsal kılıç fırlatır, yakında kısa balta oluşturur. Basılı tutunca zincir otomatik sürer. Yakın dövüşte ilk üç vuruş kısa baltayla, dördüncü vuruş tepeden inen büyük alan etkili tokmakla yapılır. Dash saldırı animasyonunu iptal edebilir. Blok var. Özel kalkanla zamanında karşılayarak büyü yansıtma var. Sis ve savaşamayan aldatıcı klonlar planlanıyor.
+Normal saldırı uzakta kutsal kılıç fırlatır, yakında kısa balta oluşturur. Basılı tutunca zincir otomatik sürer. Yakın dövüşte ilk üç vuruş kısa baltayla, dördüncü vuruş tepeden inen büyük alan etkili tokmakla yapılır. Dash normal saldırıyı iptal edebilir. Ağır saldırı ve ulti istisnaları için [[20-Vurus]]. Blok var. Özel kalkanla zamanında karşılayarak büyü yansıtma var. Sis ve savaşamayan aldatıcı klonlar planlanıyor.
 
 | Kaynak | İşlev |
 |---|---|

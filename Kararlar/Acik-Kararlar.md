@@ -26,3 +26,5 @@
 - [ ] [[17-Etkiler]] için Arınma maliyeti, etki birikimi ve karma hasar oranları. İleri oyun alev tercihi ertelendi.
 
 - [ ] [[19-Iksirler]] bekleme süresi grupları, yoldaş limiti ve kullanım eşiği, tarifler ve üretim noktaları.
+
+- [ ] [[20-Vurus]] için ceset görüntüsü ve sade model karşılaştırması, kalıcılık, duraksama süreleri ve iptal pencereleri.
