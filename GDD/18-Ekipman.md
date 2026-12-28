@@ -31,7 +31,9 @@ Bazı özel takılar tek başına çalışır. Bu lanetli takılar avantajla bir
 ## Zırh soketleri ve taşlar
 Soket, zırh üzerindeki mücevher yuvasıdır. Hem savunma hem yetenek etkisi veren mücevher türleri bulunur. Bunlar özellik yenileme taşlarından ayrıdır.
 
-**Öneri · onay bekliyor.** Zırh boş soketlerle de kendi temel savunmasını ve rastgele özelliklerini verir. Mücevher yalnız takılı olduğu sürece ek etki sağlar. Söküldüğünde envantere döner ve başka bir zırhta kullanılabilir. Söküp takmak özellik yenileme hakkı harcamaz. Aynı kalitedeki üç mücevher birleştirildiğinde üçü tüketilir ve bir üst kalitede rastgele bir mücevher elde edilir. Başarısızlık yoktur. Sökme maliyeti açık.
+**Karar.** Zırh boş soketlerle de kendi temel savunmasını ve rastgele özelliklerini verir. Mücevher yalnız takılı olduğu sürece ek etki sağlar.
+
+**Öneri · onay bekliyor.** Mücevher söküldüğünde envantere döner ve başka bir zırhta kullanılabilir. Söküp takmak özellik yenileme hakkı harcamaz. Aynı kalitedeki üç mücevher birleştirildiğinde üçü tüketilir ve bir üst kalitede rastgele bir mücevher elde edilir. Başarısızlık yoktur. Sökme maliyeti açık.
 
 ## Rastgele özellik yenileme
 Zırhın rastgele özellikleri için parça başına iki normal değişim hakkı vardır. Sonuç geri alınamaz. Sınırdan sonra her özel taş bir ek deneme sağlar ve tüketilir. Bir kayıt boyunca toplam yedi özel taş bulunabilir. Bu sınır tüm eşyalar için ortaktır. Set kimliği ve lanet mekaniği rastgele özelliklerden ayrıdır.

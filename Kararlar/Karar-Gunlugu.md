@@ -16,3 +16,5 @@ Yeni kayıt biçimi — tarih · karar / öneri / ertelendi · hangi kararın de
 - 2026-12-29 · [[17-Etkiler]] susturmada yalnız koşu, Marcus’ta Holy ağırlığı. [[18-Ekipman]] seviyesiz eşyalar, zırh soketleri, setler, lanetli çark ve sınırlı özellik yenileme.
 
 - 2026-12-29 · [[18-Ekipman]] bileklik yalnız verilen hasarı değiştirir. Çarklar toplanır. Savaşta ekipman değişimi kilitli. Kayıt başına yedi ek yenileme taşı var. Mücevher taslağı ayrı tutuldu.
+
+- 2026-12-29 · [[18-Ekipman]] Zırhın temel savunması ve rastgele özellikleri boş soketlerle de aktiftir. Mücevherler ek etki sağlar.
