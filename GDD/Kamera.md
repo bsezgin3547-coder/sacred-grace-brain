@@ -2,7 +2,7 @@
 
 [[Dizin]] · Karar defteri 0.21 / satır 204–213
 
-**Kamera.** İzometrik bakış açısı sabittir. Oyuncu kamerayı döndüremez. Fare tekerleğiyle sınırlı yakınlaştırma ve uzaklaştırma yapılır. Boss arenasında kamera hafifçe geri çekilir. Görüşü kapatan nesneler otomatik olarak saydamlaşır. Kamera sarsıntısı ayarlanabilir.
+**Kamera.** Normal oynanışta izometrik bakış açısı sabittir. Konuşma ve dükkânda kamera karşıdaki NPC’yi net gösteren üçüncü şahıs yakın planına geçer. [[22-Kesif]] Oyuncu kamerayı döndüremez. Fare tekerleğiyle sınırlı yakınlaştırma ve uzaklaştırma yapılır. Boss arenasında kamera hafifçe geri çekilir. Görüşü kapatan nesneler otomatik olarak saydamlaşır. Kamera sarsıntısı ayarlanabilir.
 
 **Hareket ve nişan.** WASD, fareyle hareket ve oyun kolu desteklenir. Fareyle nişan imleç yönünü izler. Yakın hedefe hafif otomatik yönelme, hedef kilidi ve bossa kilitlenme isteğe bağlıdır. Marcus hareket ederken saldırabilir. Darbenin ağırlığını hissettirmek için saldırı sırasında hareket hızı çok az düşer. İksirlerin ayrı hızlı kullanım tuşları vardır.
 

@@ -2,7 +2,7 @@
 
 [[Dizin]] · Karar defteri 0.21 / satır 89–102
 
-**Kadro ve kayıplar.** İlk denemede Marcus’un emrinde yaklaşık 20 sıradan iblis askeri düşünülüyor. Yeni askerler zindan tamamlandığında kadroya katılır. Aynı zindanda hemen kullanılamazlar. Satın alma ve başka bir orduyu topluca ele geçirme yok. Belirli bir iblisin askerlerini kazanmak için özel hikâye görevleri olabilir. Sıradan askerlerin kaybı kalıcıdır.
+**Kadro ve kayıplar.** İlk denemede Marcus’un emrinde yaklaşık 20 sıradan iblis askeri düşünülüyor. Yeni askerler zindan tamamlandığında kadroya katılır. Aynı zindanda hemen kullanılamazlar. İblis askeri satın alma ve başka bir orduyu topluca ele geçirme yok. Belirli bir iblisin askerlerini kazanmak için özel hikâye görevleri olabilir. Sıradan askerlerin kaybı kalıcıdır.
 
 **Sahaya çıkış.** Tam ordu yalnız özel büyük savaşlara katılır. Bazı zindanlarda küçük bir birliğe izin verilmesi düşünülüyor. Girişte asker sınırı gösterilir. Oyuncu tür ve sayı seçer. Örnek sınırlar 5 veya 20 askerdir. Oyuncu seçtiği birlikle içeri girebilir veya önden gidip daha sonra maskeyle işaret verebilir. Askerlerin fiziksel geliş yolu henüz açık.
 
@@ -16,3 +16,5 @@ Lider ortak hedef ve taktik kararı verir. Üyeler hareketlerini ve saldırılar
 
 
 [[Dusman]] · [[Yetenek]]
+
+Bölgesel insan alımı ve orduya katılma seçeneği [[22-Kesif]] içinde.

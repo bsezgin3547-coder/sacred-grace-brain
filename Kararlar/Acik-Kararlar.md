@@ -30,3 +30,5 @@
 - [ ] [[20-Vurus]] için ceset görüntüsü ve sade model karşılaştırması, kalıcılık, duraksama süreleri ve iptal pencereleri.
 
 - [ ] [[21-Gorevler]] görev NPC’si ölümü, suç ve itibar sonuçları, süreli görev saatleri ve demo kapsamı.
+
+- [ ] [[22-Kesif]] telekinezi kilidi, grup sahnelerinde kamera ve Jean’in olası katılımı. Suç ve muhafız sistemi ertelendi.

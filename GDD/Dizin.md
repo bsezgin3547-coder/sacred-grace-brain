@@ -29,6 +29,7 @@ Tasarım hedefleri ve sayılar uygulama kanıtı sayılmaz. 0.21 sürümündeki 
 - [[19-Iksirler|19 · İksirler ve simya]]
 - [[20-Vurus|20 · Savaş hissi ve tepkiler]]
 - [[21-Gorevler|21 · Görevler, NPC etkileşimleri ve itibar]]
+- [[22-Kesif|22 · Dünya etkileşimleri ve keşif]]
 - [[Guc|Güç ve gelişim]]
 - [[Savas|Savaş]]
 - [[Emanetler|Kutsal güçler]]

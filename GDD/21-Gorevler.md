@@ -20,6 +20,6 @@ Kurtarılan köyler gelişebilir, öldürülen NPC’ler ölü kalır, savaşlar
 
 ## Açık kararlar
 - Görev için gerekli bir NPC ölürse bilginin veya eşyanın aktarımı.
-- Suçların fark edilmesi, sonuçları ve itibarın yayılma sınırları.
+- Suç ve muhafız sistemi ertelendi. İtibarın yayılma sınırları açık. [[22-Kesif]]
 - Süreli görevlerde oyun saatini ilerleten eylemler ve sayaç başlangıcı.
 - Demo için seçilecek etkileşimler. Bu bölüm tam oyun hedeflerini kaydeder.
