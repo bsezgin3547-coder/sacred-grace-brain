@@ -22,6 +22,8 @@ Tasarım hedefleri ve sayılar uygulama kanıtı sayılmaz. 0.21 sürümündeki 
 - [[Kapi-Savasi|13 · Kapı Savaşı ve Miranda’nın planı]]
 - [[Taraflar|14 · Tarafların hedefleri]]
 - [[Kopus|14.1 · Saldırı, anlaşma ve kopuş]]
+- [[15-Rota|15 · Açılış ve ilk rota]]
+- [[16-Farm|16 · Tekrarlanabilir bölgeler ve ödüller]]
 - [[Guc|Güç ve gelişim]]
 - [[Savas|Savaş]]
 - [[Emanetler|Kutsal güçler]]

@@ -1,15 +1,13 @@
-# 15 · İlk oynanabilir bölüm ve rota
-> Şef önerisi. Başlık ve kapsam henüz onaylanmadı.
+# 15 · Açılış ve ilk rota
+[[Kopus]] · [[Dunya]] · [[Kamp]] · [[16-Farm]]
 
-[[Kopus]] · [[Dunya]] · [[Kamp]] · [[Acik-Kararlar]]
+## 29 Aralık · Açılış kararları
+- Saldırıdan önce Marcus’un günlük yaşamında kısa bir oynanabilir bölüm var.
+- Kiliseye saldırılır. Peder ölür. Marcus saldırganların bir kısmını öldürür. Miranda hemen uzaklaşmaları gerektiğini söyler. Marcus ve Miranda, Grim’in sürdüğü arabayla kaçar.
+- Karşılaşmanın bitişi için bütün düşmanları öldürme şartı koyma. Kaçışı başlatan kesin tetikleyici açık.
 
-Açılışta kilise saldırısı, pederin ölümü ve Marcus’un kolunun açığa çıkışı merkezde. Uzun vadeli omurga için [[Kapi-Savasi]] sayfasına bak.
+## Hikâye sohbetine devir
+İlk hedef için geçici not “birinin mezarında”. Mezarın sahibi, neyin orada olduğu ve Daybringer bağlantısı kesinleşmedi. İlk durak, diyaloglar, yoldaş sıralaması, arc sayısı ve ayrıntılı harita sonraya bırakıldı.
 
-## Sırayla kararlaştır
-1. Kontrol yemek sırasında mı, saldırı sırasında mı başlıyor? İlk oynanabilir eylem ne?
-2. Kiliseden kimlerle ve nasıl kaçılıyor? Grim ve araba ne zaman devreye giriyor?
-3. İlk güvenli durak neresi? İlk han ya da kamp ne öğretiyor?
-4. Daybringer’a götüren ilk ipucu kimden geliyor?
-5. Demo hangi olayda kesiliyor? Hangi mekanikler o ana kadar oynanabilir olmalı?
-
-Karmaşık dünya haritası ayrı çalışma olarak tutulacak. Eski bölüm sırasını otomatik devralma.
+## Demo öncesi
+Öncelik sistem kararları. Demo bitiş noktası ve tam içerik listesi açık. [[16-Farm]] ile devam et.

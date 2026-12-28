@@ -10,3 +10,6 @@
 
 
 [[Modeller]] · [[Kamp]]
+
+## Bölge çeşitliliği · 29 Aralık
+Karanlık atmosfer korunurken yüksek fantastik bölgeler genişletilecek. İblis ve vampirlerin yanında kendine özgü görünümleri ve savaş biçimleri olan farklı canlı toplulukları bulunacak. Paylaşılan sisli bataklık görselindeki bitki örtüsü arasında seçilen sıra dışı savaşçı silüetleri görsel referans. Belirli bir tür veya bölge henüz seçilmedi. [[16-Farm]]

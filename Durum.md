@@ -1,17 +1,17 @@
 # Sacred Grace · Durum
 [[Basla]] · [[Dizin]] · [[Acik-Kararlar]] · [[15-Rota]]
 
-**28 Aralık 2026 · İlk devir**  
+**29 Aralık 2026 · GDD güncellemesi**  
 Altyapı ve demo hazırlığı. Oynanabilir demo kapsamı henüz kilitlenmedi. Taşınan eski işler yeni görev istatistiğine dahil edilmedi.
 
 | Sorumlu | Son bilinen durum |
 |---|---|
-| [[Rol-sef|Şef GPT]] | 14.1 kayıtlı. 15 için Proje sahibinin yanıtı bekleniyor. |
+| [[Rol-sef|Şef GPT]] | [[15-Rota]] açılışı kayıtlı. [[16-Farm]] sistem kararları açık. |
 | [[Rol-level|Bölge tasarımı]] | İlk rota ve demo sınırı açık. |
 | [[Rol-karakter|Karakter tasarımı]] | Beklemede. MakeHuman temel modeli MPFB2 verileriyle çalışıyor. Önce mevcut yüz ve cilt çalışmasının raporunu bekle. CharMorph ve yükleme optimizasyonu henüz atanmadı. |
 | [[Rol-dusman|Boss ve mob]] | Tasarım notları var. Demo düşman listesi onaylanmadı. |
 | [[Rol-vfx|VFX]] | Beklemede. Tek ve yüzen kılıçlar prototip. Balta, tokmak, el ve kanatlar için yeni iş başlatma. |
-| [[Rol-hikaye|Hikâye]] | 14.1 son kayıt. Yeni rota açık. |
+| [[Rol-hikaye|Hikâye]] | [[15-Rota]] sonrası ayrıntılar ertelendi. |
 | [[Rol-motor|Motor]] | Prototip mevcut. Yeni kapsam atanmamış. |
 | [[Rol-arge|Ar-Ge]] | Atama yok. Gemini veya erişimi olan başka bir sohbet üstlenebilir. |
 | [[Rol-codex|Codex]] | Atama yok. Motorla aynı dosyada eş zamanlı çalışma planlama. |
