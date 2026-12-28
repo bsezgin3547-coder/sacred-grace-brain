@@ -25,3 +25,5 @@
 Unique kademesi yok. Bölgesel eşyaların kendine has etkileri olabilir. Aynı takının farklı kopyaları farklı rastgele özellikler taşıyabilir. Özellik sayıları ve aralıkları henüz belirlenmedi. Daybringer gibi hikâye emanetleri standart rastgele ganimet havuzunun dışında kalır.
 
 [[16-Farm]] · [[Kamp]] · [[Iliskiler]]
+
+Yuva düzeni, setler, seviyesiz ekipman ve özellik yenileme için [[18-Ekipman]].

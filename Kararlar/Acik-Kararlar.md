@@ -13,14 +13,14 @@
 - [ ] Finalde temel S veya SS. Tam güçlerinde X sayılan sekiz varlık var. 20 bin yaşındaki Corvinus ve kız kardeşi ilk vampirler. Azahel tacıyla en güçlü, taçsız en fazla SS, Lilith eşi. Diğer dördü kutsal yaratıklar. İsimleri ve hiyerarşiyi doğrula.
 - [ ] Güç puanı formülü, eşikler, kanat bonusları, maskenin hangi rütbeyi kullandığı, tam komboya ultinin dahil olup olmadığı.
 - [ ] Yaklaşık yedi aktif yetenek, normal saldırı maliyetinin miktarı, genel parry, Üçüncü Göz prototipi ve denge.
-- [ ] Ekipman slot sayıları, eski bölgelere dönüş ve araba geliştirmelerinin zamanı.
+- [ ] Eski bölgelere dönüş ve araba geliştirmelerinin zamanı.
 - [ ] Eski ilişki özetinden hangi karakter yolları taşınacak? Miranda’nın kontrolü bazı seçenekleri kilitleyebilir mi? Demeter ayrılabilir mi?
 - [ ] F1–F4 dağılımı için öneri sırasıyla burada dur, beni koru, şuraya saldır, serbest savaş. Geliştirici paneli F2’den taşınacak. Yeni tuş önerisi F8.
 - [ ] Gider tutarları, diğer maaşlı yoldaşlar, parasız kalmanın sonuçları, araba kapasitesi ve zorunlu han gecelerinin koşullarını belirle.
-- [ ] Eşya geliştirme, mücevherler, büyüleme, özellik yenileme ve parçalama ertelendi.
+- [ ] [[18-Ekipman]] taş tarifleri, yenileme sınırları, lanet çarkı süreleri, sonuçlar ve 7 parça etkisi açık. Parçalama ve büyüleme ertelendi.
 - [ ] Yakınlaştırma sınırlarını ve saldırırken hareket hızındaki küçük düşüşü oynayarak ayarla. İksir kısayollarını belirle.
 
 
 [[Iblisler]]
 
-- [ ] [[17-Etkiler]] için susturma istisnaları, Arınma maliyeti, etki birikimi ve karma hasar oranları. İleri oyun alev tercihi ertelendi.
+- [ ] [[17-Etkiler]] için Arınma maliyeti, etki birikimi ve karma hasar oranları. İleri oyun alev tercihi ertelendi.

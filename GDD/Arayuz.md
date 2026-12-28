@@ -12,3 +12,5 @@
 
 
 [[Denge]] · [[Ses]]
+
+[[18-Ekipman]] lanetli bilekliğinin yazısız çarkı yalnızca savaşta dönüş anında sol altta görünür. Üç parçada iki çark gösterilir.

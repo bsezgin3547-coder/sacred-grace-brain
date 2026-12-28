@@ -12,3 +12,5 @@
 - 2026-12-29 · [[17-Etkiler]] elit çeşitliliği, arınma, karma hasar, telekinezi direnci, çevre ve yaratık bilgisi kaydedildi.
 
 Yeni kayıt biçimi — tarih · karar / öneri / ertelendi · hangi kararın değiştiği · ilgili not bağlantısı · varsa görev kimliği.
+
+- 2026-12-29 · [[17-Etkiler]] susturmada yalnız koşu, Marcus’ta Holy ağırlığı. [[18-Ekipman]] seviyesiz eşyalar, zırh soketleri, setler, lanetli çark ve sınırlı özellik yenileme.
