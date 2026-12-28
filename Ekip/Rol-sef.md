@@ -7,9 +7,9 @@
 
 **Gerektiğinde başvur** — [[Durum]] · [[Dizin]] · [[Acik-Kararlar]]
 
-**Devir** — 14.1 kayıtlı. 15 için Proje sahibinin yanıtı bekleniyor.
+**Devir** — [[25-Devir]] ve [[24-Demo]] güncel. Arenanın kapsamı onaylandı. Henüz görev atanmadı.
 
 ## Çalışma kaydı
-Son güncelleme 2026-12-28. Aktif işte görev, dal, son adım, engel ve sıradaki adımı burada tut. Rapor beklerken aynı görevi yeniden başlatma.
+Son güncelleme 2026-12-29. Aktif işte görev, dal, son adım, engel ve sıradaki adımı burada tut. Rapor beklerken aynı görevi yeniden başlatma.
 
 Rapor yolu `Raporlar/sef/R-sef-NNN.md`. NNN görev numarasıdır.

@@ -18,7 +18,16 @@ Marcus oynanır. Miranda, Isolde ve Demether test kadrosuna dahildir. Hikâyede 
 ## İlk arena ölçümü
 Öneri olarak, karşılaşmayı anında sıfırlayan bir kontrol ve aynı düşman dizilimini kullan. Önce küçük bir grupta saldırı geçişini dene. Ardından 20 ve 40 düşmanda ekip ve efektler açıkken kare sürelerini karşılaştır. Windows ve tarayıcı sonuçlarını ayrı kaydet. [[20-Vurus]] ve [[23-Performans]].
 
-## Şef GPT’ye devir
-GDD sohbeti tasarım kararlarını tutar. Ayrı Şef GPT sohbeti uygulama görevlerini yönetir. [[Durum]] eski prototipleri ve bağlantıları listeler. Listelenen bir özellik ana oyunda doğrulanmış sayılmaz. İlk motor görevi öncesinde kod deposunun güncel sürümünde hareket, hedefleme, normal saldırı, dash ve yeniden başlatma için çalışan parçaları belirle. Yalnız eksik işleri görevlendir. Kılıç laboratuvarı ve karakter editörü ayrı prototiplerdir.
+## Onaylanan arena içeriği
+- Holy Sword, Holy Axe ve dördüncü vuruşta Warhammer, telekinezi, dev el, kutsal mühür, Holy Lightning, kılıç yağmuru, kanatlı dash, altı kanat dönüşümü ve ejderha ultisi. F8 üzerinden ileri güçlerin test edilmesi ana hikâyedeki açılma koşullarını değiştirmez.
+- [[Emanetler|Üçüncü Göz]] için saldırı alanı önizlemesi belirlendi. Boss denemesinde sınanması önerilir. İlk arena sürümüne yetişmesi zorunlu değil.
+- Altı düşman rolü ve bir boss. Yakın dövüşçü ile okçu için iskelet veya başka asker modeli kullanılabilir. Diğerleri kurt, iblis askeri, iblis büyücü ve büyük trol. Proje sahibi 3D varlıkları olduğunu belirtti. Dosyaların oyuna aktarılması, rig uyumu ve animasyonlar henüz doğrulanmadı. Boss kimliği açık.
+- Taş döşeli arena, gotik mimari, meşale, sis ve ışıklandırma. Geçici karakter modelleri kullanılabilir. Saldırı hazırlıkları sis ve efektler açıkken de seçilmeli.
 
-Yukarıdaki karşılaşmalar öneridir. Kesin yetenek listesi, düşman türleri, boss ve ileri aşama güçlerinin test panelinden açılması henüz onaylanmadı. Bu kayıt görev ataması veya yayın izni değildir.
+## F8 · Geliştirici paneli
+Düşman türü ve 1–500 arası adet seçimi, Marcus’un rütbesi, yoldaş ekleme ve çıkarma, yetenek açma, ölümsüzlük, sonsuz stamina ve adrenalin, zamanı yavaşlatma, FPS ve performans, vuruş alanları ve yapay zekâ davranışlarını görüntüleme. 500 bir stres testi üst sınırıdır. Normal çatışma hedefi [[Dusman]] içinde. F8 tanılama çizimleri Üçüncü Göz’den bağımsızdır. Oyuncu görünümü test edilirken kapatılır.
+
+## Boss denemesi · öneri
+Aynı saldırıyı iki kez çalıştır. Göz kapalıyken hazırlık hareketi ve ses var, yerde alan işareti yok. Göz açıkken yalnız saldırının vuracağı bölge önceden belirir. İki denemede de darbe zamanı ve hasar alanı aynı kalır. Hazırlık kesilirse işaret anında silinir.
+
+[[25-Devir]] · [[Acik-Kararlar]]

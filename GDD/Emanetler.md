@@ -6,7 +6,9 @@
 
 **Üçüncü Göz** kayıp sanılan, Miranda'ya annesinden kalan kaseyle gizli vaftizde açılır. Papa'nın dağ manastırının derinlerinde, ortasında elma ağacı bulunan küçük göl görünümündeki Kutsal Nehir'de kutsanmak yasaktır. Miranda ve Marcus birlikte gider. Gözler sarı parlar. Alındaki göz görseli açık.
 
-Aktifken gelecek sabit. Hedef dört saniye önceden görmektir. Normal düşmanda kısa silüet ve yön, elitte hareket ve alan, menzillide rota, bossta tam görüntü ve kritik anlarda kısa ağır çekim. Ölüm veya kesintiye uğrayan eylemin izi silinir. Bazı lanetler ve gizli izler görünür. Miranda tehlikeyi önceden fark edip koruyucu dua hazırlayabilir.
+**Savaşta Üçüncü Göz.** Normalde düşman saldırılarının isabet alanı önceden zemine çizilmez. Göz açıkken hazırlık süresinde saldırının vuracağı yer ve kapsadığı alan görünür. Özellikle bossların güç topladığı ve büyük alan saldırısı hazırladığı anlarda kullanılır. Göz kapanınca, saldırı iptal edilince veya saldırgan ölünce önizleme silinir. Savaşta sürekli adrenalin tüketimi ve savaş dışında ücretsiz keşif kuralı korunur. Miranda tehlikeyi önceden fark edip uyarabilir ve koruyucu dua hazırlayabilir.
+
+Önceki dört saniyelik hareket silüeti ve ağır çekim fikirleri ilk uygulamanın gereği değildir. İşaret rengi ve kesin önizleme süresi açık. [[24-Demo]]
 
 **Pray** çocukluktan eğitim alan seçkin papalık rahibelerinin uzmanlığı. Miranda kitapsız dua eder. Öğrencisi Marcus sol elinde Pray Book tutar. Alan kutsama, aydınlatma, kör etme, iblisleri kulaklarını kapatmaya zorlama ve yoğun maruziyette beyaz alev. Etkilerin çoğu iblislere yönelik.
 

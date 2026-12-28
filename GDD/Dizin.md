@@ -32,6 +32,7 @@ Tasarım hedefleri ve sayılar uygulama kanıtı sayılmaz. 0.21 sürümündeki 
 - [[22-Kesif|22 · Dünya etkileşimleri ve keşif]]
 - [[23-Performans|23 · Platformlar, performans ve sinematikler]]
 - [[24-Demo|24 · İlk demo ve geliştirme sırası]]
+- [[25-Devir|25 · GDD v1 ve Şef GPT’ye devir]]
 - [[Guc|Güç ve gelişim]]
 - [[Savas|Savaş]]
 - [[Emanetler|Kutsal güçler]]

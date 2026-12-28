@@ -5,6 +5,7 @@
 |---|---|
 | Neredeyiz? | [[Durum]] |
 | İlk demoda ne deniyoruz? | [[24-Demo]] |
+| Şef GPT nereden başlasın? | [[25-Devir]] |
 | Hikâye nerede kaldı? | [[Kopus]] → [[15-Rota]] |
 | Bir mekanik nasıl çalışıyor? | [[Dizin]] |
 | Bir karakter hakkında | [[Adlar]] |

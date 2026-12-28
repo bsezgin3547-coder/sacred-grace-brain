@@ -6,10 +6,10 @@ Altyapı ve demo hazırlığı. [[24-Demo]] ilk kapsamı belirlendi. Ekip içi p
 
 | Sorumlu | Son bilinen durum |
 |---|---|
-| [[Rol-sef|Şef GPT]] | [[15-Rota]] açılışı kayıtlı. [[16-Farm]], [[17-Etkiler]], [[18-Ekipman]], [[19-Iksirler]], [[20-Vurus]], [[21-Gorevler]], [[22-Kesif]] ve [[23-Performans]] temel kuralları kayıtlı. [[24-Demo]] devir notu güncel. Eski kartlardaki 14.1 ve 15 bekleme notları geçmiş aşamaya ait. Yenilenme süreleri ve Echo ödülleri açık. |
+| [[Rol-sef|Şef GPT]] | [[25-Devir]] hazır. [[24-Demo]] arena kapsamı ve F8 onaylandı. |
 | [[Rol-level|Bölge tasarımı]] | Alanlar belirlendi. Yerleşim açık. |
 | [[Rol-karakter|Karakter tasarımı]] | Beklemede. MakeHuman temel modeli MPFB2 verileriyle çalışıyor. Önce mevcut yüz ve cilt çalışmasının raporunu bekle. CharMorph ve yükleme optimizasyonu henüz atanmadı. |
-| [[Rol-dusman|Boss ve mob]] | Tasarım notları var. Demo düşman listesi onaylanmadı. |
+| [[Rol-dusman|Boss ve mob]] | Altı düşman rolü ve bir boss onaylandı. Model ve rig kontrolleri bekliyor. |
 | [[Rol-vfx|VFX]] | Beklemede. Tek ve yüzen kılıçlar prototip. Balta, tokmak, el ve kanatlar için yeni iş başlatma. |
 | [[Rol-hikaye|Hikâye]] | [[15-Rota]] sonrası ayrıntılar ertelendi. |
 | [[Rol-motor|Motor]] | Prototip mevcut. Yeni kapsam atanmamış. |
@@ -19,7 +19,7 @@ Altyapı ve demo hazırlığı. [[24-Demo]] ilk kapsamı belirlendi. Ekip içi p
 ## Görev panosu
 | Kimlik | Durum | Görev | Rapor | Sonraki adım |
 |---|---|---|---|---|
-| — | Henüz atama yok | — | — | Arena kapsamını netleştir |
+| — | Henüz atama yok | — | — | Mevcut savaş altyapısını kontrol et |
 
 ## Kanıt ve sınırlar
 - [Oyun](https://sacred-grace.pages.dev/) · [Karakter editörü](https://sacred-grace.pages.dev/character-creator/) · [VFX Lab](https://sacred-grace.pages.dev/vfx-lab/)

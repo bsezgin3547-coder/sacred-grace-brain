@@ -30,3 +30,5 @@ Yeni kayıt biçimi — tarih · karar / öneri / ertelendi · hangi kararın de
 - 2026-12-29 · [[23-Performans]] Windows önceliği, tarayıcı testi, 60/30/120 FPS hedefleri, kapatılabilir atmosfer efektleri, yolculuk portreleri ve karma sinematikler.
 
 - 2026-12-29 · [[24-Demo]] ekip içi, süre hedefi olmayan, hikâyeden bağımsız prototip. Önce arena, aynı küçük alanda köy, orman ve zindan. Üç yoldaş dahil. Geçici modeller kullanılabilir.
+
+- 2026-12-29 · [[24-Demo]] yetenekler, altı düşman rolü, boss, F8 ve arena görünümü onaylandı. [[Emanetler]] Üçüncü Göz saldırı alanı önizlemesiyle tanımlandı. [[25-Devir]] hazır.

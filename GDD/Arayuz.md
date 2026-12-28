@@ -16,3 +16,5 @@
 [[18-Ekipman]] lanetli bilekliğinin yazısız çarkı yalnızca savaşta dönüş anında sol altta görünür. Üç parçada iki çark gösterilir.
 
 [[19-Iksirler]] için üç hızlı kullanım yuvası bulunur. Savaş sırasında yuvalara atanan iksirler değiştirilemez.
+
+F8 geliştirici panelinin kapsamı [[24-Demo]] içinde. Normal oyunda düşman saldırısı öncesi zemin işareti yalnızca [[Emanetler|Üçüncü Göz]] açıkken görünür.
