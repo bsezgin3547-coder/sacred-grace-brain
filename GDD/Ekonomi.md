@@ -8,7 +8,7 @@
 
 **Avcılık sözleşmeleri.** Hanlardaki ilan panolarında işin ödülü ve hedefin tahmini rütbesi gösterilir. İblis avı, kayıp kişi arama, mağara temizliği, kervan koruma ve ödüllü hedef avı olası iş türleridir. Bölgeye özgü tüccar ürünleri tercih ediliyor. Ürün listeleri henüz açık.
 
-**Geçici yaklaşım.** Para bittiğinde şimdilik ceza yok. Miranda'nın ekibi bir işe veya ganimeti satılabilecek bir zindana yönlendirmesi ve hırsızlık mekaniği fikir aşamasında.
+**Geçici yaklaşım.** Para bittiğinde şimdilik ceza yok. Miranda'nın ekibi bir işe veya ganimeti satılabilecek bir zindana yönlendirmesi fikir aşamasında. Hırsızlık, rüşvet ve pazarlık [[21-Gorevler]] kapsamında.
 
 
 ## Eşya nadirliği · 29 Aralık 2026

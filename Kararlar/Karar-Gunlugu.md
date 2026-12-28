@@ -22,3 +22,5 @@ Yeni kayıt biçimi — tarih · karar / öneri / ertelendi · hangi kararın de
 - 2026-12-29 · [[19-Iksirler]] stok ve bekleme süresi, üç hızlı yuva, sınırlı yoldaş payı, basit simya. Ek savaş tüketilebilirleri kapsam dışı.
 
 - 2026-12-29 · [[20-Vurus]] kısa saldırılar, hit stop, güç farkına bağlı tepkiler, ortak ölüm ve telekinezi hareketleri. Cesetleri görsele çevirme ölçüm bekliyor.
+
+- 2026-12-29 · [[21-Gorevler]] görev türleri, isteğe bağlı savaşta gizleme, sınırlı diyalog koşulları, NPC etkileşimleri, itibar ve kalıcı sonuçlar. Yollar kalıcı olarak güvenli hâle gelmez.
