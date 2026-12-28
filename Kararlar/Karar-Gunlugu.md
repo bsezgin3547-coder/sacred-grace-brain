@@ -18,3 +18,5 @@ Yeni kayıt biçimi — tarih · karar / öneri / ertelendi · hangi kararın de
 - 2026-12-29 · [[18-Ekipman]] bileklik yalnız verilen hasarı değiştirir. Çarklar toplanır. Savaşta ekipman değişimi kilitli. Kayıt başına yedi ek yenileme taşı var. Mücevher taslağı ayrı tutuldu.
 
 - 2026-12-29 · [[18-Ekipman]] Zırhın temel savunması ve rastgele özellikleri boş soketlerle de aktiftir. Mücevherler ek etki sağlar.
+
+- 2026-12-29 · [[19-Iksirler]] stok ve bekleme süresi, üç hızlı yuva, sınırlı yoldaş payı, basit simya. Ek savaş tüketilebilirleri kapsam dışı.

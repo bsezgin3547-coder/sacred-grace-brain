@@ -24,3 +24,5 @@
 [[Iblisler]]
 
 - [ ] [[17-Etkiler]] için Arınma maliyeti, etki birikimi ve karma hasar oranları. İleri oyun alev tercihi ertelendi.
+
+- [ ] [[19-Iksirler]] bekleme süresi grupları, yoldaş limiti ve kullanım eşiği, tarifler ve üretim noktaları.
