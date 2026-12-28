@@ -31,6 +31,7 @@ Tasarım hedefleri ve sayılar uygulama kanıtı sayılmaz. 0.21 sürümündeki 
 - [[21-Gorevler|21 · Görevler, NPC etkileşimleri ve itibar]]
 - [[22-Kesif|22 · Dünya etkileşimleri ve keşif]]
 - [[23-Performans|23 · Platformlar, performans ve sinematikler]]
+- [[24-Demo|24 · İlk demo ve geliştirme sırası]]
 - [[Guc|Güç ve gelişim]]
 - [[Savas|Savaş]]
 - [[Emanetler|Kutsal güçler]]

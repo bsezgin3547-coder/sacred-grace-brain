@@ -10,4 +10,4 @@
 İlk hedef için geçici not “birinin mezarında”. Mezarın sahibi, neyin orada olduğu ve Daybringer bağlantısı kesinleşmedi. İlk durak, diyaloglar, yoldaş sıralaması, arc sayısı ve ayrıntılı harita sonraya bırakıldı.
 
 ## Demo öncesi
-Öncelik sistem kararları. Demo bitiş noktası ve tam içerik listesi açık. [[16-Farm]] ile devam et.
+İlk demo [[24-Demo]] kapsamında hikâyeden bağımsızdır. Bu açılış ileride hikâye sohbetinde ele alınacak.

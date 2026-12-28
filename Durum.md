@@ -2,12 +2,12 @@
 [[Basla]] · [[Dizin]] · [[Acik-Kararlar]] · [[15-Rota]]
 
 **29 Aralık 2026 · GDD güncellemesi**  
-Altyapı ve demo hazırlığı. Oynanabilir demo kapsamı henüz kilitlenmedi. Taşınan eski işler yeni görev istatistiğine dahil edilmedi.
+Altyapı ve demo hazırlığı. [[24-Demo]] ilk kapsamı belirlendi. Ekip içi prototipte önce arena, ardından küçük köy, orman ve zindan. Taşınan eski işler yeni görev istatistiğine dahil edilmedi.
 
 | Sorumlu | Son bilinen durum |
 |---|---|
-| [[Rol-sef|Şef GPT]] | [[15-Rota]] açılışı kayıtlı. [[16-Farm]], [[17-Etkiler]], [[18-Ekipman]], [[19-Iksirler]], [[20-Vurus]], [[21-Gorevler]], [[22-Kesif]] ve [[23-Performans]] temel kuralları kayıtlı. Sırada demo kapsamı var. Yenilenme süreleri ve Echo ödülleri açık. |
-| [[Rol-level|Bölge tasarımı]] | İlk rota ve demo sınırı açık. |
+| [[Rol-sef|Şef GPT]] | [[15-Rota]] açılışı kayıtlı. [[16-Farm]], [[17-Etkiler]], [[18-Ekipman]], [[19-Iksirler]], [[20-Vurus]], [[21-Gorevler]], [[22-Kesif]] ve [[23-Performans]] temel kuralları kayıtlı. [[24-Demo]] devir notu güncel. Eski kartlardaki 14.1 ve 15 bekleme notları geçmiş aşamaya ait. Yenilenme süreleri ve Echo ödülleri açık. |
+| [[Rol-level|Bölge tasarımı]] | Alanlar belirlendi. Yerleşim açık. |
 | [[Rol-karakter|Karakter tasarımı]] | Beklemede. MakeHuman temel modeli MPFB2 verileriyle çalışıyor. Önce mevcut yüz ve cilt çalışmasının raporunu bekle. CharMorph ve yükleme optimizasyonu henüz atanmadı. |
 | [[Rol-dusman|Boss ve mob]] | Tasarım notları var. Demo düşman listesi onaylanmadı. |
 | [[Rol-vfx|VFX]] | Beklemede. Tek ve yüzen kılıçlar prototip. Balta, tokmak, el ve kanatlar için yeni iş başlatma. |
@@ -19,7 +19,7 @@ Altyapı ve demo hazırlığı. Oynanabilir demo kapsamı henüz kilitlenmedi. T
 ## Görev panosu
 | Kimlik | Durum | Görev | Rapor | Sonraki adım |
 |---|---|---|---|---|
-| — | Henüz atama yok | — | — | Demo kapsamını konuş |
+| — | Henüz atama yok | — | — | Arena kapsamını netleştir |
 
 ## Kanıt ve sınırlar
 - [Oyun](https://sacred-grace.pages.dev/) · [Karakter editörü](https://sacred-grace.pages.dev/character-creator/) · [VFX Lab](https://sacred-grace.pages.dev/vfx-lab/)

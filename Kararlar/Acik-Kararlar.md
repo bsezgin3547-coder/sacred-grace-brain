@@ -34,3 +34,5 @@
 - [ ] [[22-Kesif]] telekinezi kilidi, grup sahnelerinde kamera ve Jean’in olası katılımı. Suç ve muhafız sistemi ertelendi.
 
 - [ ] [[23-Performans]] donanım hedefleri, grafik profilleri, yakın plan otomasyon denemesi ve demo görsel kapsamı.
+
+- [ ] [[24-Demo]] arena yetenekleri, test paneli, düşman türleri ve boss seçimi. Alanlar ve ekip belirlendi.

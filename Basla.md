@@ -4,6 +4,7 @@
 | İhtiyaç | Aç |
 |---|---|
 | Neredeyiz? | [[Durum]] |
+| İlk demoda ne deniyoruz? | [[24-Demo]] |
 | Hikâye nerede kaldı? | [[Kopus]] → [[15-Rota]] |
 | Bir mekanik nasıl çalışıyor? | [[Dizin]] |
 | Bir karakter hakkında | [[Adlar]] |
