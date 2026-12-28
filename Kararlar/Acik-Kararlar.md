@@ -32,3 +32,5 @@
 - [ ] [[21-Gorevler]] görev NPC’si ölümü, suç ve itibar sonuçları, süreli görev saatleri ve demo kapsamı.
 
 - [ ] [[22-Kesif]] telekinezi kilidi, grup sahnelerinde kamera ve Jean’in olası katılımı. Suç ve muhafız sistemi ertelendi.
+
+- [ ] [[23-Performans]] donanım hedefleri, grafik profilleri, yakın plan otomasyon denemesi ve demo görsel kapsamı.

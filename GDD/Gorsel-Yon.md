@@ -1,7 +1,7 @@
 # Ana ekip ve görüntü hedefi
 [[Modeller]] · [[Iliskiler]] · [[Emanetler]]
 
-Yakın plan ve sinematik kalite için Witcher 3 düzeyinde gerçekçilik hedefleniyor. Diyaloglarda portre kararı sürüyor. Tam sinematik üretim kapsamı açık.
+Yakın plan ve sinematik kalite için Witcher 3 düzeyinde gerçekçilik hedefleniyor. Yüz yüze konuşmalar 3D yakın plan, araba konuşmaları portrelidir. Gerçek zamanlı sahneler ve hazır videolar birlikte kullanılır. [[23-Performans]]
 
 - Miranda insan. Doğal, sıcak açık ten, sert ifade, siyah örtü, dantel, gümüş haç, kemerde kitap ve anahtarlar. Lady Jessica referansında ölçülü mimik ve otorite önemli.
 - Marcus’un yüz tasarımı proje sahibine ait. Kestane kızılı saç ve yüzde ince izler. Daisya ve Hector yalnız kişilik referansı.

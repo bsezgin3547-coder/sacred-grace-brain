@@ -20,7 +20,7 @@ Yeteneğin kilidi açıldıktan sonra savaş dışında adrenalin tüketmez. Giz
 ## Yerleşimler ve kamera
 Önemli NPC’ler gündüz işlerine, gece evlerine veya hana gidebilir. Muhafızlar vardiya değiştirebilir. Kalabalıkta daha basit rutinler kullanılabilir. Suç tespiti, muhafız müdahalesi, ceza ve aranma sistemi başlangıç kapsamından çıkarıldı. [[21-Gorevler]] içindeki etkileşimler tam oyun hedefidir.
 
-Konuşma ve alışverişte kamera izometrik açıdan üçüncü şahıs yakın planına geçer. Karşıdaki NPC net görünür. Etkileşim bitince normal kamera geri gelir. Kamp ve hanlardaki özel grup sahnelerinin portre düzeni ayrıca kararlaştırılacak.
+Konuşma ve alışverişte kamera izometrik açıdan üçüncü şahıs yakın planına geçer. Karşıdaki NPC net görünür. Etkileşim bitince normal kamera geri gelir. Araba yolculuğu ve seçili sahnelerde 2D portreler korunur. [[23-Performans]]
 
 ## Bölgesel kölelik ve Jean
 Bazı bölgelerde, örneğin doğuda, köleleştirilmiş insanlar alınıp satılabilir. Marcus’un ekibi de satın alabilir. Oyuncu onlara nasıl davranacağına, köle olarak tutmaya, hizmetçilik görevi vermeye veya orduya katmaya karar verebilir. Bu kişiler normalde yoldaş kadrosuna katılmaz. Bu sistem iblis maskesinden ve iblis askeri edinme kurallarından ayrıdır.

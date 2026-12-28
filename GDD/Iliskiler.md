@@ -13,7 +13,7 @@ Marcus aynı anda birden fazla ilişki sürdürebilir. Yoldaşlar birbirlerinin 
 
 **Ekip devamlılığı.** İlişki sorunları yoldaşların ekipten ayrılmasına yol açmaz. Demeter’in kişisel hikâyesi olası tek istisna. İlişki puanları savaş davranışını veya ortak saldırıları değiştirmez.
 
-**Diyalog ekranı.** Normal konuşma ve alışverişte [[22-Kesif]] yakın planı kullanılır. Kamp ve han grup sahneleri için önceki öneri aşağıdadır. Bu sahnelerde sabit ortam görseli kullanımı açık. Diyalog kutusu alttadır. İlk konuşanın portresi kutunun sağ üstünde yer alır. Örneğin Miranda sağdayken ona karşılık veren Demeter solda belirir ve Miranda’ya bakar. Miranda sağda kalır. Konuşanın portresi hafifçe büyür, diğer portre hafifçe kararır. Üçüncü kişi söze girince hitap ettiği kişi ekranda kalır ve karşıdaki portre değişir. 
+**Diyalog ekranı.** Normal konuşma ve alışverişte [[22-Kesif]] yakın planı kullanılır. Araba yolculuklarında ve seçili sahnelerde 2D portreler korunur. [[23-Performans]] Kamp ve han grup sahnelerinde sabit ortam görseli kullanımı açık. Portreli sunumda şu düzen uygulanır. Diyalog kutusu alttadır. İlk konuşanın portresi kutunun sağ üstünde yer alır. Örneğin Miranda sağdayken ona karşılık veren Demeter solda belirir ve Miranda’ya bakar. Miranda sağda kalır. Konuşanın portresi hafifçe büyür, diğer portre hafifçe kararır. Üçüncü kişi söze girince hitap ettiği kişi ekranda kalır ve karşıdaki portre değişir. 
 
 
 [[Ekonomi]] · [[Yoldas-AI]]

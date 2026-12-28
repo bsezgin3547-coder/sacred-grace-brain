@@ -26,3 +26,5 @@ Yeni kayıt biçimi — tarih · karar / öneri / ertelendi · hangi kararın de
 - 2026-12-29 · [[21-Gorevler]] görev türleri, isteğe bağlı savaşta gizleme, sınırlı diyalog koşulları, NPC etkileşimleri, itibar ve kalıcı sonuçlar. Yollar kalıcı olarak güvenli hâle gelmez.
 
 - 2026-12-29 · [[22-Kesif]] hızlı seyahat yok. Keşif, kapı rolleri, konuşma yakın planı ve bölgesel kölelik kaydedildi. Jean aday yoldaş.
+
+- 2026-12-29 · [[23-Performans]] Windows önceliği, tarayıcı testi, 60/30/120 FPS hedefleri, kapatılabilir atmosfer efektleri, yolculuk portreleri ve karma sinematikler.
