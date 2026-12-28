@@ -14,3 +14,5 @@
 
 
 [[Yoldas-AI]] · [[Ordu]]
+
+Elit özellik havuzu, gizli denge ve ansiklopedi için [[17-Etkiler]].

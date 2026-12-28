@@ -6,7 +6,7 @@ Altyapı ve demo hazırlığı. Oynanabilir demo kapsamı henüz kilitlenmedi. T
 
 | Sorumlu | Son bilinen durum |
 |---|---|
-| [[Rol-sef|Şef GPT]] | [[15-Rota]] açılışı kayıtlı. [[16-Farm]] temel kuralları kayıtlı. Yenilenme süreleri ve Echo ödülleri açık. |
+| [[Rol-sef|Şef GPT]] | [[15-Rota]] açılışı kayıtlı. [[16-Farm]] ve [[17-Etkiler]] temel kuralları kayıtlı. Yenilenme süreleri ve Echo ödülleri açık. |
 | [[Rol-level|Bölge tasarımı]] | İlk rota ve demo sınırı açık. |
 | [[Rol-karakter|Karakter tasarımı]] | Beklemede. MakeHuman temel modeli MPFB2 verileriyle çalışıyor. Önce mevcut yüz ve cilt çalışmasının raporunu bekle. CharMorph ve yükleme optimizasyonu henüz atanmadı. |
 | [[Rol-dusman|Boss ve mob]] | Tasarım notları var. Demo düşman listesi onaylanmadı. |

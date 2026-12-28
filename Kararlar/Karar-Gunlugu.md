@@ -9,4 +9,6 @@
 - 2026-12-29 · Yüksek fantastik bölge ve tür çeşitliliği, çok sayıda av alanı. Ayrıntılı hikâye ertelendi. İlk yenilenme önerisi aşağıdaki kararla değişti.
 - 2026-12-29 · [[16-Farm]] gün bazlı yenilenme, düşük ikinci ziyaret yoğunluğu ve kalıcı boss ölümleri. [[Ekonomi]] altı nadirlik, rastgele özellikler. [[Emanetler]] Miranda’nın türden bağımsız katkısı.
 
+- 2026-12-29 · [[17-Etkiler]] elit çeşitliliği, arınma, karma hasar, telekinezi direnci, çevre ve yaratık bilgisi kaydedildi.
+
 Yeni kayıt biçimi — tarih · karar / öneri / ertelendi · hangi kararın değiştiği · ilgili not bağlantısı · varsa görev kimliği.

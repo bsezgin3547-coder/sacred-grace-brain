@@ -19,3 +19,5 @@ Boss tasarımında çoklu faz, denge kırılması, kırılabilir uzuvlar, belirl
 
 
 [[Guc]] · [[Emanetler]]
+
+Kutsal saldırılarda karma hasar, Arınma ve kontrol direnci için [[17-Etkiler]].

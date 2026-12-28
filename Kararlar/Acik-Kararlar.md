@@ -22,3 +22,5 @@
 
 
 [[Iblisler]]
+
+- [ ] [[17-Etkiler]] için susturma istisnaları, Arınma maliyeti, etki birikimi ve karma hasar oranları. İleri oyun alev tercihi ertelendi.
