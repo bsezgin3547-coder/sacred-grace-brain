@@ -1,0 +1,36 @@
+# Tasarım dizini
+
+[[Basla]] · [[Durum]] · [[Gorsel-Yon]] · [[15-Rota]]
+
+Tasarım hedefleri ve sayılar uygulama kanıtı sayılmaz. 0.21 sürümündeki konu metinleri ayrı notlara taşındı.
+
+- [[Oyun|Dünya ve ekip]]
+- [[Modeller|Karakter modelleri]]
+- [[Dunya|01 · Dünya, keşif ve seyahat]]
+- [[Kamp|02 · At arabası, kamp ve hanlar]]
+- [[Ekonomi|03 · Ekonomi, ticaret ve ganimet]]
+- [[Iliskiler|04 · İlişkiler ve diyaloglar]]
+- [[Yoldas-AI|04.2 · Yoldaşların savaş davranışı]]
+- [[Dusman|05 · Düşmanlar ve bosslar]]
+- [[Ordu|06 · Ordu ve büyük savaşlar]]
+- [[Yetenek|07 · Yetenekler ve ustalık]]
+- [[Denge|08 · Savaş dengesi ve çark kombinasyonları]]
+- [[Arayuz|09 · Arayüz ve HUD]]
+- [[Ses|10 · Ses ve müzik]]
+- [[Kayit|11 · Kayıt, ölüm ve New Game+]]
+- [[Kamera|12 · Kamera ve kontroller]]
+- [[Kapi-Savasi|13 · Kapı Savaşı ve Miranda’nın planı]]
+- [[Taraflar|14 · Tarafların hedefleri]]
+- [[Kopus|14.1 · Saldırı, anlaşma ve kopuş]]
+- [[Guc|Güç ve gelişim]]
+- [[Savas|Savaş]]
+- [[Emanetler|Kutsal güçler]]
+- [[Iblisler|Yoldaşlar ve iblisler]]
+- [[Acik-Kararlar|Açık kararlar]]
+
+## Gerektiğinde aç
+
+[[Adlar]]
+
+
+Tarihsel kaynaklar · [[Eski-Tasarim]] · [[Eski-Hikaye]]

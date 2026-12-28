@@ -1,0 +1,28 @@
+# Sacred Grace · Durum
+[[Basla]] · [[Dizin]] · [[Acik-Kararlar]] · [[15-Rota]]
+
+**28 Aralık 2026 · İlk devir**  
+Altyapı ve demo hazırlığı. Oynanabilir demo kapsamı henüz kilitlenmedi. Taşınan eski işler yeni görev istatistiğine dahil edilmedi.
+
+| Sorumlu | Son bilinen durum |
+|---|---|
+| [[Rol-sef|Şef GPT]] | 14.1 kayıtlı. 15 için Proje sahibinin yanıtı bekleniyor. |
+| [[Rol-level|Bölge tasarımı]] | İlk rota ve demo sınırı açık. |
+| [[Rol-karakter|Karakter tasarımı]] | Beklemede. MakeHuman temel modeli MPFB2 verileriyle çalışıyor. Önce mevcut yüz ve cilt çalışmasının raporunu bekle. CharMorph ve yükleme optimizasyonu henüz atanmadı. |
+| [[Rol-dusman|Boss ve mob]] | Tasarım notları var. Demo düşman listesi onaylanmadı. |
+| [[Rol-vfx|VFX]] | Beklemede. Tek ve yüzen kılıçlar prototip. Balta, tokmak, el ve kanatlar için yeni iş başlatma. |
+| [[Rol-hikaye|Hikâye]] | 14.1 son kayıt. Yeni rota açık. |
+| [[Rol-motor|Motor]] | Prototip mevcut. Yeni kapsam atanmamış. |
+| [[Rol-arge|Ar-Ge]] | Atama yok. Gemini veya erişimi olan başka bir sohbet üstlenebilir. |
+| [[Rol-codex|Codex]] | Atama yok. Motorla aynı dosyada eş zamanlı çalışma planlama. |
+
+## Görev panosu
+| Kimlik | Durum | Görev | Rapor | Sonraki adım |
+|---|---|---|---|---|
+| — | Henüz atama yok | — | — | Demo kapsamını konuş |
+
+## Kanıt ve sınırlar
+- [Oyun](https://sacred-grace.pages.dev/) · [Karakter editörü](https://sacred-grace.pages.dev/character-creator/) · [VFX Lab](https://sacred-grace.pages.dev/vfx-lab/)
+- [Kodun kontrol edilen sürümü](https://github.com/bsezgin3547-coder/sacred-grace/tree/bde43844af3ba832f3a68b507d060ce2f68c5b27). Kılıçlar için ekran görüntüleri var. 2–13 FPS ölçüm ortamı belirsiz. Kendi cihazında doğrulanmış performans olarak aktarma.
+- [Editör belgesi](https://github.com/bsezgin3547-coder/sacred-grace/blob/main/docs/CHARACTER_CREATOR.md) · [VFX kodu](https://github.com/bsezgin3547-coder/sacred-grace/tree/main/vfx-lab)
+- Durum tarihli bir özettir. Güncel rapor için [[Protokol]] adımlarını uygula.

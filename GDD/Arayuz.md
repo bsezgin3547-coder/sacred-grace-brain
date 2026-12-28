@@ -1,0 +1,14 @@
+# 09 · Arayüz ve HUD
+
+[[Dizin]] · Karar defteri 0.21 / satır 165–174
+
+- Ortak görsel dil koyu demir, eskitilmiş altın, hafif gotik ayrıntılar ve kutsal kanat motifleri.
+- Envanter kareli. Ortada döndürülebilir 3D Marcus, çevresinde ekipman yuvaları, sağda detaylı statlar.
+- Gelişim ekranında solda yetenek ağacı ve sağda stat çarkı birlikte görünür. Oyun görüntüsü hafifçe kararır, orta alan açık kalır. Dikdörtgen panel zeminleri yok. Dünya simülasyonu ve savaş sürer. Arayüz tıklamaları oyun komutuna dönüşmez.
+- Sağ üstte minimap, M ile dünya haritası. İlk aşamada saydam çizgiler ve isteğe bağlı hafif eğim. Nihai harita stili ileride belirlenecek.
+- Sağdaki görev takibi mesafe ve yön gösterir. Savaşta gizlenir.
+- Normal düşmanlar hasar alınca ad ve can görünür. Can barının solundaki baklavada harf rütbesi yazılıdır. Renk Marcus’a göre tehlikeyi belirtir.
+- Solda küçük, dikey yoldaş listesi portre, can ve durum etkilerini gösterir. Ayarlardan kapatılabilir.
+
+
+[[Denge]] · [[Ses]]

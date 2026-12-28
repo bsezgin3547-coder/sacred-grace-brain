@@ -1,0 +1,24 @@
+# Açık kararlar
+
+[[Dizin]] · Karar defteri 0.21 / satır 354–373
+
+- [ ] Zindan asker kotası iki özel iblise ek mi? Girişte bekleyen askerler çağrı sonrası nasıl ulaşır? Büyük savaş sayıları Marcus’un ordusunu mu, tüm tarafları mı kapsar?
+
+- [ ] Zorunlu yenilginin sahneye geçişi ve büyük savaşlarda aktif birlik sayısı belirlenecek.
+
+- [ ] Dinlenince düşmanların topluca geri gelmesi istenmiyor. Hiç yeniden doğmamaları değerlendiriliyor. Kesin kural, gece ve gündüzün oynanış etkileri ve saat cinsinden süre hedefi açık.
+
+- [ ] Fanuel ile Marcus’un olası karşılaşması, Ignis’in uyuduğu yer ve koruyucu taşıma yöntemi.
+- [ ] Harita bilgisinin nasıl korunduğu ve Ignis’in Lahit sonrasındaki akıbeti.
+- [ ] Finalde temel S veya SS. Tam güçlerinde X sayılan sekiz varlık var. 20 bin yaşındaki Corvinus ve kız kardeşi ilk vampirler. Azahel tacıyla en güçlü, taçsız en fazla SS, Lilith eşi. Diğer dördü kutsal yaratıklar. İsimleri ve hiyerarşiyi doğrula.
+- [ ] Güç puanı formülü, eşikler, kanat bonusları, maskenin hangi rütbeyi kullandığı, tam komboya ultinin dahil olup olmadığı.
+- [ ] Yaklaşık yedi aktif yetenek, normal saldırı maliyetinin miktarı, genel parry, Üçüncü Göz prototipi ve denge.
+- [ ] Ekipman slot sayıları, eski bölgelere dönüş ve araba geliştirmelerinin zamanı.
+- [ ] Eski ilişki özetinden hangi karakter yolları taşınacak? Miranda’nın kontrolü bazı seçenekleri kilitleyebilir mi? Demeter ayrılabilir mi?
+- [ ] F1–F4 dağılımı için öneri sırasıyla burada dur, beni koru, şuraya saldır, serbest savaş. Geliştirici paneli F2’den taşınacak. Yeni tuş önerisi F8.
+- [ ] Gider tutarları, diğer maaşlı yoldaşlar, parasız kalmanın sonuçları, araba kapasitesi ve zorunlu han gecelerinin koşullarını belirle.
+- [ ] Eşya geliştirme, mücevherler, büyüleme, özellik yenileme ve parçalama ertelendi.
+- [ ] Yakınlaştırma sınırlarını ve saldırırken hareket hızındaki küçük düşüşü oynayarak ayarla. İksir kısayollarını belirle.
+
+
+[[Iblisler]]
