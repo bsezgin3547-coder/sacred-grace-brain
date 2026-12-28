@@ -17,7 +17,7 @@
 - [ ] Eski ilişki özetinden hangi karakter yolları taşınacak? Miranda’nın kontrolü bazı seçenekleri kilitleyebilir mi? Demeter ayrılabilir mi?
 - [ ] F1–F4 dağılımı için öneri sırasıyla burada dur, beni koru, şuraya saldır, serbest savaş. Geliştirici paneli F2’den taşınacak. Yeni tuş önerisi F8.
 - [ ] Gider tutarları, diğer maaşlı yoldaşlar, parasız kalmanın sonuçları, araba kapasitesi ve zorunlu han gecelerinin koşullarını belirle.
-- [ ] [[18-Ekipman]] taş tarifleri, yenileme sınırları, lanet çarkı süreleri, sonuçlar ve 7 parça etkisi açık. Parçalama ve büyüleme ertelendi.
+- [ ] [[18-Ekipman]] zırhın temel özellikleri, taş tarifi ve sökme kuralları, çarkın olasılıkları ve 7 parça etkisi açık. Parçalama ve büyüleme ertelendi.
 - [ ] Yakınlaştırma sınırlarını ve saldırırken hareket hızındaki küçük düşüşü oynayarak ayarla. İksir kısayollarını belirle.
 
 

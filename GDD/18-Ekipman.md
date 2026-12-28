@@ -2,7 +2,7 @@
 [[Dizin]] · [[Ekonomi]] · [[Denge]] · [[Arayuz]] · [[16-Farm]]
 
 ## Ekipman düzeni
-Eşya seviyesi yok. Eşyaları seviye veya rütbe farkıyla otomatik ölçekleme. Nadirlik ve özellikler korunur. Zırhlara + basılmaz.
+Eşya seviyesi yok. Eşyaları seviye veya rütbe farkıyla otomatik ölçekleme. Nadirlik ve özellikler korunur. Zırhlara + basılmaz. Savaş sırasında ekipman değiştirilemez.
 
 | Yuva | Sayı |
 |---|---:|
@@ -23,16 +23,18 @@ Bazı özel takılar tek başına çalışır. Bu lanetli takılar avantajla bir
 
 ## Lanetli bileklik · savaş çarkı
 - Bileklik tek başına bir çark çalıştırır. Aynı setten üç parça takıldığında iki çark döner. Yedi parça yükseltmesinin biçimi açık.
-- Yalnız savaşta tetiklenir. Her dönüş aralığı rastgeledir. İlk deneme için 15–60 saniye önerildi.
+- Yalnız savaşta tetiklenir. Her dönüş aralığı rastgeledir. Her 15–60 saniyede bir döner. Sonuç 10 saniye sürer.
 - Sol altta yalnız dönüş sırasında görünür. Üzerinde yazı bulunmaz. Kalıcı gelişim çarkını, ruhları ve kilitli yuvaları değiştirmez.
-- Sonuç güçlü bir geçici avantaj veya dezavantajdır. Taslakta aynı etkinin ters yönleri eşleşir. Olumsuz büyüklük olumlu büyüklüğün yaklaşık 0,6 katıdır. Bu katsayı olasılık değildir.
-- Sonuçların ağırlığı, süresi, iki çarkın etkileşimi, savaşlar arasındaki zamanlayıcı ve yedi parça etkisi henüz seçilmedi.
+- Bu bileklik yalnızca verilen hasarı etkiler. İlk deneme değerleri +%30 veya −%20. İki çarkın sonuçları toplanır. İki olumlu +%60, karışık +%10, iki olumsuz −%40 verir.
+- Sonuç olasılıkları, savaşlar arasındaki zamanlayıcı ve yedi parça etkisi açık.
 
 ## Zırh soketleri ve taşlar
-Zırh soketlerine takılan mücevherler etkiler sağlar. Taş üretimi ve birleştirme için Lost Ark esin kaynağıdır. Tarif, sökme maliyeti ve etki havuzu açık. Taşlar ile özellik yenileme için kullanılan sınırlı kaynak ayrı değerlendirilir.
+Soket, zırh üzerindeki mücevher yuvasıdır. Hem savunma hem yetenek etkisi veren mücevher türleri bulunur. Bunlar özellik yenileme taşlarından ayrıdır.
+
+**Öneri · onay bekliyor.** Zırh boş soketlerle de kendi temel savunmasını ve rastgele özelliklerini verir. Mücevher yalnız takılı olduğu sürece ek etki sağlar. Söküldüğünde envantere döner ve başka bir zırhta kullanılabilir. Söküp takmak özellik yenileme hakkı harcamaz. Aynı kalitedeki üç mücevher birleştirildiğinde üçü tüketilir ve bir üst kalitede rastgele bir mücevher elde edilir. Başarısızlık yoktur. Sökme maliyeti açık.
 
 ## Rastgele özellik yenileme
-Zırhın rastgele özelliği için parça başına iki normal değişim hakkı düşünülüyor. Sonuç geri alınamaz. Normal sınırdan sonra özel taş harcanabilir. Taslak üst sınır tüm kayıt boyunca toplam yedi taştır. Her eşya için yeniden yedi hak doğmaz. Bir taşın kaç değişim sağladığı ve sayının kesin değeri açık. Set kimliği ve lanet mekaniği rastgele özelliklerle karıştırılmamalı.
+Zırhın rastgele özellikleri için parça başına iki normal değişim hakkı vardır. Sonuç geri alınamaz. Sınırdan sonra her özel taş bir ek deneme sağlar ve tüketilir. Bir kayıt boyunca toplam yedi özel taş bulunabilir. Bu sınır tüm eşyalar için ortaktır. Set kimliği ve lanet mekaniği rastgele özelliklerden ayrıdır.
 
 ## Demo için öneri · onay bekliyor
 Önce tek bileklik, üç parçalı sürüm ve bir soketli zırh ile dene. Yedi parçanın etkisini, taş tariflerini ve düşme oranlarını ilk testten sonra ayarla.
