@@ -4,12 +4,19 @@
 ## Karar
 Birçok bölgede tekrar avlanma ve ganimet toplama imkânı olacak. Tür çeşitliliği için yüksek fantastiğe daha fazla yer açılacak. Bölge adları, türlerin kökenleri ve hikâyeleri sonraya kaldı.
 
-## Öneri · onay bekliyor
-Hikâye olayları bir kez gerçekleşir. Ayrı av alanları oyuncunun girişte seçtiği yeni seferle yenilenir. Dinlenmek tüm dünyayı sıfırlamaz. Bölge gücü sabit kalır. Aynı haritada düşman grupları ve elit konumları değişebilir. İlk temizlemede tekil ödül, tekrarında bölgeye özgü ganimet, ruh ve satılabilir eşya düşünülebilir.
+## Bölgeye dönüş · 29 Aralık 2026
+- Normal düşmanlar oyun içinde günler geçtikçe geri gelir. Açık dünya zindanlardan daha sık yenilenebilir. Kapıdan girip çıkmak, yeni sefer seçmek veya dinlenmek tek başına bölgeyi sıfırlamaz.
+- Aynı zindana döndüğünde harita düzeni korunur. Yenilenen düşman grupları ve elitlerin konumları değişebilir. Bölgenin güç seviyesi sabittir.
+- İlk temizliğin ardından ikinci ziyarette daha az düşman bulunur. Amaç, aynı zindanı arka arkaya temizlemenin verimini düşürmek. Tek düşmanın ganimet olasılığını azaltma kararı alınmadı.
+- Öldürülen bütün bosslar ana dünyada kalıcı olarak ölür. **Echo of the Past** geçmiş karşılaşmaları ana dünyanın durumunu değiştirmeden yeniden oynatır. Erişim zamanı ve ödülleri açık.
 
-## Karar sırası
-1. Tekrar giriş ve yenilenme, bossların durumu, sefer süresi.
-2. Ganimet havuzu, nadirlik ve kötü şansı sınırlama. Stat çarkı ve ekip ekonomisiyle bağ.
-3. Türlerin savaş özellikleri, kontrol ve dirençler. İblis olmayan gruplara karşı Miranda’nın katkısı. Maske yalnız iblislerde çalışır.
-4. Seferi yarıda bırakma, ölüm ve kayıttan dönüş.
-5. Bunlardan demoda test edilecek en küçük oynanabilir döngü.
+## Avın getirileri
+Stat çarkı için ruh, para ve satılabilir ekipman, nadir takılar, bölgeye özgü özel eşyalar ve nadir üretim malzemeleri kazanılabilir. Çatışma yetenek ustalığını ilerletir. Uygun iblislerden asker edinilebilir. Her bölgenin kendine özgü bir ganimet havuzu olabilir. Nadirlik ve özellik kuralları [[Ekonomi]] içinde.
+
+## Savaşta tür farkı
+[[Emanetler]] kapsamında Miranda iblis olmayan rakiplere karşı da takımı destekler. Maske sadece iblislerde çalışır.
+
+## Açık kararlar
+- İlk yoğunluğa dönülüp dönülmeyeceği, yenilenme süresi ve erken dönüşte nüfus hesabı.
+- Echo ödülleri, düşük şans serilerini telafi etme ve bölgesel ganimetin dağılımı.
+- Yarım bırakılan zindanların kaydı ve demoda test edilecek kapsam.

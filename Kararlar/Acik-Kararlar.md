@@ -6,7 +6,7 @@
 
 - [ ] Zorunlu yenilginin sahneye geçişi ve büyük savaşlarda aktif birlik sayısı belirlenecek.
 
-- [ ] Dinlenince düşmanların topluca geri gelmesi istenmiyor. Hiç yeniden doğmamaları değerlendiriliyor. Kesin kural, gece ve gündüzün oynanış etkileri ve saat cinsinden süre hedefi açık.
+- [ ] [[16-Farm]] için yenilenme aralıkları, ikinci ziyaret sonrası yoğunluk ve Echo ödülleri açık. Ayrıca gece ve gündüzün oynanış etkileri ve saat cinsinden süre hedefi açık.
 
 - [ ] Fanuel ile Marcus’un olası karşılaşması, Ignis’in uyuduğu yer ve koruyucu taşıma yöntemi.
 - [ ] Harita bilgisinin nasıl korunduğu ve Ignis’in Lahit sonrasındaki akıbeti.

@@ -16,3 +16,8 @@ Aktifken gelecek sabit. Hedef dört saniye önceden görmektir. Normal düşmand
 
 
 [[Savas]] · [[Iblisler]]
+
+## Farklı düşman türlerine karşı · 29 Aralık 2026
+Holy bütün canlı türlerine hasar verir. Ayrı hasar türü olan Beyaz Alev özellikle iblislere ve lanetli canlılara karşı güçlüdür. Maske yalnızca iblisleri etkiler.
+
+Miranda, Üçüncü Göz ile yaklaşan tehdidi takıma bildirir, kül askerlerini yönlendirir ve ışıkla düşmanları kör edebilir. Pray ile takım güçlendirmesi ve savunma sağlar. Miracle Book ilerledikçe seçeneklerini genişletir. İblislere özgü dua etkileri korunur. [[16-Farm]]

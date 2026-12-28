@@ -11,4 +11,17 @@
 **Geçici yaklaşım.** Para bittiğinde şimdilik ceza yok. Miranda'nın ekibi bir işe veya ganimeti satılabilecek bir zindana yönlendirmesi ve hırsızlık mekaniği fikir aşamasında.
 
 
-[[Kamp]] · [[Iliskiler]]
+## Eşya nadirliği · 29 Aralık 2026
+
+| Sınıf | Renk |
+|---|---|
+| Common | Beyaz |
+| Uncommon | Yeşil |
+| Rare | Mavi |
+| Epic | Mor |
+| Legendary | Turuncu |
+| Sacred Relic | Kırmızı |
+
+Unique kademesi yok. Bölgesel eşyaların kendine has etkileri olabilir. Aynı takının farklı kopyaları farklı rastgele özellikler taşıyabilir. Özellik sayıları ve aralıkları henüz belirlenmedi. Daybringer gibi hikâye emanetleri standart rastgele ganimet havuzunun dışında kalır.
+
+[[16-Farm]] · [[Kamp]] · [[Iliskiler]]

@@ -6,6 +6,7 @@
 - 2026-12-28 · Uzun sohbetler için konu notları ve numaralı görev/rapor akışı istendi. Koordinasyon deposu herkese açık. [[Kurulum]]
 
 - 2026-12-29 · Kısa oynanabilir günlük yaşam ve kısmi çatışmadan sonra arabayla kaçış. [[15-Rota]]
-- 2026-12-29 · Yüksek fantastik bölge ve tür çeşitliliği, çok sayıda av alanı. Ayrıntılı hikâye ertelendi. [[16-Farm]] içindeki yenilenme kuralları öneridir.
+- 2026-12-29 · Yüksek fantastik bölge ve tür çeşitliliği, çok sayıda av alanı. Ayrıntılı hikâye ertelendi. İlk yenilenme önerisi aşağıdaki kararla değişti.
+- 2026-12-29 · [[16-Farm]] gün bazlı yenilenme, düşük ikinci ziyaret yoğunluğu ve kalıcı boss ölümleri. [[Ekonomi]] altı nadirlik, rastgele özellikler. [[Emanetler]] Miranda’nın türden bağımsız katkısı.
 
 Yeni kayıt biçimi — tarih · karar / öneri / ertelendi · hangi kararın değiştiği · ilgili not bağlantısı · varsa görev kimliği.
