@@ -3,7 +3,7 @@
 
 **Kapsam** — Şefin atadığı bağımsız geliştirme ve hata düzeltmeleri
 
-**Sıradaki görev** — Yok. Son numara: 005.
+**Aktif görev** — G-codex-006 · Doğrudan kullanıcı talebi · Şef incelemesi bekleniyor.
 
 **Gerektiğinde başvur** — [[Oyun]]
 
@@ -15,3 +15,5 @@
 Rapor yolu `Raporlar/codex/R-codex-NNN.md`. NNN görev numarasıdır.
 
 Şef kabulü: PR #11 main'e birleştirildi (4d732f6). Windows yayın ve kullanıcı testi bekliyor.
+
+Son numara 006 · sg/codex-006 · 262e016 · [PR #14](https://github.com/bsezgin3547-coder/sacred-grace/pull/14) açık. [[R-codex-006]] · Düşman hasarı ve iksir kontrolleri düzeltildi. 221 kontrol, holy_vfx ve iki platformun yerel oyun exportları geçti.
