@@ -8,9 +8,9 @@ Altyapı ve demo hazırlığı. [[24-Demo]] ilk kapsamı belirlendi. Ekip içi p
 |---|---|
 | [[Rol-sef|Şef GPT]] | [[25-Devir]] hazır. [[24-Demo]] arena kapsamı ve F8 onaylandı; ilk altyapı işi kabul edildi. [[G-codex-002]] ve [[G-vfx-001]] teslim edildi; birleştirildi; kullanıcı denemesi bekleniyor; [[G-karakter-001]] ve [[G-codex-003]] prototip olarak kabul edildi, Build 7 kullanıcı geri bildirimi alındı; [[G-codex-004]] teslim ve merge; yeni Windows testi bekliyor. |
 | [[Rol-level|Bölge tasarımı]] | Alanlar belirlendi. Yerleşim açık. |
-| [[Rol-karakter|Karakter tasarımı]] | MakeHuman yüz/cilt editörü yayında (uzman raporu); [[G-karakter-001]] arena modeli birleştirildi; [[G-karakter-002]] erkek ve saç; yeni Claude oturumunda kod erişimi engelli. |
+| [[Rol-karakter|Karakter tasarımı]] | MakeHuman yüz/cilt editörü yayında (uzman raporu); [[G-karakter-001]] arena modeli birleştirildi; [[G-karakter-002]] erkek ve saç çalışıyor; kullanıcı erişim engelini çözdüğünü bildirdi. |
 | [[Rol-dusman|Boss ve mob]] | Altı düşman rolü ve bir boss onaylandı. Model ve rig kontrolleri bekliyor. |
-| [[Rol-vfx|VFX]] | [[G-vfx-001]] teslim edildi: Holy Axe ve Warhammer, yalnız VFX Lab; PR #6 birleştirildi, görsel onay bekleniyor. |
+| [[Rol-vfx|VFX]] | [[G-vfx-001]] teslim edildi: Holy Axe ve Warhammer, yalnız VFX Lab; PR #6 birleştirildi; [[G-vfx-002]] ana savaş entegrasyonu atandı. |
 | [[Rol-hikaye|Hikâye]] | [[15-Rota]] sonrası ayrıntılar ertelendi. |
 | [[Rol-motor|Motor]] | Prototip mevcut. Codex son demo altyapısını teslim etti; motor rolü beklemede. |
 | [[Rol-arge|Ar-Ge]] | Atama yok. Gemini veya erişimi olan başka bir sohbet üstlenebilir. |
@@ -27,8 +27,10 @@ Altyapı ve demo hazırlığı. [[24-Demo]] ilk kapsamı belirlendi. Ekip içi p
 
 | G-codex-004 | Kabul · birleştirildi | [[G-codex-004]] | [[R-codex-004]] | Windows kullanıcı testi |
 
-| G-karakter-002 | Engelli | [[G-karakter-002]] | [[R-karakter-002]] | Kod depo erişimi; aynı görevden devam |
+| G-karakter-002 | Çalışıyor | [[G-karakter-002]] | [[R-karakter-002]] (önceki engel) | Devam raporu r2 |
 | G-codex-005 | Atandı | [[G-codex-005]] | Bekleniyor | Masaüstü karakter editörü + launcher |
+
+| G-vfx-002 | Atandı | [[G-vfx-002]] | Bekleniyor | Dört kutsal silahı ana savaşa bağla |
 
 ## Kanıt ve sınırlar
 - [Oyun](https://sacred-grace.pages.dev/) · [Karakter editörü](https://sacred-grace.pages.dev/character-creator/) · [VFX Lab](https://sacred-grace.pages.dev/vfx-lab/)
@@ -49,4 +51,5 @@ Altyapı ve demo hazırlığı. [[24-Demo]] ilk kapsamı belirlendi. Ekip içi p
 - Kullanıcı isteği: MakeHuman erkek ve saç tamamlanmalı, yerel editör EXE ve son sürüm launcher. CharMorph ana dörtlü için aday araştırma/pilot; henüz araç kararı kesin değil. Sırada kıyafet/GLB ve CharMorph Miranda denemesi. Kod deposu private; erişim genişletme yok, güvenli GitHub oturumu.
 - [Build-8](https://github.com/bsezgin3547-coder/sacred-grace/releases/tag/build-8) yayınlandı (dca7bda).
 - Karakter uzmanı yeni oturumda private kod deposuna erişemedi; kod değişikliği yok. Engelli raporu kullanıcıdan alınarak Şef tarafından kasaya kaydedildi. Erişim sağlandığında aynı 002 görevini sürdür, devam raporu R-karakter-002-r2.
+- Kullanıcı G-karakter-002'nin erişim engelini giderdiğini ve çalıştığını bildirdi. VFX 002 bağımsız üçüncü çalışma; karakter ve paketleme alanlarıyla çakışmayacak.
 - Durum tarihli bir özettir. Güncel rapor için [[Protokol]] adımlarını uygula.
