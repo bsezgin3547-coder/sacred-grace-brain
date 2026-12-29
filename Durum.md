@@ -1,20 +1,20 @@
 # Sacred Grace · Durum
 [[Basla]] · [[Dizin]] · [[Acik-Kararlar]] · [[15-Rota]]
 
-**29 Aralık 2026 · Build 7 düzeltmeleri — birleştirildi**  
+**29 Aralık 2026 · Karakter üretimi ve Windows araçları — atandı**  
 Altyapı ve demo hazırlığı. [[24-Demo]] ilk kapsamı belirlendi. Ekip içi prototipte önce arena, ardından küçük köy, orman ve zindan. Taşınan eski işler yeni görev istatistiğine dahil edilmedi.
 
 | Sorumlu | Son bilinen durum |
 |---|---|
 | [[Rol-sef|Şef GPT]] | [[25-Devir]] hazır. [[24-Demo]] arena kapsamı ve F8 onaylandı; ilk altyapı işi kabul edildi. [[G-codex-002]] ve [[G-vfx-001]] teslim edildi; birleştirildi; kullanıcı denemesi bekleniyor; [[G-karakter-001]] ve [[G-codex-003]] prototip olarak kabul edildi, Build 7 kullanıcı geri bildirimi alındı; [[G-codex-004]] teslim ve merge; yeni Windows testi bekliyor. |
 | [[Rol-level|Bölge tasarımı]] | Alanlar belirlendi. Yerleşim açık. |
-| [[Rol-karakter|Karakter tasarımı]] | MakeHuman yüz/cilt editörü yayında (uzman raporu); [[G-karakter-001]] arena model denemesi birleştirildi; animasyon ve gerçek cihaz denemesi bekliyor. |
+| [[Rol-karakter|Karakter tasarımı]] | MakeHuman yüz/cilt editörü yayında (uzman raporu); [[G-karakter-001]] arena modeli birleştirildi; [[G-karakter-002]] erkek ve saç atandı. |
 | [[Rol-dusman|Boss ve mob]] | Altı düşman rolü ve bir boss onaylandı. Model ve rig kontrolleri bekliyor. |
 | [[Rol-vfx|VFX]] | [[G-vfx-001]] teslim edildi: Holy Axe ve Warhammer, yalnız VFX Lab; PR #6 birleştirildi, görsel onay bekleniyor. |
 | [[Rol-hikaye|Hikâye]] | [[15-Rota]] sonrası ayrıntılar ertelendi. |
 | [[Rol-motor|Motor]] | Prototip mevcut. Codex son demo altyapısını teslim etti; motor rolü beklemede. |
 | [[Rol-arge|Ar-Ge]] | Atama yok. Gemini veya erişimi olan başka bir sohbet üstlenebilir. |
-| [[Rol-codex|Codex]] | [[G-codex-001]] kabul edildi, [[G-codex-002]] kabul edildi; [[G-codex-003]] prototip kabul · [[G-codex-004]] kabul · birleştirildi. |
+| [[Rol-codex|Codex]] | [[G-codex-001]] kabul edildi, [[G-codex-002]] kabul edildi; [[G-codex-003]] prototip kabul · [[G-codex-004]] kabul · [[G-codex-005]] editör/launcher atandı. |
 
 ## Görev panosu
 | Kimlik | Durum | Görev | Rapor | Sonraki adım |
@@ -26,6 +26,9 @@ Altyapı ve demo hazırlığı. [[24-Demo]] ilk kapsamı belirlendi. Ekip içi p
 | G-codex-003 | Prototip kabul · birleştirildi | [[G-codex-003]] | [[R-codex-003]] | Birleşik cihaz testi; sanat ve varlık bağlama |
 
 | G-codex-004 | Kabul · birleştirildi | [[G-codex-004]] | [[R-codex-004]] | Windows kullanıcı testi |
+
+| G-karakter-002 | Atandı | [[G-karakter-002]] | Bekleniyor | Erkek model + saç |
+| G-codex-005 | Atandı | [[G-codex-005]] | Bekleniyor | Masaüstü karakter editörü + launcher |
 
 ## Kanıt ve sınırlar
 - [Oyun](https://sacred-grace.pages.dev/) · [Karakter editörü](https://sacred-grace.pages.dev/character-creator/) · [VFX Lab](https://sacred-grace.pages.dev/vfx-lab/)
@@ -43,4 +46,6 @@ Altyapı ve demo hazırlığı. [[24-Demo]] ilk kapsamı belirlendi. Ekip içi p
 - Codex 003: 221 kontrol, hedefli testler ve iki export rapora göre geçti. 500 düşman başsız 28,50 ms/adım, 200 13,73 ms; gerçek render/FPS/Windows yanıt sorunu doğrulanmadı. Demo Rotası köy/orman/zindan/boss geçici içerik. [Birleşik Windows derlemesi](https://github.com/bsezgin3547-coder/sacred-grace/actions/runs/52534644995) başlatıldı.
 - Build 7 Windows 45,7 MB yayın tamamlandı; kullanıcı denemesinde mermi/isabet görünümü, auto attack stamina ve tam ekran sorunları bildirildi. [[G-codex-004]]. Önceki 39 MB eski paket ile karışmış.
 - [PR #9](https://github.com/bsezgin3547-coder/sacred-grace/pull/9) merge dca7bda. Mermi temas sırası, normal saldırı regen gecikmesi 0,28 sn, F11 ve kalıcı ekran seçimi, VERSION.txt. Uzman hedefli testler ve Windows export geçti; gerçek cihaz ve birleşik yayın testi ayrı. Sonraki öneri: tek karakter animasyonları, kutsal kılıç/balta/tokmak entegrasyonu; ardından tek gerçek düşman ve arena çevresi.
+- Kullanıcı isteği: MakeHuman erkek ve saç tamamlanmalı, yerel editör EXE ve son sürüm launcher. CharMorph ana dörtlü için aday araştırma/pilot; henüz araç kararı kesin değil. Sırada kıyafet/GLB ve CharMorph Miranda denemesi. Kod deposu private; erişim genişletme yok, güvenli GitHub oturumu.
+- [Build-8](https://github.com/bsezgin3547-coder/sacred-grace/releases/tag/build-8) yayınlandı (dca7bda).
 - Durum tarihli bir özettir. Güncel rapor için [[Protokol]] adımlarını uygula.
