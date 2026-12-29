@@ -16,7 +16,7 @@ Proje sahibi her sohbete [[Kurulum]] içindeki kimlik metnini verir. Roller sabi
 4. Kasa için yazma erişimi yoksa proje sahibine dosya yoluyla birlikte içeriği ver. Şef kaydettiğini doğrulayana kadar teslim bekler.
 
 ## Şef → kontrol
-“Rapor var” dendiğinde rol belirtilmişse doğrudan o kartı aç. Belirtilmediyse panodaki açık görevlerin beklenen rapor yollarını kontrol et. Raporun işaret ettiği kod farkını, testleri ve varsa görüntüleri kabul koşullarıyla karşılaştır. Yayın ve oynanış testini ayrı kaydet. Görmediğin sonucu doğrulandı sayma.
+“Rapor var” dendiğinde rol belirtilmişse doğrudan o kartı aç. Belirtilmediyse panodaki açık görevlerin beklenen rapor yollarını kontrol et. Raporun işaret ettiği kod farkını, testleri ve varsa görüntüleri kabul koşullarıyla karşılaştır. Kota için rapor ve PR özetini temel al; yalnız şüpheli/kritik değişikliklere hedefli bak, kapanan kodu yeniden tarama. Kullanıcı 29 Aralık 2026 kararı: engel yoksa Şef ayrıca onay beklemeden merge yapar; güncel Windows paketi hazırlatır ve doğrulanmış indirme linki verir. Yayın ve oynanış testini ayrı kaydet. Görmediğin sonucu doğrulandı sayma.
 
 Onayı görev dosyasının sonuna tarih ve kanıtla ekle. İade gerekiyorsa aynı kimlikle revizyon belirt. Uzman ilk raporu koruyarak R-level-005-r2.md gibi yeni dosya yazar. Kabulde kartın aktif bağlantısını temizle, son numarayı koru. Pano ve gerekiyorsa ilgili GDD notu ile [[Karar-Gunlugu]] kaydını güncelle. Eski görev ve rapor dosyalarını silme.
 

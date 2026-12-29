@@ -3,13 +3,13 @@
 
 **Kapsam** — Kutsal efektler ve VFX Lab
 
-**Aktif görev** — [[G-vfx-001]] · `Gorevler/vfx/G-vfx-001.md` · Teslim edildi; inceleme.
+**Sıradaki görev** — Yok. Son numara: 001.
 
 **Gerektiğinde başvur** — [[Gorsel-Yon]] · [[Savas]] · [[Yetenek]]
 
 **Devir** — Tek ve yüzen kılıçlar korunacak. Balta ve tokmak VFX Lab prototipi teslim edildi; el ve kanatlar beklemede. Ana oyun entegrasyonu yok.
 
 ## Çalışma kaydı
-Son güncelleme 2026-12-29. Son numara: 001. Dal: `sg/vfx-001`, commit `2cfd0b1`. [PR #6](https://github.com/bsezgin3547-coder/sacred-grace/pull/6) Şef açtı, merge yok. [[R-vfx-001]] geçici Şef teslim kaydı; Claude token'ı PR ve kasa yazma yetkilerini içermiyor. Sırada kullanıcı merge kararı, görsel/performans doğrulaması ve gerekirse tam uzman raporu. Aktif işte görev, dal, son adım, engel ve sıradaki adımı burada tut. Rapor beklerken aynı görevi yeniden başlatma.
+Son güncelleme 2026-12-29. Son numara: 001. Dal: `sg/vfx-001`, commit `2cfd0b1`. [PR #6](https://github.com/bsezgin3547-coder/sacred-grace/pull/6) Şef açtı ve birleştirdi (7acf7cc). [[R-vfx-001]] geçici Şef teslim kaydı; Claude token'ı PR ve kasa yazma yetkilerini içermiyor. Sırada görsel/performans doğrulaması ve gerekirse tam uzman raporu. Aktif işte görev, dal, son adım, engel ve sıradaki adımı burada tut. Rapor beklerken aynı görevi yeniden başlatma.
 
 Rapor yolu `Raporlar/vfx/R-vfx-NNN.md`. NNN görev numarasıdır.

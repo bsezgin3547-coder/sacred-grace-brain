@@ -51,4 +51,4 @@
 - Kota verimli: tek görev ve PR, iki aşama; ilk bölüm çalışmadan ikinciye geçme, ara çalışan commit bırak. Hedefli kod, mevcut sistemleri koru; gereksiz paralel alt ajan ve tekrar test yok. Kota/ortam kesilirse son çalışan commit, tamamlanan alt sistemler ve kalanları kart/raporda belirt.
 
 ## Şef incelemesi
-Bekliyor.
+29 Aralık 2026: prototip uygulaması kabul; PR #5 merge ef56aac. Rapor 221/221; kaynak incelemesi yapıldı, tekrar çalıştırılmadı. Windows yanıt sorunu, hedef kilidi ve gerçek FPS doğrulanmadı; ayrı kullanıcı testi bekliyor.

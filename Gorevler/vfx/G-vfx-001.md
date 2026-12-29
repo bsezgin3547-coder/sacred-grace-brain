@@ -26,3 +26,5 @@ Dal push, PR aç; merge yok. `Raporlar/vfx/R-vfx-001.md` ve güncel `Ekip/Rol-vf
 
 ## Şef incelemesi
 29 Aralık 2026: teslim dalı ve kaynak değişiklikleri incelendi. Sekiz dosya yalnız VFX Lab altında; kayıt [[R-vfx-001]]. PR #6 Şef tarafından açıldı. Görsel kalite, tekrar oynatma davranışı ve gerçek performans bağımsız doğrulanmadı. Kullanıcı merge kararı ve görsel onayı bekliyor; nihai kabul verilmedi.
+
+29 Aralık 2026: kullanıcı otomatik merge talimatı uyarınca lab prototipi kabul edilip PR #6 merge edildi (7acf7cc). Nihai görsel kabul/performans ölçümü ayrı bekliyor.
