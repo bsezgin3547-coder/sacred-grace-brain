@@ -3,7 +3,7 @@
 
 **Kapsam** — Model, yüz, ekipman görünümü ve rig
 
-**Aktif görev** — [[G-karakter-002]] · İnceleme; PR #12 Şef tarafından açıldı.
+**Sıradaki görev** — Yok. Son numara: 002. MakeHuman şimdilik beklemede.
 
 **Gerektiğinde başvur** — [[Modeller]] · [[Gorsel-Yon]]
 
@@ -15,3 +15,5 @@ Son güncelleme 2026-12-30. Görev 001: dal `sg/karakter-001`, commit `04b3fbf`,
 Rapor yolu `Raporlar/karakter/R-karakter-NNN.md`. NNN görev numarasıdır.
 
 30 Aralık 2026: PR #12 Şef tarafından açıldı, birleşik test ve kullanıcı kararı bekleniyor.
+
+30 Aralık 2026: PR #12 birleşti; Windows CI başarılı, gerçek kullanıcı testi bekleniyor. CharMorph bağımsız [[Rol-charmorph]] rolüne geçti.
