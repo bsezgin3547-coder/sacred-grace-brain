@@ -10,7 +10,7 @@ Altyapı ve demo hazırlığı. [[24-Demo]] ilk kapsamı belirlendi. Ekip içi p
 | [[Rol-level|Bölge tasarımı]] | Alanlar belirlendi. Yerleşim açık. |
 | [[Rol-karakter|Karakter tasarımı]] | Beklemede. MakeHuman temel modeli MPFB2 verileriyle çalışıyor. Önce mevcut yüz ve cilt çalışmasının raporunu bekle. CharMorph ve yükleme optimizasyonu henüz atanmadı. |
 | [[Rol-dusman|Boss ve mob]] | Altı düşman rolü ve bir boss onaylandı. Model ve rig kontrolleri bekliyor. |
-| [[Rol-vfx|VFX]] | Beklemede. Tek ve yüzen kılıçlar prototip. Balta, tokmak, el ve kanatlar için yeni iş başlatma. |
+| [[Rol-vfx|VFX]] | [[G-vfx-001]] atandı: Holy Axe ve Warhammer, yalnız VFX Lab. |
 | [[Rol-hikaye|Hikâye]] | [[15-Rota]] sonrası ayrıntılar ertelendi. |
 | [[Rol-motor|Motor]] | Prototip mevcut. Codex ortak altyapı üzerinde çalışacak; motor rolü beklemede. |
 | [[Rol-arge|Ar-Ge]] | Atama yok. Gemini veya erişimi olan başka bir sohbet üstlenebilir. |
@@ -20,7 +20,8 @@ Altyapı ve demo hazırlığı. [[24-Demo]] ilk kapsamı belirlendi. Ekip içi p
 | Kimlik | Durum | Görev | Rapor | Sonraki adım |
 |---|---|---|---|---|
 | G-codex-001 | Kabul · birleştirildi | [[G-codex-001]] | [[R-codex-001]] | Windows denendi; geri bildirim G-codex-002 |
-| G-codex-002 | Atandı | [[G-codex-002]] | `Raporlar/codex/R-codex-002.md` (bekleniyor) | Codex başlatılacak; iki teknik aşama, tek PR |
+| G-codex-002 | Çalışıyor | [[G-codex-002]] | `Raporlar/codex/R-codex-002.md` (bekleniyor) | Codex çalışıyor; iki teknik aşama, tek PR |
+| G-vfx-001 | Atandı | [[G-vfx-001]] | `Raporlar/vfx/R-vfx-001.md` (bekleniyor) | Claude başlatılacak; yalnız VFX Lab |
 
 ## Kanıt ve sınırlar
 - [Oyun](https://sacred-grace.pages.dev/) · [Karakter editörü](https://sacred-grace.pages.dev/character-creator/) · [VFX Lab](https://sacred-grace.pages.dev/vfx-lab/)
