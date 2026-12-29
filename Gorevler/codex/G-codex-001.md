@@ -1,0 +1,33 @@
+# G-codex-001 · Arena çekirdeği ve geliştirici altyapısı
+- Sorumlu ve tarih — Codex · 29 Aralık 2026
+- Hedef — Sacred Grace'in ilk bağımsız Combat Sandbox'ını, sonra uzmanların model, AI ve VFX ekleyebileceği çalışır altyapı olarak hazırla. Oyun sahibi önce altyapının sağlam olmasını istiyor; bu ilk uygulama ve kota denemesi.
+- Durum — Atandı. Aktif başka motor görevi yok. Mevcut Godot 4.8 GL Compatibility projesi, mantık/görsel ayrımı, kaynaklar, hasar, rütbe, yol bulma, grid/AI ve HUD korunacak. Sıfırdan motor yazma.
+- Kaynak notlar — Bu kasa: `GDD/24-Demo.md`, `GDD/Savas.md`, `GDD/20-Vurus.md`. Kod: [başlangıç sürümü feccc2c](https://github.com/bsezgin3547-coder/sacred-grace/commit/feccc2c517186bc3445177d789d8e574c7010f8b); `scripts/main.gd`, `scripts/logic/world.gd`, `unit.gd`, `hero.gd`, `scripts/view/level_view.gd`, `scripts/systems/input_actions.gd`, `scripts/ui/hud.gd`, `data/balance.json`. Yalnız gerektiğinde ilgili bağımlılıkları oku. Kod deposunun README ve varsa AGENTS kurallarını uygula.
+- Dal — Kod deposunda `sg/codex-001`, güncel main tabanlı; başlangıç SHA'sından fark varsa belirt. Kasa görev ve rapor için main. Ana dala kendin merge etme.
+- İzinli yollar — `scripts/logic/` (ilgili savaş, arena, birim, kaynak ve AI bağlantıları), `scripts/view/` (arena/aktör ve debug çizimi; karakter editörüne dokunma), `scripts/ui/` (arena/F8, HUD ve gerekli menü entegrasyonu), `scripts/main.gd`, `scripts/systems/input_actions.gd`, `scenes/` (arena ve ana giriş; karakter editörü hariç), `data/` (arena, yetenek ve savaş verileri; karakter presetleri ve hikâye içeriği hariç), `tests/run_tests.gd`, yeni hedefli test dosyaları, kısa kullanım dokümanı. Gerekli bir başka dosya varsa gerekçeyi raporla; kapsamı genişletme.
+
+## Uygulama
+1. Aynı Godot projesinde ayrı test sahnesi/modu oluştur. Ana menüden “Arena Testi” ile girilebilsin ve geri dönülebilsin; hikâye kaydını, envanterini veya ilerlemesini değiştirmesin. Geçici kutular ve sade arena yeterli. Eğitim kuklası ve az sayıda düşmanla anında oynanabilir olsun. Reset aynı başlangıç dizilimini, oyuncu/yoldaş/düşman durumunu, kaynakları, saldırıları, bekleme sürelerini, geçici etkileri ve debug durumunu belirlenen tutarlı varsayılana döndürsün.
+2. Mevcut savaş çekirdeğini genişlet: fare hedeflemesi ve basılı tutma, imlece yönlü saldırı, hafif hedef yardımı, saldırı başlangıç/etkinlik/toparlanma ve iptal durumu, gerçek mermi ve alan isabeti; veriden ayarlanabilir menzil, süre, kaynak tüketimi ve hasar. Uzakta Holy Sword, yakında ilk üç balta ve dördüncü alan etkili Warhammer. Vuruş başına tek hasar hesabı; menzil değişiminde zincir ve hedef kontrolü öngörülebilir olsun. Normal saldırı dash ile kesilebilsin; GDD gereği dash hasar bağışıklığı vermesin. Basılı tutma dash'i anında bozmasın. Hit stop için küçük ayarlanabilir mekanizma ve görsel/animasyon/VFX olay bağlantıları ekle; geçici basit görsel gösterim yeterli. Mevcut kritik, direnç, stamina, küre, adrenalin, dönüşüm, rütbe hesaplarını yeniden yazma; bunlara bağlan.
+3. F8 panelinin kullanılabilir temelini kur: dinamik düşman oluşturma (1–500 sınırı; mevcut kimliklerden altı arena rolüne uygun geçici prototipler ve boss test birimi), temizleme/reset; Marcus rütbesi, yoldaş ekle/çıkar (Miranda, Isolde, Demether için geçici birimler; özel AI bu görevde değil), ölümsüzlük, sonsuz stamina/adrenalin, normal/yavaş zaman, FPS ve birim sayısı, hitbox/hedef/AI durumu gibi temel aç/kapat tanılama. Yetenek açma altyapısı yalnız gerçekten kayıtlı/uygulanmış yetenekleri etkilesin; henüz olmayan yetenekleri çalışıyor gibi gösterme. F8 yalnız arena modunda erişilebilir olsun, debug çizimleri kapatılabilsin. Dinamik spawn, ölüm, temizleme ve reset sırasında grid, aktör görselleri ve hedef referansları tutarlı kalsın.
+4. İleri yeteneklere (telekinezi, dev el, mühür, yıldırım, kılıç yağmuru, kanatlı dash, ejderha ultisi, Üçüncü Göz), animasyonlara ve düşman/boss davranışlarına ortak, sade genişletme noktaları bırak: yetenek yaşam döngüsü/olayları, hedef ve darbe alanı, iptal, görsel ve AI bağlantıları. Henüz bu yeteneklerin tam mekaniklerini veya sahte tamamlanmış sürümlerini yazma. Mevcut kanat dönüşümünü koru. Sonraki uzmanların nereden bağlanacağını kısa belgeye ekle.
+
+## Kapsam dışı
+Nihai modeller, rig/retarget, VFX Lab düzenleme, yeni VFX/asset üretimi, gerçek düşman/boss fazları, özel yoldaş AI, köy/orman/zindan, hikâye, detaylı sayısal denge, karakter editörü, stat çarkı/ekonomi yeniden tasarımı, geniş refactor ve bağımsız performans optimizasyon projesi. Sonraki işler için ihtiyaçları raporla. Yeni tasarım kararı gerektiğinde geçici ve ayarlanabilir değerleri açıkça belirt; GDD'yi değiştirme.
+
+## Kabul ölçütleri
+- [ ] Ana menüden arena başlar; geri dönüş ve reset çalışır; normal oyunun kaydı ve mevcut sistemleri korunur.
+- [ ] Uzak kılıç mermisi isabet ettiğinde hasar verir; yakında üç balta ve dördüncü tokmak, alan isabetiyle ayırt edilir. Basılı tutma, menzil değişimi ve hedef ölümü tutarlı davranır.
+- [ ] Dash bekleyen normal saldırıyı iptal eder, iptal edilen saldırı sonradan hasar vermez; dash bağışıklığı yoktur; mevcut kaynak sistemi çalışır.
+- [ ] F8 kontrolleri prototipte çalışır; 1, 20, 40 ve 500 sınırı güvenle seçilebilir; 500 FPS garantisi değil, stres üst sınırı. En az 20 ve 40 birimde spawn/reset ve görünüm tutarlılığına bak. Yalnız erişilebilen ortamda ölçüm yap, başsız mantık süresini gerçek FPS diye sunma.
+- [ ] Yoldaş ekleme/çıkarma, ölümsüzlük ve kaynak seçenekleri, zaman ölçeği, rütbe ve debug aç/kapat işlevsel; varsa uygulanamayan öğeyi açıkça engelli olarak raporla. İleri güçlerin entegrasyon noktaları belgelenir.
+- [ ] Mevcut testlerden ilgili olanları güncelle (özellikle eski dash bağışıklığı beklentisi), savaş ve reset için gerekli hedefli testleri ekle; mevcut test paketini son çalışan sürümde bir kez ve ana sahne açılışını kontrol et. Mümkünse kısa gerçek oynanış denemesi; olmayan ortamı raporla. Aşırı test matrisi, tekrar tekrar tam paket veya gereksiz log taraması yapma.
+
+## Teslim
+- Kod dalını push et, PR açabiliyorsan main'e karşı aç (merge etme).
+- Kullanım adımlarını ve uzman entegrasyon noktalarını kısa dokümana ekle.
+- Kasada `Raporlar/codex/R-codex-001.md` ve `Ekip/Rol-codex.md` güncelle. Şablon: `Sablonlar/Rapor-Sablonu.md`. Commit/PR, koşul → test → sonuç, kalan eksikler ve erişim engellerini yaz. Kota nedeniyle kesilirsen son çalışan commit ve kaldığın adımı karta kaydet. Kasa yazma erişimi yoksa rapor içeriği ve yolunu kullanıcıya ver.
+- Kota verimliliği: doğrudan işe başla, bütün GDD/depo taraması ve gereksiz paralel ajanlar yok; küçük, çalışan değişiklikler yap. Kullanım miktarı araç tarafından görünmüyorsa tahmin uydurma.
+
+## Şef incelemesi
+Bekliyor.
