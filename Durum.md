@@ -1,20 +1,20 @@
 # Sacred Grace · Durum
 [[Basla]] · [[Dizin]] · [[Acik-Kararlar]] · [[15-Rota]]
 
-**29 Aralık 2026 · Ortak motor ve VFX Lab teslimleri — birleştirildi**  
+**29 Aralık 2026 · Son demo altyapı paketi — atandı**  
 Altyapı ve demo hazırlığı. [[24-Demo]] ilk kapsamı belirlendi. Ekip içi prototipte önce arena, ardından küçük köy, orman ve zindan. Taşınan eski işler yeni görev istatistiğine dahil edilmedi.
 
 | Sorumlu | Son bilinen durum |
 |---|---|
-| [[Rol-sef|Şef GPT]] | [[25-Devir]] hazır. [[24-Demo]] arena kapsamı ve F8 onaylandı; ilk altyapı işi kabul edildi. [[G-codex-002]] ve [[G-vfx-001]] teslim edildi; birleştirildi; kullanıcı denemesi bekleniyor; G-karakter-001 atandı. |
+| [[Rol-sef|Şef GPT]] | [[25-Devir]] hazır. [[24-Demo]] arena kapsamı ve F8 onaylandı; ilk altyapı işi kabul edildi. [[G-codex-002]] ve [[G-vfx-001]] teslim edildi; birleştirildi; kullanıcı denemesi bekleniyor; [[G-karakter-001]] çalışıyor; [[G-codex-003]] nihai demo altyapı paketi atandı. |
 | [[Rol-level|Bölge tasarımı]] | Alanlar belirlendi. Yerleşim açık. |
-| [[Rol-karakter|Karakter tasarımı]] | MakeHuman yüz/cilt editörü yayında (uzman raporu); [[G-karakter-001]] arena model denemesi atandı. |
+| [[Rol-karakter|Karakter tasarımı]] | MakeHuman yüz/cilt editörü yayında (uzman raporu); [[G-karakter-001]] arena model denemesi çalışıyor. |
 | [[Rol-dusman|Boss ve mob]] | Altı düşman rolü ve bir boss onaylandı. Model ve rig kontrolleri bekliyor. |
 | [[Rol-vfx|VFX]] | [[G-vfx-001]] teslim edildi: Holy Axe ve Warhammer, yalnız VFX Lab; PR #6 birleştirildi, görsel onay bekleniyor. |
 | [[Rol-hikaye|Hikâye]] | [[15-Rota]] sonrası ayrıntılar ertelendi. |
-| [[Rol-motor|Motor]] | Prototip mevcut. Codex ortak altyapıyı teslim etti; motor rolü beklemede. |
+| [[Rol-motor|Motor]] | Prototip mevcut. Codex son demo altyapısı üzerinde çalışacak; motor rolü beklemede. |
 | [[Rol-arge|Ar-Ge]] | Atama yok. Gemini veya erişimi olan başka bir sohbet üstlenebilir. |
-| [[Rol-codex|Codex]] | [[G-codex-001]] kabul edildi, [[G-codex-002]] teslim edildi; PR #5 birleştirildi. |
+| [[Rol-codex|Codex]] | [[G-codex-001]] kabul edildi, [[G-codex-002]] kabul edildi; [[G-codex-003]] atandı. |
 
 ## Görev panosu
 | Kimlik | Durum | Görev | Rapor | Sonraki adım |
@@ -22,7 +22,9 @@ Altyapı ve demo hazırlığı. [[24-Demo]] ilk kapsamı belirlendi. Ekip içi p
 | G-codex-001 | Kabul · birleştirildi | [[G-codex-001]] | [[R-codex-001]] | Windows denendi; geri bildirim G-codex-002 |
 | G-codex-002 | Kabul · birleştirildi | [[G-codex-002]] | [[R-codex-002]] | Windows oynanış denemesi |
 | G-vfx-001 | Prototip kabul · birleştirildi | [[G-vfx-001]] | [[R-vfx-001]] (geçici Şef kaydı) | Görsel onay ve ölçüm |
-| G-karakter-001 | Atandı | [[G-karakter-001]] | Bekleniyor | Tek mevcut model arena denemesi |
+| G-karakter-001 | Çalışıyor | [[G-karakter-001]] | Bekleniyor | Tek mevcut model arena denemesi |
+
+| G-codex-003 | Atandı | [[G-codex-003]] | Bekleniyor | Tek PR: varlık bağları, AI/boss, performans ve ortak demo |
 
 ## Kanıt ve sınırlar
 - [Oyun](https://sacred-grace.pages.dev/) · [Karakter editörü](https://sacred-grace.pages.dev/character-creator/) · [VFX Lab](https://sacred-grace.pages.dev/vfx-lab/)
@@ -35,4 +37,5 @@ Altyapı ve demo hazırlığı. [[24-Demo]] ilk kapsamı belirlendi. Ekip içi p
 - [PR #6](https://github.com/bsezgin3547-coder/sacred-grace/pull/6): Şef tarafından açıldı; yalnız sekiz VFX Lab dosyası. Tam görsel/performans kanıtı eksik. #5 merge ef56aac, #6 merge 7acf7cc. Görsel kabul ayrı.
 - Kullanıcı kararı: rapor sonrası yeterli kontrolle doğrudan merge, kota için yalnız rapor/PR özeti ve gerektiğinde hedefli inceleme. Şef yeni Windows paketini hazırlatır ve linkini verir.
 - Karakter uzmanı önceki işi bitirdiğini bildirdi: 36.924 üçgen, 56 kemik; GLB, gerçek FPS ve Windows test edilmemiş; saç, giysi, mimik ve LOD yok. Kaynak docs/CHARACTER_CREATOR.md.
+- Windows otomatik main derlemesi etkin; [build-5](https://github.com/bsezgin3547-coder/sacred-grace/releases/tag/build-5) yayımlandı. G-codex-003 sonrası yeni build beklenir.
 - Durum tarihli bir özettir. Güncel rapor için [[Protokol]] adımlarını uygula.
