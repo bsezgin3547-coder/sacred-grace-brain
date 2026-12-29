@@ -25,4 +25,4 @@ Dev el, kanatlar, yıldırım, mühür, ejderha, telekinezi, kılıç görselini
 Dal push, PR aç; merge yok. `Raporlar/vfx/R-vfx-001.md` ve güncel `Ekip/Rol-vfx.md`. Şablon `Sablonlar/Rapor-Sablonu.md`. Ekran görüntüsü veya kısa video yolu, PR/commit, deneme adımı, bilinen performans sınırlaması. Kasa yazma erişimi yoksa rapor içeriğini kullanıcıya dosya yolu ile ver. Yalnız ilgili lab dosyalarına odaklan; gereksiz geniş test/tarama yok.
 
 ## Şef incelemesi
-Bekliyor.
+29 Aralık 2026: teslim dalı ve kaynak değişiklikleri incelendi. Sekiz dosya yalnız VFX Lab altında; kayıt [[R-vfx-001]]. PR #6 Şef tarafından açıldı. Görsel kalite, tekrar oynatma davranışı ve gerçek performans bağımsız doğrulanmadı. Kullanıcı merge kararı ve görsel onayı bekliyor; nihai kabul verilmedi.
