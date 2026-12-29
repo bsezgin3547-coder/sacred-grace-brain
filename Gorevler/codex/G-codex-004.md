@@ -11,3 +11,6 @@
 - Tekil hedef ve hızlı mermi isabet/kaçırma örneği, kutu/model görünümünde isabet doğrulanabilir. Sürekli saldırı ve yenilenme testi, debug açık/kapalı ayrımı. F11 ve ayar saklama hedefli kontrol. En fazla ilgili testler ve bir export/smoke (gerçek cihaz yoksa belirt).
 - Üç düzeltmenin sonucu, test etmediğin Windows/FPS ve bilinen kalan sorunlar kısa rapor. `Raporlar/codex/R-codex-004.md` ve `Ekip/Rol-codex.md` güncelle. PR aç, merge etme. Şef merge ve Windows yayınını yapar.
 - Kota: yeni sistem, geniş tarama/performans çalışması, VFX üretimi ve tekrar tekrar tam test yok.
+
+## Şef incelemesi
+29 Aralık 2026: rapor ve PR #9 kabul; merge dca7bda. Hedefli testler, export ve Linux F11 denemesi uzman raporuna göre geçti; bağımsız yürütme yapılmadı. Gerçek Windows, FPS ve UI testi bekliyor. Gövde basit silindir; uzuv hitboxı yok. Stamina geçici denge.
