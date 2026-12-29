@@ -7,7 +7,7 @@ Altyapı ve demo hazırlığı. [[24-Demo]] ilk kapsamı belirlendi. Ekip içi p
 | Sorumlu | Son bilinen durum |
 |---|---|
 | [[Rol-sef|Şef GPT]] | [[25-Devir]] hazır. [[24-Demo]] arena kapsamı ve F8 onaylandı; ilk altyapı işi kabul edildi. [[G-codex-002]] ve [[G-vfx-001]] teslim edildi; birleştirildi; kullanıcı denemesi bekleniyor; [[G-karakter-001]] ve [[G-codex-003]] prototip olarak kabul edildi, Build 7 kullanıcı geri bildirimi alındı; [[G-codex-004]] teslim ve merge; yeni Windows testi bekliyor. |
-| [[Rol-level|Bölge tasarımı]] | Alanlar belirlendi. Yerleşim açık. |
+| [[Rol-level|Bölge tasarımı]] | [[G-level-001]] taş avlu arena ve eğitim kuklası kabul · PR #10 birleştirildi; diğer bölgeler geçici. |
 | [[Rol-karakter|Karakter tasarımı]] | MakeHuman yüz/cilt editörü yayında (uzman raporu); [[G-karakter-001]] arena modeli birleştirildi; [[G-karakter-002]] erkek ve saç çalışıyor; kullanıcı erişim engelini çözdüğünü bildirdi. |
 | [[Rol-dusman|Boss ve mob]] | Altı düşman rolü ve bir boss onaylandı. Model ve rig kontrolleri bekliyor. |
 | [[Rol-vfx|VFX]] | [[G-vfx-001]] teslim edildi: Holy Axe ve Warhammer, yalnız VFX Lab; PR #6 birleştirildi; [[G-vfx-002]] ana savaş entegrasyonu atandı. |
@@ -32,6 +32,8 @@ Altyapı ve demo hazırlığı. [[24-Demo]] ilk kapsamı belirlendi. Ekip içi p
 
 | G-vfx-002 | Atandı | [[G-vfx-002]] | Bekleniyor | Dört kutsal silahı ana savaşa bağla |
 
+| G-level-001 | Prototip kabul · birleştirildi | [[G-level-001]] | [[R-level-001]] | Arena görsel/Windows denemesi |
+
 ## Kanıt ve sınırlar
 - [Oyun](https://sacred-grace.pages.dev/) · [Karakter editörü](https://sacred-grace.pages.dev/character-creator/) · [VFX Lab](https://sacred-grace.pages.dev/vfx-lab/)
 - [Kodun kontrol edilen sürümü](https://github.com/bsezgin3547-coder/sacred-grace/tree/bde43844af3ba832f3a68b507d060ce2f68c5b27). Kılıçlar için ekran görüntüleri var. 2–13 FPS ölçüm ortamı belirsiz. Kendi cihazında doğrulanmış performans olarak aktarma.
@@ -52,4 +54,5 @@ Altyapı ve demo hazırlığı. [[24-Demo]] ilk kapsamı belirlendi. Ekip içi p
 - [Build-8](https://github.com/bsezgin3547-coder/sacred-grace/releases/tag/build-8) yayınlandı (dca7bda).
 - Karakter uzmanı yeni oturumda private kod deposuna erişemedi; kod değişikliği yok. Engelli raporu kullanıcıdan alınarak Şef tarafından kasaya kaydedildi. Erişim sağlandığında aynı 002 görevini sürdür, devam raporu R-karakter-002-r2.
 - Kullanıcı G-karakter-002'nin erişim engelini giderdiğini ve çalıştığını bildirdi. VFX 002 bağımsız üçüncü çalışma; karakter ve paketleme alanlarıyla çakışmayacak.
+- [PR #10](https://github.com/bsezgin3547-coder/sacred-grace/pull/10) merge 6996313. Kod/LFS dört dosya; uzman arena_scene ve Linux görüntü denemesi geçti, Windows/Web/FPS doğrulanmadı. Kullanıcı doğrudan görevlendirmiş; Codex 005 launcher işi ayrı ve açık.
 - Durum tarihli bir özettir. Güncel rapor için [[Protokol]] adımlarını uygula.
