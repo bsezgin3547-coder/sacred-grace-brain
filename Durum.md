@@ -1,12 +1,12 @@
 # Sacred Grace · Durum
 [[Basla]] · [[Dizin]] · [[Acik-Kararlar]] · [[15-Rota]]
 
-**29 Aralık 2026 · Windows denemesi ve ikinci altyapı görevi**  
+**29 Aralık 2026 · Ortak motor ve ileri savaş birleşik görev**  
 Altyapı ve demo hazırlığı. [[24-Demo]] ilk kapsamı belirlendi. Ekip içi prototipte önce arena, ardından küçük köy, orman ve zindan. Taşınan eski işler yeni görev istatistiğine dahil edilmedi.
 
 | Sorumlu | Son bilinen durum |
 |---|---|
-| [[Rol-sef|Şef GPT]] | [[25-Devir]] hazır. [[24-Demo]] arena kapsamı ve F8 onaylandı; ilk altyapı işi kabul edildi. Kullanıcı denemesi alındı; [[G-codex-002]] atandı. |
+| [[Rol-sef|Şef GPT]] | [[25-Devir]] hazır. [[24-Demo]] arena kapsamı ve F8 onaylandı; ilk altyapı işi kabul edildi. Kullanıcı denemesi alındı; [[G-codex-002]] atandı (ortak motor + ileri savaş). |
 | [[Rol-level|Bölge tasarımı]] | Alanlar belirlendi. Yerleşim açık. |
 | [[Rol-karakter|Karakter tasarımı]] | Beklemede. MakeHuman temel modeli MPFB2 verileriyle çalışıyor. Önce mevcut yüz ve cilt çalışmasının raporunu bekle. CharMorph ve yükleme optimizasyonu henüz atanmadı. |
 | [[Rol-dusman|Boss ve mob]] | Altı düşman rolü ve bir boss onaylandı. Model ve rig kontrolleri bekliyor. |
@@ -20,8 +20,7 @@ Altyapı ve demo hazırlığı. [[24-Demo]] ilk kapsamı belirlendi. Ekip içi p
 | Kimlik | Durum | Görev | Rapor | Sonraki adım |
 |---|---|---|---|---|
 | G-codex-001 | Kabul · birleştirildi | [[G-codex-001]] | [[R-codex-001]] | Windows denendi; geri bildirim G-codex-002 |
-
-| G-codex-002 | Atandı | [[G-codex-002]] | `Raporlar/codex/R-codex-002.md` (bekleniyor) | Codex başlatılacak |
+| G-codex-002 | Atandı | [[G-codex-002]] | `Raporlar/codex/R-codex-002.md` (bekleniyor) | Codex başlatılacak; iki teknik aşama, tek PR |
 
 ## Kanıt ve sınırlar
 - [Oyun](https://sacred-grace.pages.dev/) · [Karakter editörü](https://sacred-grace.pages.dev/character-creator/) · [VFX Lab](https://sacred-grace.pages.dev/vfx-lab/)
