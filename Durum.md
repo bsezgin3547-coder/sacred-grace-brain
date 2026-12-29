@@ -28,7 +28,7 @@ Altyapı ve demo hazırlığı. [[24-Demo]] ilk kapsamı belirlendi. Ekip içi p
 | G-codex-004 | Kabul · birleştirildi | [[G-codex-004]] | [[R-codex-004]] | Windows kullanıcı testi |
 
 | G-karakter-002 | Çalışıyor | [[G-karakter-002]] | [[R-karakter-002]] (önceki engel) | Devam raporu r2 |
-| G-codex-005 | Atandı | [[G-codex-005]] | Bekleniyor | Masaüstü karakter editörü + launcher |
+| G-codex-005 | Atandı | [[G-codex-005]] | Bekleniyor | Masaüstü karakter editörü + launcher (.pyw), tarih ve seçili PR merge |
 
 | G-vfx-002 | Atandı | [[G-vfx-002]] | Bekleniyor | Dört kutsal silahı ana savaşa bağla |
 
@@ -55,4 +55,5 @@ Altyapı ve demo hazırlığı. [[24-Demo]] ilk kapsamı belirlendi. Ekip içi p
 - Karakter uzmanı yeni oturumda private kod deposuna erişemedi; kod değişikliği yok. Engelli raporu kullanıcıdan alınarak Şef tarafından kasaya kaydedildi. Erişim sağlandığında aynı 002 görevini sürdür, devam raporu R-karakter-002-r2.
 - Kullanıcı G-karakter-002'nin erişim engelini giderdiğini ve çalıştığını bildirdi. VFX 002 bağımsız üçüncü çalışma; karakter ve paketleme alanlarıyla çakışmayacak.
 - [PR #10](https://github.com/bsezgin3547-coder/sacred-grace/pull/10) merge 6996313. Kod/LFS dört dosya; uzman arena_scene ve Linux görüntü denemesi geçti, Windows/Web/FPS doğrulanmadı. Kullanıcı doğrudan görevlendirmiş; Codex 005 launcher işi ayrı ve açık.
+- G-codex-005 güncellendi: .pyw tercih, oyun/editör için yayın ve güncelleme tarihi, kullanıcının seçtiği PR'ı main'e güvenli merge, yayın durumunu gösterme. Launcher merge yaptığında Şef kayıtları daha sonra rapora göre günceller.
 - Durum tarihli bir özettir. Güncel rapor için [[Protokol]] adımlarını uygula.
