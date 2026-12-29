@@ -22,3 +22,6 @@ Kendi araştırmanı da yap; daha uygun açık kaynak 3D VFX/texture/shader ara�
 ## Sınırlar
 Yeni VFX Lab kaynakları ve yeni efekt assetleri dışında oyun mekanikleri, düşman AI, modeller, haritalar, launcher/CI değişmesin. Gerekli lisansları kaydet. Kullanıcı görsel onayı öncesi mevcut savaş efektlerini değiştirme.
 Rapor: Raporlar/vfx/R-vfx-003.md. Ayrı PR aç, merge etme.
+
+## Kullanıcı geri bildirimi · devam (30 Aralık 2026)
+İlk görsel çalışma olumlu bulundu; henüz push edilmedi. Aynı dalda devam et, ilk çalışmayı kaybetme. Kalite çizgisini genişleten 4 özgün VFX animasyonu tasarla: kutsal kılıç yağmuru, kutsal yıldırım, kutsal mühür (zemin alanı), kanat dash (kısa silüet ve iz). Her birinde hazırlık/ana hareket/sönümlenme belirgin, izometrik kamerada okunabilir ve süreleri ayarlanabilir olsun. Oynanış mekaniklerini değiştirme. VFX Lab'da ayrı test seçenekleri olarak göster, ekran görüntüsü ve mümkünse hareketli önizlemeyle kendin değerlendir. Mevcut ilk pilotu ve eski efektleri koru. Sonuçları aynı dalda commit/push et, rapor ve PR hazırla; ana savaş entegrasyonuna henüz geçme.
