@@ -1,0 +1,12 @@
+# R-charmorph-001 · Bağımsız CharMorph Miranda pilotu
+- Görev ve tarih — [[G-charmorph-001]] · 30 Aralık 2026
+- Sonuç — incelemeye hazır; **Windows'ta denenmedi**
+- Değişen dosyalar ve commit/PR — `tools/charmorph-studio/`, `docs/character/charmorph-miranda.jpg`; dal `sg/charmorph-001`, commit 796dade, [PR #15](https://github.com/bsezgin3547-coder/sacred-grace/pull/15). Merge edilmedi.
+- Kurulum — `Baslat.cmd` → `kur.ps1`: Blender 4.5.11 (resmi .sha256), CharMorph v0.4.0-3 / e2e8748 (SHA256 sabit), CharMorph-db a8512ac (24 dosya, SHA256). Ayrı klasör `%LOCALAPPDATA%\SacredGraceCharStudio`.
+- Lisans — Taban Antonia, CC BY 3.0 (atıf zorunlu). Antonia dokuları kaynağı ayrıca belgelenmediği için kullanılmadı. İç çamaşırı modellerinin ayrı lisans notu yok, oyuna koymadan doğrulanmalı. MB-Lab AGPL, kullanılmadı. CharMorph ve araç kodu GPL-3.
+- Test (Linux, bpy 4.5.11) — 261 morf listelendi, 2 morf denendi; kayıt/yeniden açma şekli korudu ve morf sürdü. kur.ps1 veri/eklenti adımı PowerShell 7.4 ile `-SadeceVeri` geçti.
+- Test (Linux arayüz, Blender 4.0.2) — Kaydet, GLB, Yeni, Aç düğmeleri FINISHED; panel ekran görüntüsü alındı. Bu testten sonra yalnız geçici dosya silme satırı eklendi (yalnız sözdizimi kontrolü).
+- GLB/rig — 76.564 üçgen, 185 deform kemiği, görsel yok, 2,7 MB; Blender'a geri alınıp render edildi. Örnek GLB LFS sunucusuna erişilemediği için repoda değil; kullanıcıya sohbette verildi.
+- Proje sahibi nasıl dener? — PR dalını indir, `tools/charmorph-studio/Baslat.cmd` çift tık; README.
+- Test edilmeyenler / sorunlar — Windows (PowerShell 5.1, Blender indirme/açma, düğmeler); Godot aktarımı; animasyon/poz deformasyonu. Saç yer tutucu, saç çizgisi tırtıklı; morf sonrası yeniden seçilmeli. İç çamaşırında küçük ten taşması olabilir. Mimik, giysi, LOD yok. Marcus/Isolde/Demeter yok.
+- Sonraki adım — Windows kullanıcı denemesi; sonra gerçek saç varlığı ve doku lisansı; launcher bağlantısı ayrı görev.
