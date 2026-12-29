@@ -3,7 +3,7 @@
 
 **Kapsam** — Şefin atadığı bağımsız geliştirme ve hata düzeltmeleri
 
-**Aktif görev** — [[G-codex-005]] · `Gorevler/codex/G-codex-005.md` · Şef incelemesi bekleniyor.
+**Sıradaki görev** — Yok. Son numara: 005.
 
 **Gerektiğinde başvur** — [[Oyun]]
 
@@ -13,3 +13,5 @@
 29 Aralık 2026 · 001 ve 002 kabul edildi. [[G-codex-003]] · Son numara 003. `sg/codex-003` üzerinde A `c8a188c`, B `ec00e95`, C `20f8311` gönderildi. [PR #8](https://github.com/bsezgin3547-coder/sacred-grace/pull/8) birleştirildi (a4081bd). [[R-codex-003]] · 221 kontrol geçti, Web ve Windows paketleri doğrulandı. Windows çalıştırma, tarayıcı, fiziksel kol ve karakter dalıyla birleşik test bekliyor. Şef prototip teslimini kabul etti; Build 7 kullanıcı denemesi alındı. Son numara 004; sg/codex-004; mermi/hitbox, stamina ve tam ekran düzeltmeleri. [[R-codex-004]] · 8733e68 · [PR #9](https://github.com/bsezgin3547-coder/sacred-grace/pull/9) birleştirildi (dca7bda). Hedefli testler ve Windows export geçti. Şef rapor/PR özeti kabul; Build 8 yayınlandı. Son numara 005 · sg/codex-005 · [[G-codex-005]] · A cc8331d, B 79ba459, C 626d2ff. [PR #11](https://github.com/bsezgin3547-coder/sacred-grace/pull/11) açık. [[R-codex-005]] · Editör ve oyun exportları, ZIP kurulumu ve 6 hedefli test geçti. G-karakter-002 ile paylaşılan dosyada yalnız yerel hires yolu değişti. Şef incelemesi, Windows launcher EXE üretimi ve üçlü yayın cihaz kontrolü bekleniyor.
 
 Rapor yolu `Raporlar/codex/R-codex-NNN.md`. NNN görev numarasıdır.
+
+Şef kabulü: PR #11 main'e birleştirildi (4d732f6). Windows yayın ve kullanıcı testi bekliyor.

@@ -16,3 +16,6 @@ Basit özgün Tkinter native arayüz, Windows 10 x64: tek dosya `SacredGraceLaun
 - Test: mock gh/API ile açık PR, değişmiş SHA, draft, çakışma, eksik yetki, başarısız/başarılı merge sonucu; gerçek canlı PR'ı test amacıyla merge etme.
 ## Teslim
 Bir PR, üç aşama. Raporlar/codex/R-codex-005.md ve Ekip/Rol-codex.md. Test: oyun/editör EXE export/paket sözleşmesi, launcher güncelleme/kurulu/bozuk ZIP/ağ, PR merge durumları ve private oturum yok durumları (mock yeterli; gerçek Windows/GitHub test edilemediyse belirt). Release workflow ile doğrulama, kullanım talimatı. Merge etme. Kota: küçük arayüz ve mevcut araç kullanımı, kapsam dışı otomatik launcher self-update, telemetri, kurulum sihirbazı, oyun mekaniği, yeni model.
+
+## Şef incelemesi
+29 Aralık 2026: rapor ve PR #11 kabul; merge 4d732f6. Uzman hedefli test ve export başarılı; gerçek Windows, GH oturumu/merge ve CI paketi henüz doğrulanmadı. İlk launcher yayını bekliyor.
