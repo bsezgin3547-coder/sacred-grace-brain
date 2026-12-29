@@ -6,3 +6,6 @@
 - Oyunun Windows export'unun gereken model dosyalarını aldığını, karakter editörü büyük kaynaklarını gereksiz paketlemediğini kontrol et. GLB zorunlu değil; mevcut Godot CharacterModel doğrudan kullanılabilir. GLB gerekiyorsa shader/iskelet kaybını not et.
 - Kabul: arena açılır; model görünür ve hareket/yönü oyuncuyu takip eder; kutuya dönülebilir; çarpışma/savaş değişmez; model ve rig ölçüsü/üçgen/kemik sayısı, mümkünse kısa görüntü, hedefli açılış/Windows export testi sonuçları; gerçek cihaz FPS ölçülmediyse açıkça yaz.
 - Teslim: PR aç, merge etme. Raporlar/karakter/R-karakter-001.md ve Ekip/Rol-karakter.md güncelle. İzin engeli varsa dal/commit ve rapor içeriğini kullanıcıya ver. Kota için küçük görev, gereksiz GDD/kod taraması ve geniş test yok.
+
+## Şef incelemesi
+29 Aralık 2026: rapor ve PR #7 kabul; merge 076882a. Codex PR #8 sonrasında F8/model bağlantıları kaynakta mevcut. Model A pozunda, animasyon yok; yön testi ve Windows/FPS doğrulanmadı. Bir çalıştırmada 2 test hatası, sonraki 8'inde 0; nedeni belirsiz. Birleşik test bekliyor.

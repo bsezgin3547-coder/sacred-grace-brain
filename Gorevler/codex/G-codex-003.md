@@ -35,4 +35,4 @@ Nihai karakter/saç/giysi/rig ve animasyon klipleri, VFX/müzik/ses üretimi, ge
 `Raporlar/codex/R-codex-003.md`, `Ekip/Rol-codex.md`, PR ve dal `sg/codex-003`. Merge etme; Şef yapar. Rapor üç aşama bazında kısa tablo: yeni/yeniden kullanılan, nasıl test edilir, eksik, performans, asset bağlantısı, çakışma. Kota azalırsa çalışan ara commit bırak, tamamlanmamış aşamayı açıkça belirt ve aynı görevden sürdür. Gereksiz bütün GDD/kod taraması, alt ajanlar veya tekrarlı test yok. Doğrudan uygula, tasarım kararı gerektiren konu dışında kullanıcıyı durdurma.
 
 ## Şef incelemesi
-Bekliyor.
+29 Aralık 2026: rapor ve PR özeti kabul; karakter PR #7 ardından PR #8 merge a4081bd. Ortak F8/model bağlantısı main kaynakta korunuyor. 221 kontrol ve paketler uzman raporu, birleşik çalışma zamanı ve gerçek cihaz performansı doğrulanmadı; 500 başsız AI kare bütçesi aşıldı. Nihai sanat dışarıda. Prototip altyapısı teslim kabul, yayın ve cihaz testi ayrı.
