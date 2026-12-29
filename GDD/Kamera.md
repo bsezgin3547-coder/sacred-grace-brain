@@ -12,3 +12,5 @@
 
 
 [[Kayit]] · [[Kapi-Savasi]]
+
+**29 Aralık 2026 · Kullanıcı kontrol kararı.** Ayarlardan fareyle hareket veya WASD seçilebilir; tercih arena ve normal oyunda aynı ve kalıcı. Fare nişanı korunur. G-codex-002 bu altyapıyı uygular; oyun kolu daha sonra.

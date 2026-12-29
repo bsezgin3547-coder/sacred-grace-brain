@@ -31,3 +31,6 @@ Düşman türü ve 1–500 arası adet seçimi, Marcus’un rütbesi, yoldaş ek
 Aynı saldırıyı iki kez çalıştır. Göz kapalıyken hazırlık hareketi ve ses var, yerde alan işareti yok. Göz açıkken yalnız saldırının vuracağı bölge önceden belirir. İki denemede de darbe zamanı ve hasar alanı aynı kalır. Hazırlık kesilirse işaret anında silinir.
 
 [[25-Devir]] · [[Acik-Kararlar]]
+
+## 29 Aralık 2026 · Windows denemesi ve F8 kararı
+F8 geliştirici paneli yalnız arena ile sınırlı kalmayacak; tüm oynanabilir alanlarda mevcut olacak. İç test sırasında açık, kalıcı hikâye ilerlemesini debug işlemleriyle kirletmemeli. Kontrol seçimi [[Kamera]]. Kullanıcının kutu görselli Windows arena denemesi yaklaşık 250 FPS sakin, 85 birimde yaklaşık yarısı, 185 düşmanda 60 FPS ve 220 civarında 30–40 FPS; görselde 219 düşman/220 birim, 40 FPS. Yan yana iki grup farklı tepki verebiliyor; kalabalık oyuncuda yığılıyor. Görev Yöneticisi “Yanıt vermiyor” gösterirken oyun çalışmaya devam ediyor (sebep doğrulanmadı). [[G-codex-002]] bu sorunları ve ortak altyapıyı ele alır. Model/VFX performansı ve minimum cihaz sonucu değildir.

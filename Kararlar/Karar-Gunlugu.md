@@ -32,3 +32,5 @@ Yeni kayıt biçimi — tarih · karar / öneri / ertelendi · hangi kararın de
 - 2026-12-29 · [[24-Demo]] ekip içi, süre hedefi olmayan, hikâyeden bağımsız prototip. Önce arena, aynı küçük alanda köy, orman ve zindan. Üç yoldaş dahil. Geçici modeller kullanılabilir.
 
 - 2026-12-29 · [[24-Demo]] yetenekler, altı düşman rolü, boss, F8 ve arena görünümü onaylandı. [[Emanetler]] Üçüncü Göz saldırı alanı önizlemesiyle tanımlandı. [[25-Devir]] hazır.
+
+- 2026-12-29 · Karar · Hareket modu ayarlardan fare veya WASD olarak seçilir ve korunur. F8 yalnız arena değil bütün oynanabilir alanlarda çalışır. [[Kamera]] · [[24-Demo]] · [[G-codex-002]]
