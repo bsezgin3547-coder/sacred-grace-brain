@@ -3,7 +3,7 @@
 
 **Kapsam** — Şefin atadığı bağımsız geliştirme ve hata düzeltmeleri
 
-**Aktif görev** — [[G-codex-001]] · `Gorevler/codex/G-codex-001.md` · Çalışıyor.
+**Aktif görev** — [[G-codex-001]] · `Gorevler/codex/G-codex-001.md` · Şef incelemesi bekleniyor.
 
 **Gerektiğinde başvur** — [[Oyun]]
 
