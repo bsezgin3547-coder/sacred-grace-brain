@@ -3,7 +3,7 @@
 
 **Kapsam** — Kutsal efektler ve VFX Lab
 
-**Aktif görev** — [[G-vfx-002]] · İnceleme; PR #13 Şef tarafından açıldı.
+**Aktif görev** — [[G-vfx-003]] · Atandı. Son numara: 003.
 
 **Gerektiğinde başvur** — [[Gorsel-Yon]] · [[Savas]] · [[Yetenek]]
 
@@ -17,3 +17,5 @@ G-vfx-002: dal `sg/vfx-002`, commit `40eeb87`. Son adım: kod gönderildi, rapor
 Rapor yolu `Raporlar/vfx/R-vfx-NNN.md`. NNN görev numarasıdır.
 
 30 Aralık 2026: PR #13 Şef tarafından açıldı, birleşik test ve kullanıcı kararı bekleniyor.
+
+30 Aralık 2026: PR #13 birleşti, Windows CI başarılı. 003 araştırma ve görsel pilot; savaş efektleri görsel onaydan önce değişmesin. Web hedefi yok.
