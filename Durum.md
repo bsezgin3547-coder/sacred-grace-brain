@@ -1,12 +1,12 @@
 # Sacred Grace · Durum
 [[Basla]] · [[Dizin]] · [[Acik-Kararlar]] · [[15-Rota]]
 
-**29 Aralık 2026 · Demo altyapısı ve ilk karakter — birleştirildi**  
+**29 Aralık 2026 · Build 7 kullanıcı denemesi — hedefli düzeltmeler**  
 Altyapı ve demo hazırlığı. [[24-Demo]] ilk kapsamı belirlendi. Ekip içi prototipte önce arena, ardından küçük köy, orman ve zindan. Taşınan eski işler yeni görev istatistiğine dahil edilmedi.
 
 | Sorumlu | Son bilinen durum |
 |---|---|
-| [[Rol-sef|Şef GPT]] | [[25-Devir]] hazır. [[24-Demo]] arena kapsamı ve F8 onaylandı; ilk altyapı işi kabul edildi. [[G-codex-002]] ve [[G-vfx-001]] teslim edildi; birleştirildi; kullanıcı denemesi bekleniyor; [[G-karakter-001]] ve [[G-codex-003]] prototip olarak kabul edildi, birleşik oynanış ve yayın kontrolü bekliyor. |
+| [[Rol-sef|Şef GPT]] | [[25-Devir]] hazır. [[24-Demo]] arena kapsamı ve F8 onaylandı; ilk altyapı işi kabul edildi. [[G-codex-002]] ve [[G-vfx-001]] teslim edildi; birleştirildi; kullanıcı denemesi bekleniyor; [[G-karakter-001]] ve [[G-codex-003]] prototip olarak kabul edildi, Build 7 kullanıcı geri bildirimi alındı; [[G-codex-004]] hedefli düzeltme atandı. |
 | [[Rol-level|Bölge tasarımı]] | Alanlar belirlendi. Yerleşim açık. |
 | [[Rol-karakter|Karakter tasarımı]] | MakeHuman yüz/cilt editörü yayında (uzman raporu); [[G-karakter-001]] arena model denemesi birleştirildi; animasyon ve gerçek cihaz denemesi bekliyor. |
 | [[Rol-dusman|Boss ve mob]] | Altı düşman rolü ve bir boss onaylandı. Model ve rig kontrolleri bekliyor. |
@@ -14,7 +14,7 @@ Altyapı ve demo hazırlığı. [[24-Demo]] ilk kapsamı belirlendi. Ekip içi p
 | [[Rol-hikaye|Hikâye]] | [[15-Rota]] sonrası ayrıntılar ertelendi. |
 | [[Rol-motor|Motor]] | Prototip mevcut. Codex son demo altyapısını teslim etti; motor rolü beklemede. |
 | [[Rol-arge|Ar-Ge]] | Atama yok. Gemini veya erişimi olan başka bir sohbet üstlenebilir. |
-| [[Rol-codex|Codex]] | [[G-codex-001]] kabul edildi, [[G-codex-002]] kabul edildi; [[G-codex-003]] prototip kabul · PR #8 birleştirildi. |
+| [[Rol-codex|Codex]] | [[G-codex-001]] kabul edildi, [[G-codex-002]] kabul edildi; [[G-codex-003]] prototip kabul · [[G-codex-004]] atandı. |
 
 ## Görev panosu
 | Kimlik | Durum | Görev | Rapor | Sonraki adım |
@@ -24,6 +24,8 @@ Altyapı ve demo hazırlığı. [[24-Demo]] ilk kapsamı belirlendi. Ekip içi p
 | G-vfx-001 | Prototip kabul · birleştirildi | [[G-vfx-001]] | [[R-vfx-001]] (geçici Şef kaydı) | Görsel onay ve ölçüm |
 | G-karakter-001 | Prototip kabul · birleştirildi | [[G-karakter-001]] | [[R-karakter-001]] | Model/animasyon ve Windows denemesi |
 | G-codex-003 | Prototip kabul · birleştirildi | [[G-codex-003]] | [[R-codex-003]] | Birleşik cihaz testi; sanat ve varlık bağlama |
+
+| G-codex-004 | Atandı | [[G-codex-004]] | Bekleniyor | Mermi/isabet, stamina, tam ekran |
 
 ## Kanıt ve sınırlar
 - [Oyun](https://sacred-grace.pages.dev/) · [Karakter editörü](https://sacred-grace.pages.dev/character-creator/) · [VFX Lab](https://sacred-grace.pages.dev/vfx-lab/)
@@ -39,4 +41,5 @@ Altyapı ve demo hazırlığı. [[24-Demo]] ilk kapsamı belirlendi. Ekip içi p
 - Windows otomatik main derlemesi etkin; [build-5](https://github.com/bsezgin3547-coder/sacred-grace/releases/tag/build-5) yayımlandı. G-codex-003 sonrası yeni build beklenir.
 - [PR #7](https://github.com/bsezgin3547-coder/sacred-grace/pull/7) merge 076882a; [PR #8](https://github.com/bsezgin3547-coder/sacred-grace/pull/8) merge a4081bd. Ortak F8/model bağlantısı kaynakta mevcut; bağımsız yürütme yapılmadı. Karakter A pozunda kayıyor; bir test çalıştırmasında 2 belirsiz hata, sonraki 8 çalıştırmada 0.
 - Codex 003: 221 kontrol, hedefli testler ve iki export rapora göre geçti. 500 düşman başsız 28,50 ms/adım, 200 13,73 ms; gerçek render/FPS/Windows yanıt sorunu doğrulanmadı. Demo Rotası köy/orman/zindan/boss geçici içerik. [Birleşik Windows derlemesi](https://github.com/bsezgin3547-coder/sacred-grace/actions/runs/52534644995) başlatıldı.
+- Build 7 Windows 45,7 MB yayın tamamlandı; kullanıcı denemesinde mermi/isabet görünümü, auto attack stamina ve tam ekran sorunları bildirildi. [[G-codex-004]]. Önceki 39 MB eski paket ile karışmış.
 - Durum tarihli bir özettir. Güncel rapor için [[Protokol]] adımlarını uygula.
