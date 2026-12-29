@@ -27,10 +27,10 @@ Altyapı ve demo hazırlığı. [[24-Demo]] ilk kapsamı belirlendi. Ekip içi p
 
 | G-codex-004 | Kabul · birleştirildi | [[G-codex-004]] | [[R-codex-004]] | Windows kullanıcı testi |
 
-| G-karakter-002 | İnceleme | [[G-karakter-002]] | [[R-karakter-002-r2]] | PR #12; birleşik LFS/Windows test |
+| G-karakter-002 | Birleştirildi · Windows CI geçti | [[G-karakter-002]] | [[R-karakter-002-r2]] | PR #12; birleşik LFS/Windows test |
 | G-codex-005 | Kabul · birleştirildi | [[G-codex-005]] | [[R-codex-005]] | Windows launcher yayın ve gerçek cihaz testi |
 
-| G-vfx-002 | İnceleme | [[G-vfx-002]] | [[R-vfx-002]] | PR #13; birleşik LFS/Windows test |
+| G-vfx-002 | Birleştirildi · Windows CI geçti | [[G-vfx-002]] | [[R-vfx-002]] | PR #13; birleşik LFS/Windows test |
 
 | G-level-001 | Prototip kabul · birleştirildi | [[G-level-001]] | [[R-level-001]] | Arena görsel/Windows denemesi |
 
@@ -62,3 +62,12 @@ Altyapı ve demo hazırlığı. [[24-Demo]] ilk kapsamı belirlendi. Ekip içi p
 
 - **30 Aralık 2026 — Kullanıcı kararı:** Sacred Grace artık yalnızca masaüstü Windows oyunudur. Web/Cloudflare oynanabilirlik ve web export uyumluluğu bundan sonraki görevlerde kabul ölçütü değildir. Masaüstü launcher, Windows sürümü ve gerçek cihaz performansı önceliklidir. Mevcut web altyapısını bu kayıt tek başına silmez; gerekiyorsa ayrı teknik temizlik görevi açılır.
 - PR #13 (VFX), #14 (rastlantısal test düzeltmesi) ve #12 (erkek MakeHuman + saç) main ile birleştirildi; Windows run #13 başarılı. Kullanıcı görsel ve performans denemesi bekleniyor.
+
+## 30 Aralık 2026 — Yeni atamalar
+| Görev | Durum | Rol |
+|---|---|---|
+| [[G-charmorph-001]] | Atandı | [[Rol-charmorph]] · bağımsız araç pilotu |
+| [[G-level-002]] | Atandı | [[Rol-level]] · modüler zemin materyalleri |
+| [[G-dusman-001]] | Atandı | [[Rol-dusman]] · melee ve elit Behemoth |
+
+MakeHuman beklemede. Web hedefi kaldırıldı; Morgan beklemede. SFX üretimi Şef sohbetinde planlanacak.
