@@ -7,9 +7,9 @@
 
 **Gerektiğinde başvur** — [[Durum]] · [[Dizin]] · [[Acik-Kararlar]]
 
-**Devir** — [[25-Devir]] ve [[24-Demo]] güncel. Arenanın kapsamı onaylandı. İlk altyapı ve kota denemesi için [[G-codex-001]] atandı; profesyonel asset/AI işleri beklemede.
+**Devir** — [[25-Devir]] ve [[24-Demo]] güncel. Arenanın kapsamı onaylandı. İlk altyapı [[G-codex-001]] kabul edildi ve main'e birleştirildi. Kullanıcı önce kalan altyapı işlerini bitirmek, sonra VFX/model işlerine yoğunlaşmak istiyor.
 
 ## Çalışma kaydı
-Son güncelleme 2026-12-29. Codex görevi başlatılacak; `Raporlar/codex/R-codex-001.md` bekleniyor. Aktif işte görev, dal, son adım, engel ve sıradaki adımı burada tut. Rapor beklerken aynı görevi yeniden başlatma.
+Son güncelleme 2026-12-29. [[R-codex-001]] incelendi; PR #4 main'e birleştirildi. Sıradaki adım yayın/Windows denemesi ve sonraki ortak altyapı kapsamı. Aktif işte görev, dal, son adım, engel ve sıradaki adımı burada tut. Rapor beklerken aynı görevi yeniden başlatma.
 
 Rapor yolu `Raporlar/sef/R-sef-NNN.md`. NNN görev numarasıdır.

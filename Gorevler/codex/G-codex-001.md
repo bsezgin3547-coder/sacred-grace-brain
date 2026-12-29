@@ -30,4 +30,4 @@ Nihai modeller, rig/retarget, VFX Lab düzenleme, yeni VFX/asset üretimi, gerç
 - Kota verimliliği: doğrudan işe başla, bütün GDD/depo taraması ve gereksiz paralel ajanlar yok; küçük, çalışan değişiklikler yap. Kullanım miktarı araç tarafından görünmüyorsa tahmin uydurma.
 
 ## Şef incelemesi
-Bekliyor.
+29 Aralık 2026 — Kabul (altyapı prototipi). [PR #4](https://github.com/bsezgin3547-coder/sacred-grace/pull/4) ve ff5b96e kodu, görev ölçütleri ve test senaryoları incelendi. Codex 221 mevcut kontrolün ve iki hedefli arena betiğinin geçtiğini raporladı; Şef testleri yeniden çalıştırmadı. Kullanıcı onayı ile main'e birleştirildi: [17dc4ea](https://github.com/bsezgin3547-coder/sacred-grace/commit/17dc4ea13b2a61267c5ccc99ff4a1ea9c5aae7bf). Windows/web oynanışı, gerçek FPS ve manuel savaş hissi doğrulanmadı; canlı yayın sonucu ayrıca izlenecek. Yeni arena testleri yayın iş akışına henüz bağlı değil. Kullanıcının bildirdiği kota tüketimi yaklaşık haftalık %4, 5 saatlik %15. Sonraki öncelik: kalan ortak motor altyapısı; nihai VFX/model üretiminden önce.
