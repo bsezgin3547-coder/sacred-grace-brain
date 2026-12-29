@@ -27,10 +27,10 @@ Altyapı ve demo hazırlığı. [[24-Demo]] ilk kapsamı belirlendi. Ekip içi p
 
 | G-codex-004 | Kabul · birleştirildi | [[G-codex-004]] | [[R-codex-004]] | Windows kullanıcı testi |
 
-| G-karakter-002 | Çalışıyor | [[G-karakter-002]] | [[R-karakter-002]] (önceki engel) | Devam raporu r2 |
+| G-karakter-002 | İnceleme | [[G-karakter-002]] | [[R-karakter-002-r2]] | PR #12; birleşik LFS/Windows test |
 | G-codex-005 | Kabul · birleştirildi | [[G-codex-005]] | [[R-codex-005]] | Windows launcher yayın ve gerçek cihaz testi |
 
-| G-vfx-002 | Atandı | [[G-vfx-002]] | Bekleniyor | Dört kutsal silahı ana savaşa bağla |
+| G-vfx-002 | İnceleme | [[G-vfx-002]] | [[R-vfx-002]] | PR #13; birleşik LFS/Windows test |
 
 | G-level-001 | Prototip kabul · birleştirildi | [[G-level-001]] | [[R-level-001]] | Arena görsel/Windows denemesi |
 
@@ -57,4 +57,5 @@ Altyapı ve demo hazırlığı. [[24-Demo]] ilk kapsamı belirlendi. Ekip içi p
 - [PR #10](https://github.com/bsezgin3547-coder/sacred-grace/pull/10) merge 6996313. Kod/LFS dört dosya; uzman arena_scene ve Linux görüntü denemesi geçti, Windows/Web/FPS doğrulanmadı. Kullanıcı doğrudan görevlendirmiş; Codex 005 launcher işi ayrı ve açık.
 - G-codex-005 güncellendi: .pyw tercih, oyun/editör için yayın ve güncelleme tarihi, kullanıcının seçtiği PR'ı main'e güvenli merge, yayın durumunu gösterme. Launcher merge yaptığında Şef kayıtları daha sonra rapora göre günceller.
 - PR #11 merge 4d732f6; üç paket, .pyw/EXE, seçili PR merge, tarihler. Uzman 6 launcher testi ve iki export geçti; gerçek Windows/gh/merge ve Actions yayını doğrulanmadı. Kullanıcı artık her mesajda oyun linki istemiyor; yalnız gerektiğinde ve launcher ilk yayınında paylaş. Kısa rapor, hedefli sorgu, gereksiz tarama yok.
+- 30 Aralık 2026: karakter 002 r2 ve VFX 002 raporları teslim edildi. Uzmanların PR izni yok; Şef PR #12 (erkek/saç) ve #13 (VFX) açtı. Her iki dal mergeable; birleşik LFS/Windows testleri eksik, kullanıcı launcher üzerinden inceleyebilir. Henüz kabul/merge yok.
 - Durum tarihli bir özettir. Güncel rapor için [[Protokol]] adımlarını uygula.

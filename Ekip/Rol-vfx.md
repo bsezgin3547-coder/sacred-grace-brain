@@ -3,7 +3,7 @@
 
 **Kapsam** — Kutsal efektler ve VFX Lab
 
-**Aktif görev** — [[G-vfx-002]] · `Gorevler/vfx/G-vfx-002.md` · Teslim edildi, inceleme bekliyor ([[R-vfx-002]]).
+**Aktif görev** — [[G-vfx-002]] · İnceleme; PR #13 Şef tarafından açıldı.
 
 **Gerektiğinde başvur** — [[Gorsel-Yon]] · [[Savas]] · [[Yetenek]]
 
@@ -15,3 +15,5 @@ Son güncelleme 2026-12-29. Son numara: 001. Dal: `sg/vfx-001`, commit `2cfd0b1`
 G-vfx-002: dal `sg/vfx-002`, commit `40eeb87`. Son adım: kod gönderildi, rapor yazıldı. Engel: token PR açamıyor. Sıradaki: PR açılması, CI, görsel onay.
 
 Rapor yolu `Raporlar/vfx/R-vfx-NNN.md`. NNN görev numarasıdır.
+
+30 Aralık 2026: PR #13 Şef tarafından açıldı, birleşik test ve kullanıcı kararı bekleniyor.

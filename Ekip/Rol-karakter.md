@@ -3,7 +3,7 @@
 
 **Kapsam** — Model, yüz, ekipman görünümü ve rig
 
-**Aktif görev** — [[G-karakter-002]] · `Gorevler/karakter/G-karakter-002.md` · Kod gönderildi, PR ve CI bekliyor ([[R-karakter-002-r2]]).
+**Aktif görev** — [[G-karakter-002]] · İnceleme; PR #12 Şef tarafından açıldı.
 
 **Gerektiğinde başvur** — [[Modeller]] · [[Gorsel-Yon]]
 
@@ -13,3 +13,5 @@
 Son güncelleme 2026-12-30. Görev 001: dal `sg/karakter-001`, commit `04b3fbf`, [PR #7](https://github.com/bsezgin3547-coder/sacred-grace/pull/7) birleştirildi (076882a). Son adım: [[R-karakter-001]] yazıldı. Son numara 002; dal `sg/karakter-002`, uç `38ff983`, main birleştirildi. Kalan adım: PR aç, CI sonucunu kontrol et; merge yapılmadı. Rapor [[R-karakter-002-r2]]. Sonraki öneri kıyafet/GLB ve CharMorph pilotu; gerçek Windows/FPS ve GLB test edilmedi.
 
 Rapor yolu `Raporlar/karakter/R-karakter-NNN.md`. NNN görev numarasıdır.
+
+30 Aralık 2026: PR #12 Şef tarafından açıldı, birleşik test ve kullanıcı kararı bekleniyor.
