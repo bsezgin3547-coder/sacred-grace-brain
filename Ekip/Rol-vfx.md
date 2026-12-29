@@ -3,7 +3,7 @@
 
 **Kapsam** — Kutsal efektler ve VFX Lab
 
-**Aktif görev** — [[G-vfx-002]] · `Gorevler/vfx/G-vfx-002.md` · Atandı.
+**Aktif görev** — [[G-vfx-002]] · `Gorevler/vfx/G-vfx-002.md` · Teslim edildi, inceleme bekliyor ([[R-vfx-002]]).
 
 **Gerektiğinde başvur** — [[Gorsel-Yon]] · [[Savas]] · [[Yetenek]]
 
@@ -11,5 +11,7 @@
 
 ## Çalışma kaydı
 Son güncelleme 2026-12-29. Son numara: 001. Dal: `sg/vfx-001`, commit `2cfd0b1`. [PR #6](https://github.com/bsezgin3547-coder/sacred-grace/pull/6) Şef açtı ve birleştirdi (7acf7cc). [[R-vfx-001]] geçici Şef teslim kaydı; Claude token'ı PR ve kasa yazma yetkilerini içermiyor. Son numara 002; sg/vfx-002; mevcut dört kutsal silah efektini gerçek savaş döngüsüne bağla. Rapor Raporlar/vfx/R-vfx-002.md. Görsel onay prototip sonrasında kullanıcıda. Aktif işte görev, dal, son adım, engel ve sıradaki adımı burada tut. Rapor beklerken aynı görevi yeniden başlatma.
+
+G-vfx-002: dal `sg/vfx-002`, commit `40eeb87`. Son adım: kod gönderildi, rapor yazıldı. Engel: token PR açamıyor. Sıradaki: PR açılması, CI, görsel onay.
 
 Rapor yolu `Raporlar/vfx/R-vfx-NNN.md`. NNN görev numarasıdır.
