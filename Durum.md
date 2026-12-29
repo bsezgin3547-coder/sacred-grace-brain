@@ -59,3 +59,6 @@ Altyapı ve demo hazırlığı. [[24-Demo]] ilk kapsamı belirlendi. Ekip içi p
 - PR #11 merge 4d732f6; üç paket, .pyw/EXE, seçili PR merge, tarihler. Uzman 6 launcher testi ve iki export geçti; gerçek Windows/gh/merge ve Actions yayını doğrulanmadı. Kullanıcı artık her mesajda oyun linki istemiyor; yalnız gerektiğinde ve launcher ilk yayınında paylaş. Kısa rapor, hedefli sorgu, gereksiz tarama yok.
 - 30 Aralık 2026: karakter 002 r2 ve VFX 002 raporları teslim edildi. Uzmanların PR izni yok; Şef PR #12 (erkek/saç) ve #13 (VFX) açtı. Her iki dal mergeable; birleşik LFS/Windows testleri eksik, kullanıcı launcher üzerinden inceleyebilir. Henüz kabul/merge yok.
 - Durum tarihli bir özettir. Güncel rapor için [[Protokol]] adımlarını uygula.
+
+- **30 Aralık 2026 — Kullanıcı kararı:** Sacred Grace artık yalnızca masaüstü Windows oyunudur. Web/Cloudflare oynanabilirlik ve web export uyumluluğu bundan sonraki görevlerde kabul ölçütü değildir. Masaüstü launcher, Windows sürümü ve gerçek cihaz performansı önceliklidir. Mevcut web altyapısını bu kayıt tek başına silmez; gerekiyorsa ayrı teknik temizlik görevi açılır.
+- PR #13 (VFX), #14 (rastlantısal test düzeltmesi) ve #12 (erkek MakeHuman + saç) main ile birleştirildi; Windows run #13 başarılı. Kullanıcı görsel ve performans denemesi bekleniyor.
