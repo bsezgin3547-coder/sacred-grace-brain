@@ -3,7 +3,7 @@
 
 **Kapsam** — Şefin atadığı bağımsız geliştirme ve hata düzeltmeleri
 
-**Aktif görev** — [[G-codex-009]] · Atandı. Son numara 009.
+**Aktif görev** — [[G-codex-009]] · Çalışıyor. Son numara 009.
 
 **Gerektiğinde başvur** — [[Oyun]]
 
