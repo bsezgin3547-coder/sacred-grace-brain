@@ -1,0 +1,13 @@
+# R-codex-009 · Kül Manastırı ve maden rotası
+
+30 Aralık 2026 · [[G-codex-009]] · Şef incelemesine hazır. [PR #22](https://github.com/bsezgin3547-coder/sacred-grace/pull/22) · sg/codex-009 · main a4f691c → [0db2896](https://github.com/bsezgin3547-coder/sacred-grace/commit/0db28965a6e0ecf0f5b33918f2b596917fe39188). Merge yapılmadı.
+
+## Teslim
+
+- [Kılavuz, plan ve 10 gerçek Godot karesi](https://github.com/bsezgin3547-coder/sacred-grace/tree/sg/codex-009/docs/codex-009). Ana menü → Demo Rotası. M ile Grim, yeşil noktada kamp, pusu sonrası kuzey kolunda manastır, madene son 2,5 m yaya. Mühür, boss ve altın kapıdan köye dönüş.
+- Proje sahibinin sohbet içinde özgün çalışma ve Windows iznini doğruladığı iki Gothic arşivindeki 115 model ve 78 doku tarandı. Doğrudan SHA-256 eşleşmesi yok. 28 model ve 60 bağlı doku seçildi. Eski proje ayarları ve demoları alınmadı. Zemin PBR, Forest, Vesper, Hollow, kıyafet ve oyun sistemleri kullanıldı. 105 benzersiz LFS nesnesi yüklendi. 239 değişen dosya uzak Git ağacıyla karşılaştırıldı.
+- Köyde 12 konut/han, şapel, mezarlık, kuyu, demirci ve pazar var. Köy ve orman mevcut gidiş dönüş kapısını kullanıyor. Orman ana yol merkez çizgisi 1.110 m, Marcus 5 m/sn ile teorik 222 sn. Manastır aynı alanda isteğe bağlı elit avlusu. Maden ayrı yükleniyor. Zemin kabartısı görsel, hareket ve statik engeller mevcut düzlemsel Nav üzerinde. Görüş kesilince parça anlık gizlenir.
+- Ortak dosyalar Nav büyük alan engel sorgusu ve yol sadeleştirme, LevelView demo NPC ve sandık görünümü, Minimap ve Windows paket filtresi. DemoWorld araçta en yakın rota noktası ve manastır karşılaşması. Dövüş, boss, mob, VFX, CharMorph veya arena geliştirmesi yok.
+- Godot 4.8 Linux hedefli kontrolleri geçti. connected_world araç, kamp, pusu, elit, zindan, dönüş, üç yoldaş, antrenman ve kayıt. demo_route başarısız mühür, boss, ödül, F8 koruması. march_route ana ve yan yol açıklığı, doğuşlar, yürüyerek mühür–boss–köy. wardrobe dört görünüm, diyalog ve F8. Testlerde düşman ölümü hızlandırıldı. Görüntüler seçilen konumlarda hareketli oyun sahnesinden, plan aynı bölge verilerinden alındı.
+- llvmpipe 960×540 kare örnekleri, arayüz dahil çizim çağrıları köy 700, köprü 836, manastır 968, maden 372, göl 249. Hedef GPU ölçülmedi. Özellikle manastırda profil gerekli.
+- Windows x64 Sacred-Grace-009-Win64.zip sohbet teslimi. SHA-256 704ba80b8d7ef227d443b24ea9c5ee4e1389b3c9043a612e09fbc5b4b255b738. ZIP bütünlüğü geçti. EXE içinden çıkarılan PCK Linux Godot’ta köy–orman–zindan–köy yükledi. Editör dışa aktarımında sandbox soket ve simge uyarıları, bazı test çıkışlarında iki ObjectDB nesnesi uyarısı görüldü. Yerel Windows çalıştırması, fiziksel kullanıcı turu ve görsel onay bekleniyor. Geçici düşman modelleri aynen korundu. GDD değişikliği yok.
