@@ -3,7 +3,7 @@
 
 **Kapsam** — Şefin atadığı bağımsız geliştirme ve hata düzeltmeleri
 
-**Aktif görev** — Yok. Son numara 009.
+**Aktif görev** — [[G-codex-010]] · Atandı. Son numara 010.
 
 **Gerektiğinde başvur** — [[Oyun]]
 
@@ -33,3 +33,5 @@ Son numara 006 · sg/codex-006 · 262e016 · [PR #14](https://github.com/bsezgin
 30 Aralık 2026 · [[R-codex-009]] · sg/codex-009 · 0db2896 · [PR #22](https://github.com/bsezgin3547-coder/sacred-grace/pull/22) açık. Dört alan, Gothic içe aktarımı, hedefli tur ve Windows x64 paketi teslim edildi. Windows cihaz testi ve Şef incelemesi bekleniyor.
 
 Şef prototip kabulü: PR #22 main merge a044a69. Windows birleşik yayın, gerçek cihaz testi, görsel onay bekliyor.
+
+30 Aralık 2026 · Kullanıcı G-codex-009 haritasını görsel/oynanış ve performans açısından reddetti. [[G-codex-010]] atandı: yalnız son harita kaldırılacak; kamera, hareket, geçiş, collider, performans raporu, geniş sade grid demo ve bağımsız Asset Studio. Dal sg/codex-010.
