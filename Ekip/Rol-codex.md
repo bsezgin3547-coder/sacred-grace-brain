@@ -3,7 +3,7 @@
 
 **Kapsam** — Şefin atadığı bağımsız geliştirme ve hata düzeltmeleri
 
-**Aktif görev** — [[G-codex-009]] · Şef incelemesi bekleniyor. Son numara 009.
+**Aktif görev** — Yok. Son numara 009.
 
 **Gerektiğinde başvur** — [[Oyun]]
 
@@ -31,3 +31,5 @@ Son numara 006 · sg/codex-006 · 262e016 · [PR #14](https://github.com/bsezgin
 30 Aralık 2026 · G-codex-009 atandı: ilk gerçek demo haritası, köy–orman–manastır–mağara. Eski Gothic paketleri kullanıcı sağlayacak. Dal sg/codex-009.
 
 30 Aralık 2026 · [[R-codex-009]] · sg/codex-009 · 0db2896 · [PR #22](https://github.com/bsezgin3547-coder/sacred-grace/pull/22) açık. Dört alan, Gothic içe aktarımı, hedefli tur ve Windows x64 paketi teslim edildi. Windows cihaz testi ve Şef incelemesi bekleniyor.
+
+Şef prototip kabulü: PR #22 main merge a044a69. Windows birleşik yayın, gerçek cihaz testi, görsel onay bekliyor.
