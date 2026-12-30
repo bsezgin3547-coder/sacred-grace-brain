@@ -67,7 +67,7 @@ Altyapı ve demo hazırlığı. [[24-Demo]] ilk kapsamı belirlendi. Ekip içi p
 | Görev | Durum | Rol |
 |---|---|---|
 | [[G-charmorph-001]] | Ertelendi; PR #15 beklemede | [[Rol-charmorph]] · bağımsız araç pilotu |
-| [[G-level-002]] | Atandı | [[Rol-level]] · modüler zemin materyalleri |
+| [[G-level-002]] | Birleştirildi · prototip kabul | [[Rol-level]] · modüler zemin materyalleri |
 | [[G-dusman-001]] | Atandı | [[Rol-dusman]] · melee ve elit Behemoth |
 
 MakeHuman beklemede. Web hedefi kaldırıldı; Morgan beklemede. SFX üretimi Şef sohbetinde planlanacak.
@@ -75,3 +75,5 @@ MakeHuman beklemede. Web hedefi kaldırıldı; Morgan beklemede. SFX üretimi Ş
 - [[G-vfx-003]] atandı: yeni VFX tasarım araştırması, görsel pilot ve kıyaslama; ana savaş entegrasyonu sonraki kullanıcı onayına bağlı.
 
 - [[G-charmorph-002]] atandı: bağımsız editör yerine doğrudan yüksek kaliteli Miranda karakteri, Vitruvian, Lady Jessica görünüş referansı; görsel onay öncelikli.
+
+- PR #16 (12 PBR zemin materyali) birleşti: 936141c. Yaklaşık 42 MB import boyutu; kullanılmayan assetlerin Windows export kapsamı ileride düzenlenecek. Görsel kalite ve gerçek donanım testi bekliyor.
