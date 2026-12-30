@@ -77,3 +77,5 @@ MakeHuman beklemede. Web hedefi kaldırıldı; Morgan beklemede. SFX üretimi Ş
 - [[G-charmorph-002]] atandı: bağımsız editör yerine doğrudan yüksek kaliteli Miranda karakteri, Vitruvian, Lady Jessica görünüş referansı; görsel onay öncelikli.
 
 - PR #16 (12 PBR zemin materyali) birleşti: 936141c. Yaklaşık 42 MB import boyutu; kullanılmayan assetlerin Windows export kapsamı ileride düzenlenecek. Görsel kalite ve gerçek donanım testi bekliyor.
+
+- [[G-level-003]] atandı (Codex): özgün gotik mimari, han/kilise/dungeon dekorları; ayrı asset paketi, tam harita yok.
