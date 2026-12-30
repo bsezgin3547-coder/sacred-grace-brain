@@ -102,3 +102,5 @@ MakeHuman beklemede. Web hedefi kaldırıldı; Morgan beklemede. SFX üretimi Ş
 - **30 Aralık 2026 — Miranda gotik rahibe kıyafeti V1.1 birleştirildi:** [PR #31](https://github.com/bsezgin3547-coder/sacred-grace/pull/31), [[R-miranda-kiyafet]]. F8 ile parça parça giyilir; kayıtlı görünüm değişmedi. Windows denemesi, koşu/dash klibi ve LOD bekliyor.
 
 - **30 Aralık 2026 — Arazi sistemi (Terrain Lab) birleştirildi:** [PR #32](https://github.com/bsezgin3547-coder/sacred-grace/pull/32), [[R-terrain-lab-001]]. Terrain3D 1.1.0 tabanlı bağımsız laboratuvar; oyuna bağlı değil. Gerçek Windows GPU ölçümü ve görsel onay bekliyor.
+
+- **31 Aralık 2026 — Savaş ölçüsü sahneleri birleştirildi:** [PR #34](https://github.com/bsezgin3547-coder/sacred-grace/pull/34), [[R-combat-space-lab-001]]. 36 m ve 40 m savaş çapları doğrulandı, kamp aralığı için 28 m öneriliyor. Windows denemesi bekliyor.
