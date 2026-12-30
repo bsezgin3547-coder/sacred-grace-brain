@@ -106,3 +106,5 @@ MakeHuman beklemede. Web hedefi kaldırıldı; Morgan beklemede. SFX üretimi Ş
 - **31 Aralık 2026 — Savaş ölçüsü sahneleri birleştirildi:** [PR #34](https://github.com/bsezgin3547-coder/sacred-grace/pull/34), [[R-combat-space-lab-001]]. 36 m ve 40 m savaş çapları doğrulandı, kamp aralığı için 28 m öneriliyor. Windows denemesi bekliyor.
 
 - **31 Aralık 2026 — Ortak çevre shader'ı ve duvar kesme birleştirildi:** [PR #37](https://github.com/bsezgin3547-coder/sacred-grace/pull/37), [[R-env-shader-001]]. İki çizicide çalışıyor, oyuna henüz bağlı değil (U8, U9). Gerçek ekran kartı ölçümü bekliyor.
+
+- **30 Aralık 2026 — U8 oyuna bağlama birleştirildi:** [PR #38](https://github.com/bsezgin3547-coder/sacred-grace/pull/38), [[R-oyuna-baglama-001]]. Pişmiş bölge paketleri oyunda açılıyor; mevcut haritalar aynı. Gerçek ekran kartında yükleme ölçümü bekliyor.
