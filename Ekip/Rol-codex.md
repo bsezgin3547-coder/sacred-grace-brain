@@ -3,7 +3,7 @@
 
 **Kapsam** — Şefin atadığı bağımsız geliştirme ve hata düzeltmeleri
 
-**Aktif görev** — [[G-codex-008]] · Atandı. Son numara 008.
+**Aktif görev** — [[G-codex-008]] · Çalışıyor · sg/codex-008. Son numara 008.
 
 **Gerektiğinde başvur** — [[Oyun]]
 
