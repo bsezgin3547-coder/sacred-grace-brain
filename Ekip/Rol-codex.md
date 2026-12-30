@@ -3,7 +3,7 @@
 
 **Kapsam** — Şefin atadığı bağımsız geliştirme ve hata düzeltmeleri
 
-**Aktif görev** — Yok. Son numara 008.
+**Aktif görev** — [[G-codex-009]] · Atandı. Son numara 009.
 
 **Gerektiğinde başvur** — [[Oyun]]
 
@@ -27,3 +27,5 @@ Son numara 006 · sg/codex-006 · 262e016 · [PR #14](https://github.com/bsezgin
 30 Aralık 2026 · [[R-codex-008]] · sg/codex-008 · 439c5b4 ve d6d9cf0 · [PR #20](https://github.com/bsezgin3547-coder/sacred-grace/pull/20) açık. Dört karakterin görünümü, diyalog, bağlantılı bölgeler, Grim ve Windows x64 export tamamlandı. Hedefli testler geçti. Yerel Windows/GPU denemesi ve Şef incelemesi bekleniyor.
 
 30 Aralık 2026 · Şef prototip kabulü: PR #20 main merge 8b0870e. Windows birleşik yayın ve kullanıcı testi bekleniyor. Nihai CharMorph giysi uyumu doğrulanmadı.
+
+30 Aralık 2026 · G-codex-009 atandı: ilk gerçek demo haritası, köy–orman–manastır–mağara. Eski Gothic paketleri kullanıcı sağlayacak. Dal sg/codex-009.
