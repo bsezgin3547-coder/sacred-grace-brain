@@ -1,0 +1,36 @@
+# R-codex-010 · Oynanış düzeltmeleri, açık alan ve Asset Studio
+
+30 Aralık 2026 · [[G-codex-010]] · [PR #23](https://github.com/bsezgin3547-coder/sacred-grace/pull/23) · `sg/codex-010` · main `a044a69` üzerinden. **Şef incelemesine hazır**. Birleştirme ve genel yayın yapılmadı.
+
+## Kullanıcı geri bildirimleri ve karşılıkları
+
+- **009 görsel kalitesi** — Reddedilen köy, orman, manastır ve maden yerleşimleri, March kodu ve arazi görselleri kaldırıldı. Yeni ortam yalnız mevcut arena kareleri ve nötr test hacimleri kullanıyor. Eski kütüphaneler kaynakta kaldı. Windows oyun export günlüğünde eski çevre klasörleri ve inbox yok. Otomatik sanat üretimi yapılmadı. Eski demo kaydı güvenli merkeze taşınır. Karakter gelişimi, görünüm ve envanter korunur. Önceki haritanın yerdeki eşyaları, sandık işaretleri ve karşılaşma ilerlemesi sıfırlanır.
+- **Doğrusal rota ve dar alanlar** — 224 × 224 m açık alan, kuzeyde 20 m boyunca +4 m gerçek yükselti, sekiz ayrı kamp ve geniş savaş açıklıkları. 20, 50 ve 104 kişilik örnekler oyuncu yaklaştıkça 12’lik gruplar halinde yüklenir. Manastır ve mağaraya merkezden bağımsız gidilebilir. İç bölgeler arası ikinci bağlantı vardır. 500 birim F8 stres testi olarak kaldı. [Üstten plan](https://github.com/bsezgin3547-coder/sacred-grace/blob/a48f4d38d6910ea46283a51feb6b703749cba072/docs/codex-010/plan.png) · [Açık alan](https://github.com/bsezgin3547-coder/sacred-grace/blob/a48f4d38d6910ea46283a51feb6b703749cba072/docs/codex-010/grid.webp) · [Kamp](https://github.com/bsezgin3547-coder/sacred-grace/blob/a48f4d38d6910ea46283a51feb6b703749cba072/docs/codex-010/camp.webp)
+- **Görünmez engel ve takılma** — Duvar, çarpışma payı ve yönlendirme tek Nav verisinden gelir. Yüksek duvarda yalnız görüş hattındaki üst parçalar yumuşak alçalır. Alttaki 2,17 m kalır. Kısa duvarlar değişmez. Kamera döndüğünde üst parçalar geri gelir. İlk görüntüde ekibi örten başlangıç duvarı taşındı. [F8 Nav](https://github.com/bsezgin3547-coder/sacred-grace/blob/a48f4d38d6910ea46283a51feb6b703749cba072/docs/codex-010/nav.webp) turuncu sınır, camgöbeği karakter payı ve yeşil hareket yolu gösterir.
+- **Kamera ve hareket** — Tekerlek zoom, Ctrl + sağ sürükleme yaw, orta tuş sıfırlama. WASD ve çubuk yönleri kameraya bağlıdır. Boşluk WASD modunda basılı yönü veya son hareketi, fare modunda imleci izler. İki modda normal hız temel değerin 1,15 katı. Koşu geçici, iskelet adımı gidilen mesafeye bağlı. Stamina ve dash bağışıklık kuralları korunur. Konuşma kamerası duraklatmada da ortografik açı, kadraj ve konumu yumuşak değiştirir.
+- **Yanlış geçişler** — Kapıya yaklaşınca yalnız uyarı çıkar. F savaşta dolu olduğu için J seçildi. Ayarlardan N veya P de seçilebilir. Araba kapıda bırakır. Nav/AStar ayrı iş parçacığında hazırlanır. Yükleme ekranı durum ve belirsiz ilerleme çubuğu içerir. Yapay bekleme yok. Sahne ağacı ve karakter hazırlığı ana iş parçacığında kaldı. [Kapı](https://github.com/bsezgin3547-coder/sacred-grace/blob/a48f4d38d6910ea46283a51feb6b703749cba072/docs/codex-010/gate.webp) · [Manastır](https://github.com/bsezgin3547-coder/sacred-grace/blob/a48f4d38d6910ea46283a51feb6b703749cba072/docs/codex-010/abbey.webp) · [Mağara](https://github.com/bsezgin3547-coder/sacred-grace/blob/a48f4d38d6910ea46283a51feb6b703749cba072/docs/codex-010/cave.webp)
+- **Performans** — Global FPS görünümü kaydedilir. Kayıt ayrıca elle başlatılıp durdurulur. `user://performance.json` son 300 segmenti, geçişleri ve 50 ms üstü takılmaların çevresini tutar. Saniyelik özetler geçici dosya üzerinden değiştirilir. 1% low, en yavaş yuvarlanmış üst yüzde birlik kare süresi ortalamasının tersidir. P50/P95/P99, işlem, fizik, statik bellek, çizimler, aktörler, yapay zekâ, animasyon, efekt ve navigasyon sayaçları bulunur. GPU süresi yalnız desteklenen F8 ölçümünde, VRAM yalnız sağlanırsa raporlanır. Primitif sayısı ayrıdır, üçgen sayısı sağlanmıyorsa null. Görüntü, hesap, kişisel dosya yolu ve harici telemetri yok. [Ayarlar](https://github.com/bsezgin3547-coder/sacred-grace/blob/a48f4d38d6910ea46283a51feb6b703749cba072/docs/codex-010/options.webp)
+
+## Değişiklikler ve doğrulama
+
+[Dosya farkı](https://github.com/bsezgin3547-coder/sacred-grace/pull/23/files) · A–C `df91514` · D `00b7264` · E `a48f4d3`.
+
+| Hedefli kontrol | Sonuç |
+|---|---|
+| control_010 | Kamera jestleri, hareket ve son yön, diyalog ara karesi, duvar/köşe, kapıda bekleme, arka planda transfer, FPS, JSON ve düşük yüzde hesabı geçti. |
+| connected_world ve demo_route | Kayıt göçü, iki bağımsız güzergâh, yükseklik, araba, iniş, yoldaşlar, sekiz kamp, han ve kamp, pusu, mühür, boss, ödül ve dönüş geçti. |
+| wardrobe, arena_scene, run_tests | Dört karakter, görünüm, F8 ve bağımsız arena geçti. Çekirdek çalıştırmasında 262 kontrol, sıfır başarısızlık. |
+| log_cost | Aynı tohum, 50 asker, 30 ısınma ve 300 adım. Kapalı 1,40 ms/adım, açık 1,18 ms/adım. Tek kısa Linux headless örneğinde ek yük ayırt edilemedi. Hızlanma veya cihaz FPS’i sonucu çıkarılamaz. |
+| Windows | Godot 4.8 ile iki x64 PE export ve ZIP bütünlük kontrolleri geçti. Gömülü paketler Linux Godot + llvmpipe ile açıldı. Yerel Windows, gerçek GPU/FPS ve manuel oynanış kabulü bekliyor. Kapanışta bazı Godot testlerinde 2–4 ObjectDB örneği uyarısı sürüyor. |
+
+## Asset Studio ve devir
+
+[Uzman kılavuzu ve manifest](https://github.com/bsezgin3547-coder/sacred-grace/blob/a48f4d38d6910ea46283a51feb6b703749cba072/asset_studio/README.md) · [Katalog](https://github.com/bsezgin3547-coder/sacred-grace/blob/a48f4d38d6910ea46283a51feb6b703749cba072/docs/codex-010/studio.webp) · [Model](https://github.com/bsezgin3547-coder/sacred-grace/blob/a48f4d38d6910ea46283a51feb6b703749cba072/docs/codex-010/viewer.webp) · [Tel kafes](https://github.com/bsezgin3547-coder/sacred-grace/blob/a48f4d38d6910ea46283a51feb6b703749cba072/docs/codex-010/wire.webp)
+
+Python 3.10+ ve Tk kataloğu çalışır. Ayrı Godot görüntüleyicisi yalnız seçilen önizlemede açılır. Oyun, editör veya Blender gerekmez. Mevcut Hollow Arch modeli 3.382 üçgen, üç mesh ve üç mevcut renk dokusuyla açıldı. Modelin 63.148 baytı GitHub indirmesiyle eşleşti. İki katalog testi ve altı launcher testi geçti. Onay, red, düzeltme, filtre ve kararın sürüme bağlanması denendi. Açık staging teslimi yoktu. Staging listeleme ve revizyon koruması kontrollü verilerle test edildi. Gerçek yorum gönderilmedi.
+
+Sınırlar — Aynı depodaki ilk 200 açık PR taranır. LFS işaretçisi için yerel gerçek dosya gerekir. Collider önizlemesi kutu, LOD elle seçilen model, gövde aynı orijinde ölçek referansıdır. Tel kafes temel şekli gösterir. Gerçek rigli teslim ve animasyonlu VFX henüz denenmedi. Betik çalıştırılmaz. Onay aktarım veya merge yapmaz.
+
+**Proje sahibi denemesi** — Oyun ZIP’ini çıkar, `sacred-grace.exe` → Ayarlar → WASD ve FPS → Demo Rotası. M ile hedef seç, J ile gir, F8 → Nav ile sınırları incele. Normal oturumda performans kaydını başlatıp tur sonunda durdur ve Klasör ile JSON’u al. Araç ZIP’ini ayrı çıkarıp `AssetStudio.pyw` aç, Hollow Arch’a çift tıkla. [Ayrıntılı adımlar](https://github.com/bsezgin3547-coder/sacred-grace/blob/a48f4d38d6910ea46283a51feb6b703749cba072/docs/codex-010/README.md).
+
+GDD değişikliği önerilmedi. Gerçek Windows cihazında kontrol, çarpışma, yükleme ve performans kaydı ile kullanıcı değerlendirmesi Şef incelemesinden ayrıdır.
