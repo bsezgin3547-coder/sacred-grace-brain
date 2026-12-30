@@ -29,3 +29,6 @@ G-codex-008 ile tamamlanan bağlantılı demo altyapısına gerçek, özgün, iz
 - Ana menü Demo Rotası üzerinden gerçek haritada oynanabilsin; köy–orman–manastır–mağara–köy hedefli turu, yoldaş geçişi, rota/araba, kamp, F8 ve kayıt kontrolü. Mevcut savaş ve görünüm sistemi bozulmasın. Kısa hedefli kontroller, Windows x64 export.
 - Dört bölümden en az bir izometrik oynanış ekranı, yakın planlar ve bütün bölge yerleşimini gösteren üstten plan; gerekirse kısa video. Görselleri gerçek oyun çıktısından al, görsel sorunları teslimden önce düzelt. Kullanılan paketler, yeni importlar ve eksikler, ölçülen draw calls/perf koşulları, testler ve kullanım adımları raporlansın.
 - Ayrı PR ve Raporlar/codex/R-codex-009.md, Ekip/Rol-codex.md güncellemesi. Merge Şef'e bırakılır. Web ve mobil test yok; kota için gereksiz tam test matrisinden kaçın.
+
+## Şef kabulü
+Prototip kabul. PR #22 main merge a044a69, [[R-codex-009]]. Rapor ve değişen dosya kapsamı incelendi. Köy–orman geçişi ayrı, arazi hareketi düzlemsel; fiziksel Windows ve görsel onay ayrıca bekliyor.
