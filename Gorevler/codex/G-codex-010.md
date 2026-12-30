@@ -40,3 +40,6 @@ G-codex-009 çalıştırılmış bir teknik teslim olsa da kullanıcı denemesin
 - A–C öncelikli, D ve E bağımsız commit; mümkünse aynı görevi tamamla. Sınır çıkarsa çalışan aşamaları sakla ve somut eksik raporla; gereksiz araştırma ve tekrar testleri yok.
 - Hedefli kabul: eski harita erişilemez ama arena ve sistemler çalışır; kamera/occlusion, WASD dash, normal koşu, geçiş tuşu, FPS global, kayıt açık/kapalı ve rapor okunabilir; geniş graybox serbest hareket ve birden fazla rota; Asset Studio seçili model yükle/3D preview/onay-red; Windows oyun/araç export. Gerçek Windows GPU ve cihaz testini yapılmadıysa belirt.
 - Ayrı PR, Raporlar/codex/R-codex-010.md, rol kartı. Ekran görüntüleri/üstten plan ve kısa kontrol adımları. Merge Şef'e ait. Mevcut diğer uzmanların dosyalarını gereksiz değiştirme. Kodun sanat kalitesi kabulü ve performans cihaz testi ayrı.
+
+## Şef kabulü
+Prototip kabul; PR #23 main merge 77095a0. [[R-codex-010]]. Hedefli rapor ve dosya kapsamı incelendi. Yerel Windows, kullanıcı kamera/collision/performans, yeni grid ve gerçek staging/LFS akışı doğrulaması bekliyor.
