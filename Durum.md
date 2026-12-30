@@ -84,3 +84,5 @@ MakeHuman beklemede. Web hedefi kaldırıldı; Morgan beklemede. SFX üretimi Ş
 - **30 Aralık 2026 — G-level-003:** [PR #18](https://github.com/bsezgin3547-coder/sacred-grace/pull/18) birleştirildi (`002fd5c`), [[R-level-003]] prototip kabul. 36 özgün gotik modüler sahne, 17 doku, 8 materyal, LOD ve vitrin. Görsel katalog ve cihaz testi ayrıca onaylanacak. Windows birleşik yayın bekliyor. CharMorph #15 ertelenmiş olarak kalır.
 
 - **30 Aralık 2026 — [[G-codex-008]] atandı:** Marcus ve yoldaşlar için saç/kıyafet özelleştirmesi, diyalogla yan panel, bağımsız görünüm kayıtları ve bağlantılı köy–orman–zindan demo dolaşımı. Yarı açık dünya, küçük prototip; nihai harita/sanat ve CharMorph editörü kapsam dışı.
+
+- **30 Aralık 2026 — [[G-codex-008]] kabul ve merge:** [PR #20](https://github.com/bsezgin3547-coder/sacred-grace/pull/20) `8b0870e`. [[R-codex-008]]; dört karakter görünümü, diyalog yan paneli, kalıcı görünüm, bağlı köy/orman/zindan, Grim, kamp/han ve harita. Dört hedefli test uzman raporuna göre geçti. Şef rapor ve dosya kapsamını inceledi; bağımsız yürütme yok. Windows gerçek cihaz ve nihai GLB uyumu bekliyor. Diğer çalışan asset görevine dokunulmadı.
