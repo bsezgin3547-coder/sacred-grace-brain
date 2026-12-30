@@ -3,7 +3,7 @@
 
 **Kapsam** — Şefin atadığı bağımsız geliştirme ve hata düzeltmeleri
 
-**Aktif görev** — [[G-codex-010]] · Çalışıyor · sg/codex-010. Son numara 010.
+**Aktif görev** — [[G-codex-010]] · [[R-codex-010]] · Şef incelemesi bekleniyor. Son numara 010.
 
 **Gerektiğinde başvur** — [[Oyun]]
 
@@ -35,3 +35,5 @@ Son numara 006 · sg/codex-006 · 262e016 · [PR #14](https://github.com/bsezgin
 Şef prototip kabulü: PR #22 main merge a044a69. Windows birleşik yayın, gerçek cihaz testi, görsel onay bekliyor.
 
 30 Aralık 2026 · Kullanıcı G-codex-009 haritasını görsel/oynanış ve performans açısından reddetti. [[G-codex-010]] atandı: yalnız son harita kaldırılacak; kamera, hareket, geçiş, collider, performans raporu, geniş sade grid demo ve bağımsız Asset Studio. Dal sg/codex-010.
+
+30 Aralık 2026 · [[R-codex-010]] · sg/codex-010 · df91514, 00b7264, a48f4d3 · [PR #23](https://github.com/bsezgin3547-coder/sacred-grace/pull/23) açık. 009 yerleşimi çıkarıldı. Kamera, hareket, onaylı geçiş, performans kaydı, geniş grid ve ayrı Asset Studio teslim edildi. Windows x64 exportları hazır. Yerel cihaz, görsel ve oynanış kabulü bekliyor. Merge Şef’e bırakıldı.
