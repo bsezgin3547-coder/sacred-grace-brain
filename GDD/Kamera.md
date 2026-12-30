@@ -14,3 +14,6 @@
 [[Kayit]] · [[Kapi-Savasi]]
 
 **29 Aralık 2026 · Kullanıcı kontrol kararı.** Ayarlardan fareyle hareket veya WASD seçilebilir; tercih arena ve normal oyunda aynı ve kalıcı. Fare nişanı korunur. G-codex-002 bu altyapıyı uygular; oyun kolu daha sonra.
+
+
+**30 Aralık 2026 · Kullanıcı test prototipi kararı (önceki sabit kamera kararının yerini bu denemede alır).** Fare tekerleği geniş zoom, orta tık varsayılan kameraya dönme, Ctrl+sağ fare basılı sürükleme yatay dönüş. WASD dash hareket yönünde, normal hareket koşu, diyalog yakın planına ve geri dönüşe smooth geçiş. Görüşü kapatan yüksek duvarın zeminden yaklaşık Marcus boyunun %120'sine kadar alt bölümü görünür; yalnız üst görüş engelleyici bölüm fade/cutaway. Çarpışma ayak izi görünür kalır. Ayrı etkileşim tuşu ile dungeon/bölge geçişi. [[G-codex-010]] ile prototip doğrulaması bekleniyor.
