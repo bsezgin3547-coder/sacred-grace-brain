@@ -3,7 +3,7 @@
 
 **Kapsam** — Bölgeler, rotalar, zindan ve sahne yerleşimi
 
-**Aktif görev** — [[G-level-003]] · Codex atandı. Son numara: 003.
+**Aktif görev** — [[G-level-003]] · Çalışıyor · Codex · sg/level-003 · Modüler gotik parçalar ve vitrin. Son numara: 003.
 
 **Gerektiğinde başvur** — [[Dunya]] · [[Kamp]] · [[15-Rota]]
 
