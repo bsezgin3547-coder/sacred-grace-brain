@@ -3,7 +3,7 @@
 
 **Kapsam** — Bölgeler, rotalar, zindan ve sahne yerleşimi
 
-**Sıradaki görev** — Yok. Son numara: 002.
+**Aktif görev** — [[G-level-003]] · Codex atandı. Son numara: 003.
 
 **Gerektiğinde başvur** — [[Dunya]] · [[Kamp]] · [[15-Rota]]
 
@@ -19,3 +19,5 @@ Rapor yolu `Raporlar/level/R-level-NNN.md`. NNN görev numarasıdır.
 30 Aralık 2026: G-level-002 teslim edildi. sg/level-002 b3ea9e5, PR #16, merge edilmedi. Sıradaki adım Şef incelemesi (paket boyutu kararı dahil). Engel yok.
 
 30 Aralık 2026: PR #16 merge 936141c; materyal paketi prototip kabul. Windows CI ve kullanıcı görsel onayı bekliyor.
+
+30 Aralık 2026: gotik mimari / iç mekân paketi.
