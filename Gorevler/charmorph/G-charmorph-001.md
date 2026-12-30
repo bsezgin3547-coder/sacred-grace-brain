@@ -11,3 +11,9 @@ Marcus, Miranda, Isolde ve Demeter için CharMorph tabanlı, MakeHuman'dan bağ�
 Yalnız yeni bağımsız araç dizini ve belgeleri. MakeHuman, Godot ana sahnesi, savaş, CI ve mevcut launcher koduna dokunma; üçüncü parti büyük ikilileri depoya gereksiz ekleme. Web hedefi yok. Sonraki launcher bağlantısı ayrı aşamada.
 ## Rapor
 Raporlar/charmorph/R-charmorph-001.md; kurulum, lisans, GLB/rig sonucu, dal/commit, eksikler. PR aç; merge etme.
+
+## Şef incelemesi ve revizyon · R2
+PR #15 açık, birleştirilmedi. Kullanıcı Windows'ta pilotu açınca standart Blender arayüzü ile karşılaştı; bağımsız editör beklentisini karşılamıyor. Önceki teslimde Blender çalışma alanına izin verilmişti, bu kabul koşulu şimdi netleştiriliyor.
+- Mevcut CharMorph morf/rig/GLB verisini kaybetme; özel, sade bir Windows editörü arayüzü oluştur. Tam Blender arayüzü, komut satırı veya elle Blender paneline geçiş kullanıcıya gösterilmesin. Blender gerekirse yalnız arka planda veya üretim aşamasında kullanılabilir.
+- Bağımsız çalıştırılabilir hedef; MakeHuman ile aynı süreçte açılmasın. 3D döndürülebilir model önizlemesi, yüz/vücut slider grupları, cilt/göz/saç, kayıt/aç ve GLB. Yüz/vücut morfları gerçek modeli değiştirmeli. Kullanıcıya Windows uygulaması/tek tık başlangıç ver.
+- Önce önerilen mimariyi, performans ve lisans koşullarını ve uygulanabilirliğini açıkla. Dış görünüşü kullanıcıya göstererek ilerle; gerçek cilt dokuları/saçlar için doğrulanmış kaynaklar kullan, lisans belirsiz parçaları dağıtma. Oyunun ana sahnesi veya MakeHuman değişmesin. R2 raporunda Windows testini ve gerçek kullanıcı arayüzünü ayır.
