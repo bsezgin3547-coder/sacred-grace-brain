@@ -24,3 +24,6 @@ Mevcut Windows prototipinin üzerine oyuncu/yoldaş görünüm sistemi, diyalogl
 - İzinli: oyun görünüm/asset katalog & bağlama, etkileşim/diyalog UI, save, bölge geçişleri, navigasyon ve demo sahneleri; gerekli hedefli testler. Kapsam dışı: editörler, yeni VFX/SFX, düşman/boss üretimi, nihai sanat, GDD/hikâye değişikliği, geniş motor refactor. Ortak dosya gerekiyorsa minimal değişiklik, eşzamanlı uzmanların çalışmasıyla çakışma riskini bildir.
 - Hedefli doğrulama: Marcus + her yoldaşta slot değiştirme ve iptal, rigli yürüyüş/saldırı, save/reload ve alan geçişinde görünüm korunması; köy–orman–zindan–köy döngüsü, yoldaş geçişi, F8 ve Windows export. Tam test matrisini tekrar tekrar çalıştırma; gerçek GPU/FPS testini doğrulanmadıysa belirt.
 - Ayrı PR aç, merge etme. Raporlar/codex/R-codex-008.md ve Ekip/Rol-codex.md güncellensin. Ekran görüntüsü/ kısa kayıt, çalıştırma ve test adımları, sınırlamalar ve yeni asset ekleme örneği. Windows masaüstü; web kapsam dışı.
+
+## Şef kabulü — 30 Aralık 2026
+Prototip kabul edildi. [PR #20](https://github.com/bsezgin3547-coder/sacred-grace/pull/20) main merge `8b0870e`; [[R-codex-008]]. Rapor ve değişen dosya kapsamı kontrol edildi; bağımsız test, gerçek Windows cihazı ve nihai GLB uyumu bekliyor.
