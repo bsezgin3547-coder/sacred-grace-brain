@@ -3,7 +3,7 @@
 
 **Kapsam** — Bölgeler, rotalar, zindan ve sahne yerleşimi
 
-**Aktif görev** — [[G-level-003]] · [[R-level-003]] · Şef incelemesi bekleniyor. Son numara 003.
+**Aktif görev** — Yok. Son numara 003.
 
 **Gerektiğinde başvur** — [[Dunya]] · [[Kamp]] · [[15-Rota]]
 
@@ -23,3 +23,5 @@ Rapor yolu `Raporlar/level/R-level-NNN.md`. NNN görev numarasıdır.
 30 Aralık 2026: gotik mimari / iç mekân paketi.
 
 30 Aralık 2026 · G-level-003 · sg/level-003 · a077a88 · [PR #18](https://github.com/bsezgin3547-coder/sacred-grace/pull/18) açık. [[R-level-003]] · Vesper için 36 sahne, 6 görünüm, katalog, LOD ve bağımsız Windows vitrini teslim edildi. Engel yok. Şef incelemesi ve Windows cihaz kontrolü bekleniyor.
+
+30 Aralık 2026 · Şef prototip kabulü: PR #18 main merge 002fd5c. Görsel onay ve Windows cihaz testi ayrı; yeni görev yok.
