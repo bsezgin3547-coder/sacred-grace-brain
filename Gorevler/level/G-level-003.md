@@ -12,3 +12,6 @@ Yaşanmış, gotik, ayrıntılı ve doğal: kenar kırıkları, oyma/işçilik, 
 Küçük sergileme sahnesi, birkaç yakın plan ve izometrik önizleme oluştur; görsel sonuçları gerçekten kontrol et. CPU renderı zaman alıyorsa hafif önizleme ve parça parça teslim; harita veya mevcut oyun mekaniğini değiştirme.
 ## Sınırlar
 Yeni asset dizini ve dokümantasyon; mevcut orman/zemin/arena/karakter/düşman/VFX dosyalarını değiştirme. Windows hedefi. Ayrı PR aç, merge etme. Raporlar/level/R-level-003.md: asset listesi, lisanslar, görseller, ölçü/performans, test, eksikler.
+
+## Şef kabulü — 30 Aralık 2026
+Prototip teslimi kabul; [PR #18](https://github.com/bsezgin3547-coder/sacred-grace/pull/18) main'e birleştirildi (`002fd5c`). [[R-level-003]], kapsam ve değişen yollar incelendi; görsel kalite ve fiziksel Windows GPU testi henüz bağımsız doğrulanmadı.
