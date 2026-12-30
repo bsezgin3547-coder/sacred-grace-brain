@@ -1,0 +1,6 @@
+# R-terrain-lab-001 · Gelişmiş arazi sistemi
+- 30 Aralık 2026 · Proje sahibinden doğrudan atama (Görev 1). [PR #32](https://github.com/bsezgin3547-coder/sacred-grace/pull/32) main ile birleştirildi (`5021b93`). Görsel onay bekliyor, oyuna veya haritaya bağlı değil.
+- **Tamamlanan:** `terrain-lab/` bağımsız Godot projesi. 1024 × 1024 m tek yüzey, dokuz PBR katmanı, yüksekliğe göre geçiş, anti-tiling, macro variation, yüzey izi, ot ve kaya, LOD, culling, oyuncu çevresinde çarpışma. Asset Mağazası örneği `assets/inbox/terrain-lab`.
+- **Teknik kararlar:** Terrain3D 1.1.0 (MIT). Oyun kodu yalnız `SacredTerrain` arayüzünü kullanır. Eklentinin `get_height()` değeri dik yüzeyde basamaklı (0,84 m'ye varan fark), bunun yerine `SacredTerrain.height()`. LOD ve çarpışma merkezi oyuncu, görünürlük mesafeleri kameradan (48 m pay). Yürüme ızgarası `NavGrid`'in işidir. Dokuz katman geçicidir.
+- **Kontrol:** hedefli test geçti. Yürünür yüzeyde fizik ve yükseklik farkı en çok 0,064 m, nişan farkı 0,33 piksel. Compatibility ve Forward+ yazılımsal çizimle görüntülendi, Windows paketi oluştu.
+- **Bekleyen:** Windows'ta çalıştırma ve gerçek ekran kartında FPS (laboratuvarda B tuşu, `terrain_benchmark.json`), çizici kararı, kullanıcı görsel onayı. İkili dosyalar LFS dışında.

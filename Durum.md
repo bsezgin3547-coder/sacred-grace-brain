@@ -100,3 +100,5 @@ MakeHuman beklemede. Web hedefi kaldırıldı; Morgan beklemede. SFX üretimi Ş
 - **30 Aralık 2026 — Ortak karakter iskeleti birleştirildi:** [PR #28](https://github.com/bsezgin3547-coder/sacred-grace/pull/28), [[R-ortak-iskelet]]. Standart `sg_humanoid56_v1`; Karakter Stüdyo karakteri ve kıyafetleri oyuna aktarılabiliyor. Windows denemesi ve LOD bekliyor.
 
 - **30 Aralık 2026 — Miranda gotik rahibe kıyafeti V1.1 birleştirildi:** [PR #31](https://github.com/bsezgin3547-coder/sacred-grace/pull/31), [[R-miranda-kiyafet]]. F8 ile parça parça giyilir; kayıtlı görünüm değişmedi. Windows denemesi, koşu/dash klibi ve LOD bekliyor.
+
+- **30 Aralık 2026 — Arazi sistemi (Terrain Lab) birleştirildi:** [PR #32](https://github.com/bsezgin3547-coder/sacred-grace/pull/32), [[R-terrain-lab-001]]. Terrain3D 1.1.0 tabanlı bağımsız laboratuvar; oyuna bağlı değil. Gerçek Windows GPU ölçümü ve görsel onay bekliyor.
