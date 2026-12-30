@@ -104,3 +104,5 @@ MakeHuman beklemede. Web hedefi kaldırıldı; Morgan beklemede. SFX üretimi Ş
 - **30 Aralık 2026 — Arazi sistemi (Terrain Lab) birleştirildi:** [PR #32](https://github.com/bsezgin3547-coder/sacred-grace/pull/32), [[R-terrain-lab-001]]. Terrain3D 1.1.0 tabanlı bağımsız laboratuvar; oyuna bağlı değil. Gerçek Windows GPU ölçümü ve görsel onay bekliyor.
 
 - **31 Aralık 2026 — Savaş ölçüsü sahneleri birleştirildi:** [PR #34](https://github.com/bsezgin3547-coder/sacred-grace/pull/34), [[R-combat-space-lab-001]]. 36 m ve 40 m savaş çapları doğrulandı, kamp aralığı için 28 m öneriliyor. Windows denemesi bekliyor.
+
+- **31 Aralık 2026 — Ortak çevre shader'ı ve duvar kesme birleştirildi:** [PR #37](https://github.com/bsezgin3547-coder/sacred-grace/pull/37), [[R-env-shader-001]]. İki çizicide çalışıyor, oyuna henüz bağlı değil (U8, U9). Gerçek ekran kartı ölçümü bekliyor.
