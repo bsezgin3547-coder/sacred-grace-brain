@@ -74,7 +74,7 @@ MakeHuman beklemede. Web hedefi kaldırıldı; Morgan beklemede. SFX üretimi Ş
 
 - [[G-vfx-003]] atandı: yeni VFX tasarım araştırması, görsel pilot ve kıyaslama; ana savaş entegrasyonu sonraki kullanıcı onayına bağlı.
 
-- [[G-charmorph-002]] atandı: bağımsız editör yerine doğrudan yüksek kaliteli Miranda karakteri, Vitruvian, Lady Jessica görünüş referansı; görsel onay öncelikli.
+- [[G-charmorph-002]] atandı: bağımsız editör yerine doğrudan yüksek kaliteli Miranda karakteri, Vitruvian, kullanıcının 14 görsel referansı; görsel onay öncelikli.
 
 - PR #16 (12 PBR zemin materyali) birleşti: 936141c. Yaklaşık 42 MB import boyutu; kullanılmayan assetlerin Windows export kapsamı ileride düzenlenecek. Görsel kalite ve gerçek donanım testi bekliyor.
 
