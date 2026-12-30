@@ -3,7 +3,7 @@
 
 **Kapsam** — Bölgeler, rotalar, zindan ve sahne yerleşimi
 
-**Aktif görev** — [[G-level-002]] · Atandı. Son numara: 002.
+**Aktif görev** — [[G-level-002]] · İncelemeye hazır, [[R-level-002]]. Son numara: 002.
 
 **Gerektiğinde başvur** — [[Dunya]] · [[Kamp]] · [[15-Rota]]
 
@@ -15,3 +15,5 @@ Son güncelleme 2026-12-29. Doğrudan kullanıcı ataması [[G-level-001]], [[R-
 Rapor yolu `Raporlar/level/R-level-NNN.md`. NNN görev numarasıdır.
 
 30 Aralık 2026: Tam harita yerine özgün zemin materyal paketi; hafif önizleme.
+
+30 Aralık 2026: G-level-002 teslim edildi. sg/level-002 b3ea9e5, PR #16, merge edilmedi. Sıradaki adım Şef incelemesi (paket boyutu kararı dahil). Engel yok.
