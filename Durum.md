@@ -108,3 +108,5 @@ MakeHuman beklemede. Web hedefi kaldırıldı; Morgan beklemede. SFX üretimi Ş
 - **31 Aralık 2026 — Ortak çevre shader'ı ve duvar kesme birleştirildi:** [PR #37](https://github.com/bsezgin3547-coder/sacred-grace/pull/37), [[R-env-shader-001]]. İki çizicide çalışıyor, oyuna henüz bağlı değil (U8, U9). Gerçek ekran kartı ölçümü bekliyor.
 
 - **30 Aralık 2026 — U8 oyuna bağlama birleştirildi:** [PR #38](https://github.com/bsezgin3547-coder/sacred-grace/pull/38), [[R-oyuna-baglama-001]]. Pişmiş bölge paketleri oyunda açılıyor; mevcut haritalar aynı. Gerçek ekran kartında yükleme ölçümü bekliyor.
+
+- **30 Aralık 2026 — Hasar tepkileri ve ölüm sistemi birleştirildi:** [PR #40](https://github.com/bsezgin3547-coder/sacred-grace/pull/40), [[R-combat-reactions-001]]. Savaş kuralları değişmedi. Klipler ve kan dokusu yer tutucu; animasyon ve decal kütüphanelerine bağlanacak. Windows denemesi bekliyor.
