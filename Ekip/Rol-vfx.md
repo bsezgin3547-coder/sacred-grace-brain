@@ -23,3 +23,5 @@ Rapor yolu `Raporlar/vfx/R-vfx-NNN.md`. NNN görev numarasıdır.
 31 Aralık 2026: G-vfx-003 kutsal efekt seti VFX Lab’da teslim edildi, [PR #64](https://github.com/bsezgin3547-coder/sacred-grace/pull/64). Rapor [[R-vfx-003]]. Engel yok; Baran’ın görsel onayı bekleniyor. Oyun efektleri değişmedi.
 
 31 Aralık 2026: Kutsal binek onaylanmadı, Baran’ın üç referansına göre baştan yapılıyor (anında binilen, bir süre hızlı giden at; hücum yok). Yeni model `tools/make_sculpts.py` horse ve `tools/make_steed_tack.py` ile hazır. Sıradaki: saydam altın gölgelendirici, ışık şeritleri, dörtnal, oyun kamerasından görüntü. PR #64 onaya kadar açık.
+
+31 Aralık 2026: Kutsal binek referanslara göre tamamlandı (yeni at, gövdeden şeride geçiş, bacaklar). Baran’ın görsel onayı bekleniyor. Sıradaki: onay gelince oyuna bağlama ayrı görev. PR #64 açık.
