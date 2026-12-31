@@ -12,3 +12,10 @@ Baran 2. turdaki yüzü aşırı çirkin buldu. Yüz referanstan yeniden kuruldu
 
 ## Durum: beklemede (2026-12-31)
 Baran: "isolde şimdilik böyle kalsın, ona sonra saç vs de eklerim". Geçerli yüz `isolde/07_yuz_3_referans_ile.jpg`, form `tools/character/isolde/isolde_form.npz`, dokular `isolde/kaynak/`. Saç açık iş. Baran'ın gönderdiği hazır saç (Sketchfab, zHairezt, CC-BY yazıyor) yalnız denendi; parça adları (IP_SCBE_F_HAIR_12) başka oyundan çıkarılmış olabileceğini düşündürüyor, kaynağı doğrulanmadı, oyuna ve herkese açık repoya konmaz. Kalan: saç, zırh yakası, mimik, LOD, GLB, Godot, Asset Mağazası. Oyuna bir şey eklenmedi.
+
+## Oyun modeli hazır, onay bekliyor (2026-12-31)
+- Baş ve gövde ortak iskelette (`sg_humanoid56_v1`), 52 mimik + 15 konuşma şekli, baş LOD0 44.922 ve LOD1 15.814 üçgen, boy 1,72 m. Godot 4.8'de açıldı; mimik, yürüyüş ve oyun kamerası görüldü. Oyuna bağlanmadı. Windows'ta denenmedi.
+- Eski Isolde yalnız yer tutucu: `female_base_v1`, at kuyruğu, avcı ceketi, deri pantolon, tek omuzluk. Gerçek zırhı yok. Zırh, Baran başla demeden başlamaz.
+- Tutarsızlık: GDD yakın dövüşçü paralı asker diyor, `data/arena.json` ve `tactics.gd` onu şifacı ve koruyucu olarak kullanıyor. Hancı da Isolde görünümünü kullanıyor.
+- Gönderilen saç: sayfa CC-BY yazıyor, açıklama "ALL CREDITS TO ZEPETO"; lisansı Yasak sayılır. Baran geçici kullanıma karar verdi. Yalnız gizli oyun deposunda, `assets/gecici/yasak/isolde-hair/`, ayrı dosya. Yayından önce çıkarılacak.
+- Marcus gövdesinde de ağız içinde oynamayan gövde yüzleri var (skin_1003 ve skin_1004); konuşurken görünebilir. Isolde'de `import_isolde.gd` içindeki `_below_face` temizliyor.
