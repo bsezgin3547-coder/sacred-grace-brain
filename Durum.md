@@ -117,3 +117,4 @@ MakeHuman beklemede. Web hedefi kaldırıldı; Morgan beklemede. SFX üretimi Ş
 - **31 Aralık 2026 — Atmosfer ve hava sistemi birleştirildi:** [PR #44](https://github.com/bsezgin3547-coder/sacred-grace/pull/44), [[R-atmosphere-lab-001]]. Gün döngüsü, yedi hava, üç kalite; oyuna bağlı değil. Windows ekran kartı ölçümü ve görsel onay bekliyor.
 
 - **31 Aralık 2026 — Diyalog ve yüz animasyonu birleştirildi:** [PR #46](https://github.com/bsezgin3547-coder/sacred-grace/pull/46), [[R-dialogue-animation-001]]. Türkçe dudak senkronu, ifade, bakış ve dinleme hazır; oyunun diyalog ekranına henüz bağlı değil. İnsan sesi ve gerçek ekran kartı denemesi bekliyor.
+- **31 Aralık 2026 — Decal kütüphanesi birleştirildi:** [PR #47](https://github.com/bsezgin3547-coder/sacred-grace/pull/47), [[R-environment-decals-001]]. 64 iz ve 12 mağaza kaydı görsel onay bekliyor, oyuna bağlı değil. Savaş kanı atlası önerisi ayrıca onay bekliyor.
