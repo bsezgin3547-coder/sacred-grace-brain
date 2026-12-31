@@ -2,7 +2,22 @@
 
 [[Dizin]] · Karar defteri 0.21 / satır 310–326
 
-Normal saldırı uzakta kutsal kılıç fırlatır, yakında kısa balta oluşturur. Basılı tutunca zincir otomatik sürer. Yakın dövüşte ilk üç vuruş kısa baltayla, dördüncü vuruş tepeden inen büyük alan etkili tokmakla yapılır. Dash normal saldırıyı iptal edebilir. Ağır saldırı ve ulti istisnaları için [[20-Vurus]]. Blok var. Özel kalkanla zamanında karşılayarak büyü yansıtma var. Sis ve savaşamayan aldatıcı klonlar planlanıyor.
+**Saldırı tuşları (Baran, 31 Aralık 2026).** Silahı uzaklık değil tuş seçer.
+
+| | Kısa tık | Basılı tutma |
+|---|---|---|
+| Normal · sol | Yakın dövüş: üç kısa balta, dördüncüde tokmak | Saldırı şarj olur, bırakınca büyük tokmak iner |
+| Normal · sağ | Kutsal kılıç fırlatma | Sürekli kutsal yıldırım. Stamina tüketir, menzili kılıçtan kısa |
+| 6 kanat · sol | Yakına büyük yumruklar | Aynı saldırı sürer |
+| 6 kanat · sağ | Büyük yatay kılıç, kısa ve orta menzil | Aynı saldırı sürer |
+
+Yatay kılıç Marcus'un kolunu izler: sağda oluşur, sola savrulur; sonraki tıkta yeniden oluşmadan soldan sağa döner. Bir süre vurulmazsa kaybolur. 6 kanat modunda kılıç yağmuru ve benzeri yetenekler kendiliğinden büyür.
+
+**Kutsal çan** dev haçtan ayrı bir yetenektir. Marcus'un tepesinde belirir, sağa sola sallanır. Kendi tuşu ve bekleme süresi vardır. Etkisi ilk deneme: her çalışta yayılan hasar dalgası ve kısa sersemletme.
+
+**Beyaz alev** fırlatılmaz; düşmanın üstünde belirip yakar, dua gibi yeteneklerle tetiklenir. Hangi duaya bağlanacağı açık. Öneri: kutsal mühürde bir süre kalan düşman tutuşur.
+
+Dash normal saldırıyı iptal edebilir. Ağır saldırı ve ulti istisnaları için [[20-Vurus]]. Blok var. Özel kalkanla zamanında karşılayarak büyü yansıtma var. Sis ve savaşamayan aldatıcı klonlar planlanıyor.
 
 | Kaynak | İşlev |
 |---|---|
