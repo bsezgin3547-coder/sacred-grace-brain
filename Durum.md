@@ -113,3 +113,4 @@ MakeHuman beklemede. Web hedefi kaldırıldı; Morgan beklemede. SFX üretimi Ş
 
 - **31 Aralık 2026 — Mağara ve kayalık paketi birleştirildi:** [PR #41](https://github.com/bsezgin3547-coder/sacred-grace/pull/41), [[R-cave-assets-001]]. 58 parça görsel onay bekliyor, oyuna bağlı değil. Windows cihaz denemesi bekliyor.
 - **31 Aralık 2026 — Çevre etkileşimleri birleştirildi:** [PR #43](https://github.com/bsezgin3547-coder/sacred-grace/pull/43), [[R-environment-interaction-001]]. Sekiz obje görsel onay bekliyor, haritalara konmadı, F8 ile denenir. Ganimet kararı ve Windows denemesi bekliyor.
+- **31 Aralık 2026 — Bölge denetimi birleştirildi:** [PR #42](https://github.com/bsezgin3547-coder/sacred-grace/pull/42), [[R-region-check-001]]. Bölge dosyalarına dokunan PR'lar otomatik ölçülür. Gerçek bölgede henüz denenmedi.
