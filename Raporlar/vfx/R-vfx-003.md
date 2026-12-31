@@ -10,9 +10,10 @@
 - Rötuş: ejder uzadı ve inceldi, Zedekiel'in eli saydamlaştı, ilahi figür saldırısı ve tacı yenilendi.
 - İkinci istek turu: modüler yer izleri, günah damgası (yakın dövüş), göğe sıçrayış, kutsal binek (arka bacaksız yarım at).
 
-## Yeni dövüş sistemi görselleri (2026-12-31, onay bekliyor)
+## Yeni dövüş sistemi görselleri (2026-12-31, Baran oyuna bağlanmasını istedi)
 - Beyaz alev (`FlameField`), şarjlı tokmak (`HolyMaul`), 6 kanat yumruğu (`SeraphFist`), esnek yatay kılıç (`SeraphSword`), sürekli yıldırım (`HolyStream`), kılıç yağmuru ölçeği (`SwordRain.scale_up`), çan (`HolyBell`).
-- Yalnız VFX Lab'de, PR 64. Oyundaki bağlantı noktası `scripts/view/combat/holy_moves.gd`; onaydan sonra bağlanacak.
+- PR 64 birleşti. Oyun kopyası `res://forged_light/`, kaynak `vfx-lab/forged_light`; eşitleme `tools/sync_game.py`. Bağlama dövüş konusunda, `scripts/view/combat/holy_moves.gd`.
+- Binek ve diğer lab efektleri oyunda değil, onay bekliyor.
 - Aynı anda 64 düşman yanabilir; bütün alevler tek MultiMesh.
 
 ## Teknik kararlar
