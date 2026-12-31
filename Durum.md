@@ -130,4 +130,4 @@ MakeHuman beklemede. Web hedefi kaldırıldı; Morgan beklemede. SFX üretimi Ş
 
 **Okçu siper davranışı (Codex, 31 Aralık 2026):** Okçu siper arkasındaki hedefe boşa ateş etmez, açık atış noktasına geçer. Hasar ve denge değişmedi. PR #59 maine birleştirildi. `archer_cover`, `build_004` ve `tactics` testleri Godot 4.8 ile geçti. Kalabalık ve gerçek oyun denenmedi. #36, #57, #58 ve #60 açık, Baran kararını bekliyor.
 
-- **31 Aralık 2026 — Marcus oyunda:** [PR #66](https://github.com/bsezgin3547-coder/sacred-grace/pull/66), [[R-marcus-oyunda-001]]. Onaylı yüz, yeni gövde, sivil kıyafet ve klip tabanlı hareketler. Konuşma jestleri diyaloğa bağlı değil, mob koşusu klipleri eksik. Windows denemesi bekliyor.
+- **31 Aralık 2026 — Marcus oyunda:** [PR #66](https://github.com/bsezgin3547-coder/sacred-grace/pull/66), [[R-marcus-oyunda-001]]. Onaylı yüz, yeni gövde, sivil kıyafet ve klip tabanlı hareketler. Konuşma jestleri ve mimikler diyaloğa bağlandı ([PR #67](https://github.com/bsezgin3547-coder/sacred-grace/pull/67)). Mob koşusu klipleri eksik. Windows denemesi bekliyor.
