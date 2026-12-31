@@ -10,13 +10,18 @@
 - Rötuş: ejder uzadı ve inceldi, Zedekiel'in eli saydamlaştı, ilahi figür saldırısı ve tacı yenilendi.
 - İkinci istek turu: modüler yer izleri, günah damgası (yakın dövüş), göğe sıçrayış, kutsal binek (arka bacaksız yarım at).
 
+## Yeni dövüş sistemi görselleri (2026-12-31, onay bekliyor)
+- Beyaz alev (`FlameField`), şarjlı tokmak (`HolyMaul`), 6 kanat yumruğu (`SeraphFist`), esnek yatay kılıç (`SeraphSword`), sürekli yıldırım (`HolyStream`), kılıç yağmuru ölçeği (`SwordRain.scale_up`), çan (`HolyBell`).
+- Yalnız VFX Lab'de, PR 64. Oyundaki bağlantı noktası `scripts/view/combat/holy_moves.gd`; onaydan sonra bağlanacak.
+- Aynı anda 64 düşman yanabilir; bütün alevler tek MultiMesh.
+
 ## Teknik kararlar
 - Yer izleri ortak `ScarField` ile parçalardan rastgele kuruluyor; iki çizim çağrısı, sınırlı iz sayısı. Bazı parçalar PR #47 decal atlasından.
 - Modeller betikle üretiliyor (`tools/`), dış asset yok. Bütün figürler ortak aura malzemesini kullanıyor.
 - Kılıç yağmuru tek MultiMesh ile çiziliyor.
 
 ## Kontroller
-- 21 seçeneğin hepsi açılıp tamamlandı.
+- 28 seçeneğin hepsi açılıp tamamlandı.
 - En yüksek çizim çağrısı 146 (göğe sıçrayış). En yüksek üçgen sayısı yaklaşık 520 bin (ilahi figür saldırısı).
 
 ## Eksik ve bilinen
