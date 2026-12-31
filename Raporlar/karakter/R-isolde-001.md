@@ -21,4 +21,4 @@ Baran: "isolde şimdilik böyle kalsın, ona sonra saç vs de eklerim". Geçerli
 - Marcus gövdesinde de ağız içinde oynamayan gövde yüzleri var (skin_1003 ve skin_1004); konuşurken görünebilir. Isolde'de `import_isolde.gd` içindeki `_below_face` temizliyor.
 
 ## İkinci saç denemesi (2026-12-31)
-Baran'ın bulduğu "Beautiful Hair 1" (DaaGHrii, sayfada CC BY 4.0) başa oturtuldu, hacmi azaltıldı, rengi referansa yaklaştırıldı; ayrı parça, 9.708 üçgen, oyuna bağlı değil. Kökeni kanıtlanmadığı için Bilinmiyor listesinde. Seçim Baran'da. Bekleyen yüz kusurları: kalın kara kaş, burun kenarındaki mavi parlama, konuşurken dişler.
+Baran'ın bulduğu "Beautiful Hair 1" (DaaGHrii, sayfada CC BY 4.0) başa oturtuldu, hacmi azaltıldı, rengi referansa yaklaştırıldı; ayrı parça, 9.708 üçgen, oyuna bağlı değil. Kökeni kanıtlanmadığı için Bilinmiyor listesinde. Baran önceki saçı seçti (isolde-hair, Yasak, yayından önce değişecek); bu saç kullanılmıyor. Bekleyen yüz kusurları: kalın kara kaş, burun kenarındaki mavi parlama, konuşurken dişler.
