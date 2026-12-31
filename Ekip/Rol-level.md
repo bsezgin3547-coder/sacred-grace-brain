@@ -29,3 +29,5 @@ Rapor yolu `Raporlar/level/R-level-NNN.md`. NNN görev numarasıdır.
 30 Aralık 2026 · G-level-004 (doğrudan atama) Hollow mağara/maden: [[R-level-004]], PR #21 main merge a4f691c. Prototip kabul, 53 model ve 10 PBR seti. Godot 4.8, fiziksel Windows ve gerçek FPS doğrulaması bekleniyor.
 
 31 Aralık 2026 · Dış mekân zeminleri (doğrudan atama): [[R-terrain-materials-001]], PR #33 main merge 9a76303. 12 PBR zemin Asset Studio'da görsel onay bekliyor; Terrain3D ve Windows cihaz denemesi yapılmadı.
+
+31 Aralık 2026 · Mağara ve kayalık paketi (doğrudan atama): [[R-cave-assets-001]], PR #41 main merge 34a59d4. 58 parça Asset Studio'da görsel onay bekliyor; Windows cihaz ve FPS denenmedi.
