@@ -15,3 +15,5 @@
 **Yüz V5 (2026-12-31):** Baran V4'ü beğendi ("Marcus dahil en iyisi"), dudak ve bakış düzeltmesi istedi; gözenek sonraya kaldı. Dudak rengi ve göz/kaş biçimi görselden ölçülerek düzeltildi, burun sabit. `11` ve `12` numaralı kareler onay bekliyor.
 
 **Yüz V6 (2026-12-31):** Kapak kıvrımı indi, göz çukuru gölgelendi, dudak koyu güle çekildi, gözenek derinleşti; burun sabit. `poz.py` beş yüz pozu üretir (ifadeler `g_rig.py` ile V6 formunda çalıştı). `13` ve `14` numaralı kareler onay bekliyor. Godot'ta denenmedi.
+
+**Motor denemesi durduruldu (2026-12-31):** V6 başı `g2.py` ile GLB'ye çevrildi (35,5 bin üçgen, 67 ifade, `miranda-yuz/deneme/`). Godot'ta açılmadı, malzeme ayarı yapılmadı. Oyuna eklenmedi. Baran V6 yüzünü ve motor denemesini henüz onaylamadı.
