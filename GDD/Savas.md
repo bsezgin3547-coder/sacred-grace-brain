@@ -15,7 +15,7 @@ Yatay kılıç Marcus'un kolunu izler: sağda oluşur, sola savrulur; sonraki t�
 
 **Kutsal çan** dev haçtan ayrı bir yetenektir. Marcus'un tepesinde belirir, sağa sola sallanır. Kendi tuşu ve bekleme süresi vardır. Etkisi ilk deneme: her çalışta yayılan hasar dalgası ve kısa sersemletme.
 
-**Beyaz alev** fırlatılmaz; düşmanın üstünde belirip yakar, dua gibi yeteneklerle tetiklenir. Hangi duaya bağlanacağı açık. Öneri: kutsal mühürde bir süre kalan düşman tutuşur.
+**Beyaz alev** fırlatılmaz; düşmanın üstünde belirip yakar, dua gibi yeteneklerle tetiklenir. İlk deneme: kutsal mühürde 1,2 saniye kalan düşman tutuşur. Bağ geçici, Baran oynayınca kesinleşir.
 
 Dash normal saldırıyı iptal edebilir. Ağır saldırı ve ulti istisnaları için [[20-Vurus]]. Blok var. Özel kalkanla zamanında karşılayarak büyü yansıtma var. Sis ve savaşamayan aldatıcı klonlar planlanıyor.
 
