@@ -9,3 +9,6 @@ Burun tabanı ve dudak Miranda formundan aktarıldı, çene ve ağız daraldı, 
 
 ## Yüz 3 (2026-12-31)
 Baran 2. turdaki yüzü aşırı çirkin buldu. Yüz referanstan yeniden kuruldu: kemer hafif çıkık, makyaj az, cilt temiz, yara izleri ince. Onay bekliyor. Saç taslak halinde ve bitmedi; yüz onayından önce saça ve oyun modeline geçilmeyecek.
+
+## Durum: beklemede (2026-12-31)
+Baran: "isolde şimdilik böyle kalsın, ona sonra saç vs de eklerim". Geçerli yüz `isolde/07_yuz_3_referans_ile.jpg`, form `tools/character/isolde/isolde_form.npz`, dokular `isolde/kaynak/`. Saç açık iş. Baran'ın gönderdiği hazır saç (Sketchfab, zHairezt, CC-BY yazıyor) yalnız denendi; parça adları (IP_SCBE_F_HAIR_12) başka oyundan çıkarılmış olabileceğini düşündürüyor, kaynağı doğrulanmadı, oyuna ve herkese açık repoya konmaz. Kalan: saç, zırh yakası, mimik, LOD, GLB, Godot, Asset Mağazası. Oyuna bir şey eklenmedi.
