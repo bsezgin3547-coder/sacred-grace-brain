@@ -6,3 +6,6 @@
 
 ## 2. görünüm turu (2026-12-31)
 Burun tabanı ve dudak Miranda formundan aktarıldı, çene ve ağız daraldı, göz çevresi pembeliği giderildi, saç baştan kuruldu (hairj.py, 72k üçgen, LOD'da inecek). Baran'ın görsel onayı bekleniyor. Oyun modeli (zırh yakası, mimik, LOD, GLB, Godot) başlamadı.
+
+## Yüz 3 (2026-12-31)
+Baran 2. turdaki yüzü aşırı çirkin buldu. Yüz referanstan yeniden kuruldu: kemer hafif çıkık, makyaj az, cilt temiz, yara izleri ince. Onay bekliyor. Saç taslak halinde ve bitmedi; yüz onayından önce saça ve oyun modeline geçilmeyecek.
