@@ -17,3 +17,13 @@
 **Yüz V6 (2026-12-31):** Kapak kıvrımı indi, göz çukuru gölgelendi, dudak koyu güle çekildi, gözenek derinleşti; burun sabit. `poz.py` beş yüz pozu üretir (ifadeler `g_rig.py` ile V6 formunda çalıştı). `13` ve `14` numaralı kareler onay bekliyor. Godot'ta denenmedi.
 
 **Motor denemesi durduruldu (2026-12-31):** V6 başı `g2.py` ile GLB'ye çevrildi (35,5 bin üçgen, 67 ifade, `miranda-yuz/deneme/`). Godot'ta açılmadı, malzeme ayarı yapılmadı. Oyuna eklenmedi. Baran V6 yüzünü ve motor denemesini henüz onaylamadı.
+
+## Oyuna bağlandı, kaba hali (31 Aralık 2026)
+
+- Baran'ın isteğiyle Miranda oyunda: V6 yüz, aynı kimlikten gövde, uzun saç, `miranda-gothic-nun` kıyafeti. Ayakkabısız 1,65 m. sacred-grace PR #85.
+- Son görünüm onayı ayrı; Baran ana karakterleri sonra güncelleyecek.
+- Görünümü değiştirmek: `miranda_face/g2.py` → `govde.py` → `isolde/gbody.py` → `import_miranda.gd`. Yalnız `miranda-oyun.res` değişir.
+- Normal duruşa hafif kısık bakış ve yan gülümseme işlendi (`g2.py` DURUS).
+- Geçen testler: wardrobe, outfit, character_rig, demo_route, face.
+- Açık kusur: hareket ederken çorabın altından ten yer yer görünüyor; saç çizgisi oyunun çiziminde kırık.
+- Exe bu işte çıkarılmadı.
