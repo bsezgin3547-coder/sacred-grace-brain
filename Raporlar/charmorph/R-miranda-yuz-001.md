@@ -13,3 +13,5 @@
 **Yüz V4 (2026-12-31):** Baran V3 için "yön doğru, canlı değil" dedi; burun şekli kabul. Göz tek parça ve kirpik gerçek kapak kenarından, üst dudak hacimli, nazal çizgi yumuşak, 54 bin tek tek gözenek. Burun 0,03 mm içinde sabit. `09` ve `10` numaralı kareler onay bekliyor. Godot'ta denenmedi.
 
 **Yüz V5 (2026-12-31):** Baran V4'ü beğendi ("Marcus dahil en iyisi"), dudak ve bakış düzeltmesi istedi; gözenek sonraya kaldı. Dudak rengi ve göz/kaş biçimi görselden ölçülerek düzeltildi, burun sabit. `11` ve `12` numaralı kareler onay bekliyor.
+
+**Yüz V6 (2026-12-31):** Kapak kıvrımı indi, göz çukuru gölgelendi, dudak koyu güle çekildi, gözenek derinleşti; burun sabit. `poz.py` beş yüz pozu üretir (ifadeler `g_rig.py` ile V6 formunda çalıştı). `13` ve `14` numaralı kareler onay bekliyor. Godot'ta denenmedi.
