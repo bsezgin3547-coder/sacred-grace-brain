@@ -6,6 +6,8 @@
 
 **Hareket ve nişan.** WASD, fareyle hareket ve oyun kolu desteklenir. Fareyle nişan imleç yönünü izler. Yakın hedefe hafif otomatik yönelme, hedef kilidi ve bossa kilitlenme isteğe bağlıdır. Marcus hareket ederken saldırabilir. Darbenin ağırlığını hissettirmek için saldırı sırasında hareket hızı çok az düşer. İksirlerin ayrı hızlı kullanım tuşları vardır.
 
+**31 Aralık 2026 · Sağ tık saldırıya geçti.** Varsayılan hareket WASD. Fareyle yürüyüş ayarlarda durur; o seçenekte sağ tık yürütür, sağ tık saldırıları Shift+sağ tıkla yapılır. [[Savas]]
+
 **Dash.** Hasar bağışıklığı vermez. Marcus normal saldırı animasyonunu kesip tehlike alanından çıkabilir. Bazı ağır saldırılarda ve ultide kısa iptal kilidi olabilir. [[20-Vurus]] ayrıntıları içerir. Geriye veya yana kaçarken yüzünü düşmana dönük tutabilir.
 
 **Uygulama farkı · 28 Aralık 2026.** İncelenen prototipte data/balance.json içindeki dash_immunity 0,35 saniye. scripts/logic/world.gd bu süreyi player.immune alanına yazıyor. Dash kaynaklı bağışıklık kaldırılırken başka kaynakların sağladığı koruma süresi silinmemeli.
