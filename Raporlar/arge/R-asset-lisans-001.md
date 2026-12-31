@@ -7,4 +7,4 @@
 
 **Denetim:** Windows derlemesi Yasak assette yalnız uyarır. `v` etiketi, herkese açık depo ve web yayını Yasak asset varken durur.
 
-**Açık:** Marcus'un saçı (yükleyen, Isolde saçını ZEPETO'dan aldığını yazan kişiyle aynı), Miranda'nın saçı ve göz pınarı, arayüz paneli ve ruh çarkı görselleri Bilinmiyor'da. Oyunda atıf ekranı yok; Cinzel, CMU ve Godot metinleri orada yer almalı.
+**Açık:** Marcus'un oyundaki saçı Yasak'ta (sayfasında "ALL CREDITS TO ZEPETO" yazıyor), yayından önce değişmeli. Miranda'nın saçı ve göz pınarı, arayüz paneli ve ruh çarkı görselleri Bilinmiyor'da. Oyunda atıf ekranı yok; Cinzel, CMU ve Godot metinleri orada yer almalı.
