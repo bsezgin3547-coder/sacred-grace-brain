@@ -7,16 +7,20 @@
 - Baran'ın geri bildirimiyle yenilenenler: mühür (referans görseldeki heykel), kutsal ejder, Zedekiel'in eli, 3B yatay kılıç ve kılıç yağmuru, serbest yıldırım, ilahi figür saldırısı.
 - Yeni: mutlak savunma, dev kutsal haç, haçlardan oluşan kutsal kale. Haçın oyundaki işlevi sonra belirlenecek.
 - Önceki mühür karşılaştırma için lab menüsünde duruyor.
+- Rötuş: ejder uzadı ve inceldi, Zedekiel'in eli saydamlaştı, ilahi figür saldırısı ve tacı yenilendi.
+- İkinci istek turu: modüler yer izleri, günah damgası (yakın dövüş), göğe sıçrayış, kutsal binek (arka bacaksız yarım at).
 
 ## Teknik kararlar
+- Yer izleri ortak `ScarField` ile parçalardan rastgele kuruluyor; iki çizim çağrısı, sınırlı iz sayısı. Bazı parçalar PR #47 decal atlasından.
 - Modeller betikle üretiliyor (`tools/`), dış asset yok. Bütün figürler ortak aura malzemesini kullanıyor.
 - Kılıç yağmuru tek MultiMesh ile çiziliyor.
 
 ## Kontroller
-- 18 seçenek açıldı. En kısa ve en uzun sürede süreli 16 efekt tamamlandı.
-- En yüksek çizim çağrısı 154 (kılıç yağmuru). En yüksek üçgen sayısı yaklaşık 880 bin (ilahi figür saldırısı).
+- 21 seçeneğin hepsi açılıp tamamlandı.
+- En yüksek çizim çağrısı 146 (göğe sıçrayış). En yüksek üçgen sayısı yaklaşık 520 bin (ilahi figür saldırısı).
 
 ## Eksik ve bilinen
-- Gerçek ekran kartında FPS ölçülmedi. İlahi figürün üçgen sayısı, oyuna bağlanmadan önce azaltılmalı.
+- Gerçek ekran kartında FPS ölçülmedi. Yer izleri yalnız düz zeminde çalışıyor.
+- Yeni efektlerin hasar, süre ve dengesi belirlenmedi.
 - Windows paketi oluşturuldu, gerçek Windows'ta denenmedi.
 - Görsel onaydan sonra oyuna bağlama ayrı görev olmalı.
