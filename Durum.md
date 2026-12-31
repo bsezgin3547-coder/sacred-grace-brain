@@ -125,3 +125,5 @@ MakeHuman beklemede. Web hedefi kaldırıldı; Morgan beklemede. SFX üretimi Ş
 - **31 Aralık 2026 — Modüler sivil kıyafet paketi birleştirildi:** [PR #56](https://github.com/bsezgin3547-coder/sacred-grace/pull/56), [[R-civilian-clothing-001]]. 19 tasarım, 107 renk, 24 kombin görsel onay bekliyor, oyuna bağlı değil. Erkek stüdyo karakteri ve kalabalık LOD eksik.
 
 - **31 Aralık 2026 — Fare takibi, zoom ve kamera döndürme:** [PR #62](https://github.com/bsezgin3547-coder/sacred-grace/pull/62). Sağ tuş basılıyken karakter imleci izler. Zoom ve Ctrl+sağ tuş yalnız F8 oturumunda açıktı, artık her haritada açık. Duvar kıyısı yol araması 40 ms'den 5 ms altına indi. Windows denemesi bekliyor.
+
+- **31 Aralık 2026 · Demo harita FPS:** [PR #63](https://github.com/bsezgin3547-coder/sacred-grace/pull/63) birleşti. Sebep: 8 karakter her karede tam ayrıntıyla çiziliyordu (411 bin üçgen). Uzaklık basamakları ve mini harita dokusu ile 80 bin üçgen, 434 yerine 222 çizim. Miranda seti sebep değil (kare süresine yaklaşık %5); F8 stüdyo gövdesi ağırdı, o da hafifledi. Gerçek Windows FPS'i doğrulanmadı. Kural: kodda kurulan karakter mesh'i `MeshLod` ile eklenir.
