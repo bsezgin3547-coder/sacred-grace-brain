@@ -10,3 +10,11 @@
 - Baran v3 için "dandik çizgi film karakteri gibi" dedi. Yüz v4: `real.py` (kıl kaş/kirpik, ıslak göz, nötr ifade, stüdyo ışığı), `groom.py` (telden geçici saç), `photo.py`/`texd.py` (portredeki boya deseni ve kaş dokudan silindi, gözenek ve bölgesel pürüz eklendi). Görseller: demether/09_yuz_v4_*.jpg.
 - Sıradaki adım: Baran'ın yüz v4 onayı. Bilinen: eyeliner zayıf, burun ucu yandan kızarık, saç geçici. Çizim Cycles ile; Godot'ta denenmedi. Oyun modeli eski yüzle, onaydan sonra yeniden üretilmeli.
 - Kıyafet (Baran seçti, 31 Aralık akşam): Goth Wedding Dress (CMBC, CC BY 4.0). Etek/manşet/omuz kaynaktan kesilip oturtuldu, kırmızı etek önden açık; korse, dantel, siyah şort, dizüstü file çorap ve bot bizde üretildi. Betikler: tools/character/demether/goth, exportg.py. Modeller: demether/model/gotik (149 bin / 57 bin üçgen, 56 kemik). Godot'ta ayrı projede duruş/yürüme/koşu denendi; koşuda arka bacak eteği deliyor. Oyuna BAĞLANMADI; Baran'ın yüz ve kıyafet onayı bekleniyor. PR 68'deki eski elbiseli model güncellenmedi.
+
+## Güncelleme: 2026-12-31 akşam (baran geri bildirimi, 20:28Z)
+- Durum: baran onayı bekliyor, oyuna bağlı değil. PR 68 hâlâ eski modeli taşıyor.
+- Kıyafet: orijinal renkler (siyah 36,34,38; mürdüm 54,29,47), tül ve omuz yok, etek yeniden kuruldu (`goth/skirt2.py`), kısa dantelli şort, gotik desenli çorap, ayakkabısız 1,89 m.
+- Yüz: yeni gülümsemeyen portreye oturtuldu (`camfit.py`, `refit.py`), saç akış alanıyla yeniden yazıldı (`flow.py`, `groom3.py`, oyun kartları `gamehair.py`).
+- Model: 161.562 / 56.023 üçgen, proje dosyalarında `demether/model/gotik_v2/`; ara veriler `demether/kaynak/v5/`.
+- Godot 4.4.1 ayrı test projesinde duruş, yürüme, koşma karesi denendi. Oyunun içinde denenmedi, depo testleri çalıştırılmadı.
+- Eksik: koşuda etek arkasında bacak açıklığı (kumaş kemiği gerek), topuklu 1,96 m hali.
