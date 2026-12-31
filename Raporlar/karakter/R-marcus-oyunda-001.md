@@ -10,7 +10,7 @@
 | Bekleme, sekiz yönlü yürüme ve koşu, depar, atılma | Oyunda |
 | Üç balta vuruşu, çekiç, uzak saldırı; elin silahı tutması | Oyunda |
 | Darbe alma, düşme, ölüm | Oyunda (önceden bağlıydı) |
-| Konuşma jestleri (19 klip), yüz mimiği | Hazır, diyalog ekranına bağlı değil |
+| Konuşma jestleri ve yüz mimiği | Oyunda, diyalog ekranında ([PR #67](https://github.com/bsezgin3547-coder/sacred-grace/pull/67)) |
 
 **Eksik veya zayıf klipler**
 - `idle_combat_loop`: ayaklar fazla açık; oyunda normal beklemeyle karıştırılarak kullanılıyor.
@@ -25,4 +25,6 @@
 
 **Denendi:** 12 ilgili test ve oyun içi görüntüler. **Denenmedi:** Windows ve gerçek ekran kartı.
 
-**Bilinen:** Koşarken yelek kenarında ara sıra küçük gömlek parçası görünüyor. Saç CC BY 4.0; yayında yapımcı (zHairezt) künyede anılmalı, oyunda henüz künye ekranı yok. Sakal ve yeni saç ertelendi. Kıyafet paketi görsel onay bekliyor.
+**Bilinen:** Köylü ve yoldaş başlarında mimik şekli yok; konuşurken yalnız çene, göz, baş ve elleri oynar. Çok yakında koltuk altı kıvrımı köşeli. Saç CC BY 4.0; yayında yapımcı (zHairezt) künyede anılmalı, oyunda henüz künye ekranı yok. Sakal ve yeni saç ertelendi. Kıyafet paketi görsel onay bekliyor.
+
+**Konuşma sahnesi (PR #67):** Konuşan jest ve mimikle söyler, dinleyen tepki verir, kamera konuşana döner. Sürdüren seçenekte Marcus cümlesini söyler, tıklama geçer. İfade ve jestler `data/dialogues.json` satırlarında. Yelekten çıkan gömlek düzeltildi.
