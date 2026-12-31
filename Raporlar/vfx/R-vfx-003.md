@@ -1,6 +1,6 @@
 # R-vfx-003 · Kutsal efekt seti (VFX Lab)
 - Görev ve tarih — [[G-vfx-003]] · 2026-12-31
-- Sonuç — görsel onay bekliyor; ana oyun efektleri değişmedi
+- Sonuç — bütün efektler oyunda (PR 83); Baran oynayıp düzeltme verecek
 - Kod — dal `claude/project-thread-r2c3js`, [PR #64](https://github.com/bsezgin3547-coder/sacred-grace/pull/64), klasör `vfx-lab/forged_light/`
 
 ## Tamamlanan
@@ -13,8 +13,13 @@
 ## Yeni dövüş sistemi görselleri (2026-12-31, Baran oyuna bağlanmasını istedi)
 - Beyaz alev (`FlameField`), şarjlı tokmak (`HolyMaul`), 6 kanat yumruğu (`SeraphFist`), esnek yatay kılıç (`SeraphSword`), sürekli yıldırım (`HolyStream`), kılıç yağmuru ölçeği (`SwordRain.scale_up`), çan (`HolyBell`).
 - PR 64 birleşti. Oyun kopyası `res://forged_light/`, kaynak `vfx-lab/forged_light`; eşitleme `tools/sync_game.py`. Bağlama dövüş konusunda, `scripts/view/combat/holy_moves.gd`.
-- Binek ve diğer lab efektleri oyunda değil, onay bekliyor.
 - Aynı anda 64 düşman yanabilir; bütün alevler tek MultiMesh.
+
+## Tam bağlama (2026-12-31, Baran istedi)
+- [PR #83](https://github.com/bsezgin3547-coder/sacred-grace/pull/83) birleşti: eski efektler (`scenes/vfx/holy`, kutu kanatlar, 2B çizgiler) silindi, yerlerine yenileri geldi.
+- Yeni yetenekler: binek, ulu haç, kutsal kale, ilahi figür, mutlak savunma, göğe sıçrayış, günah damgası. Kod `scripts/view/combat/holy_skills.gd`, `holy_blades.gd`.
+- Süren alan `over` ile biter; `end` yalnız yetenek toparlanmasının sonudur.
+- Exe çıkarılmadı.
 
 ## Teknik kararlar
 - Yer izleri ortak `ScarField` ile parçalardan rastgele kuruluyor; iki çizim çağrısı, sınırlı iz sayısı. Bazı parçalar PR #47 decal atlasından.
@@ -27,6 +32,5 @@
 
 ## Eksik ve bilinen
 - Gerçek ekran kartında FPS ölçülmedi. Yer izleri yalnız düz zeminde çalışıyor.
-- Yeni efektlerin hasar, süre ve dengesi belirlenmedi.
+- Yeni yedi yeteneğin hasar, süre ve bedeli geçici.
 - Windows paketi oluşturuldu, gerçek Windows'ta denenmedi.
-- Görsel onaydan sonra oyuna bağlama ayrı görev olmalı.
