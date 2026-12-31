@@ -19,3 +19,6 @@ Baran: "isolde şimdilik böyle kalsın, ona sonra saç vs de eklerim". Geçerli
 - Tutarsızlık: GDD yakın dövüşçü paralı asker diyor, `data/arena.json` ve `tactics.gd` onu şifacı ve koruyucu olarak kullanıyor. Hancı da Isolde görünümünü kullanıyor.
 - Gönderilen saç: sayfa CC-BY yazıyor, açıklama "ALL CREDITS TO ZEPETO"; lisansı Yasak sayılır. Baran geçici kullanıma karar verdi. Yalnız gizli oyun deposunda, `assets/gecici/yasak/isolde-hair/`, ayrı dosya. Yayından önce çıkarılacak.
 - Marcus gövdesinde de ağız içinde oynamayan gövde yüzleri var (skin_1003 ve skin_1004); konuşurken görünebilir. Isolde'de `import_isolde.gd` içindeki `_below_face` temizliyor.
+
+## İkinci saç denemesi (2026-12-31)
+Baran'ın bulduğu "Beautiful Hair 1" (DaaGHrii, sayfada CC BY 4.0) başa oturtuldu, hacmi azaltıldı, rengi referansa yaklaştırıldı; ayrı parça, 9.708 üçgen, oyuna bağlı değil. Kökeni kanıtlanmadığı için Bilinmiyor listesinde. Seçim Baran'da. Bekleyen yüz kusurları: kalın kara kaş, burun kenarındaki mavi parlama, konuşurken dişler.
