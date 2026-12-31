@@ -5,3 +5,5 @@
 - Sıradaki adım: form onayı, sonra cilt (çil, ince yara), 3 saç seçeneği (kulak görünür), mimik, 56 kemik, LOD, rahibe setiyle uyum, Asset Mağazası.
 
 **Durum 2026-12-31 (Baran durdurdu, kota):** Burun, cilt, göz, kaş ve açık saçın ilk sürümü hazır, görsel onay bekliyor. Sıradaki adım: "devam" gelince Baran'ın notlarına göre düzelt, ardından toplu saç ve savaş örgüsü (kaynak: `/mnt/project-files/miranda-yuz/kaynak/`, kod: sacred-grace `claude/project-thread-8lp1fw`).
+
+**Durum 2026-12-31 (akşam):** Yüz + görseldeki açık saç Baran'ın görsel onayını bekliyor (`05_yuz_acik_sac.jpg`). Onay gelmeden oyuna, mağazaya veya main'e hiçbir şey girmez. Topuz ve savaş örgüsü Baran'ın isteğiyle bırakıldı, silinmedi. Oyun modeli (iskelet, ifade, LOD) hazırlandı, Godot'ta denenmedi.
