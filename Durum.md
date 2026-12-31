@@ -112,3 +112,4 @@ MakeHuman beklemede. Web hedefi kaldırıldı; Morgan beklemede. SFX üretimi Ş
 - **30 Aralık 2026 — Hasar tepkileri ve ölüm sistemi birleştirildi:** [PR #40](https://github.com/bsezgin3547-coder/sacred-grace/pull/40), [[R-combat-reactions-001]]. Savaş kuralları değişmedi. Klipler ve kan dokusu yer tutucu; animasyon ve decal kütüphanelerine bağlanacak. Windows denemesi bekliyor.
 
 - **31 Aralık 2026 — Mağara ve kayalık paketi birleştirildi:** [PR #41](https://github.com/bsezgin3547-coder/sacred-grace/pull/41), [[R-cave-assets-001]]. 58 parça görsel onay bekliyor, oyuna bağlı değil. Windows cihaz denemesi bekliyor.
+- **31 Aralık 2026 — Çevre etkileşimleri birleştirildi:** [PR #43](https://github.com/bsezgin3547-coder/sacred-grace/pull/43), [[R-environment-interaction-001]]. Sekiz obje görsel onay bekliyor, haritalara konmadı, F8 ile denenir. Ganimet kararı ve Windows denemesi bekliyor.
