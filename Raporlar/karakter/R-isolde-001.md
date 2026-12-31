@@ -22,3 +22,9 @@ Baran: "isolde şimdilik böyle kalsın, ona sonra saç vs de eklerim". Geçerli
 
 ## İkinci saç denemesi (2026-12-31)
 Baran'ın bulduğu "Beautiful Hair 1" (DaaGHrii, sayfada CC BY 4.0) başa oturtuldu, hacmi azaltıldı, rengi referansa yaklaştırıldı; ayrı parça, 9.708 üçgen, oyuna bağlı değil. Kökeni kanıtlanmadığı için Bilinmiyor listesinde. Baran önceki saçı seçti (isolde-hair, Yasak, yayından önce değişecek); bu saç kullanılmıyor. Bekleyen yüz kusurları: kalın kara kaş, burun kenarındaki mavi parlama, konuşurken dişler.
+
+## Oyunda, geçici kıyafetle (2026-12-31)
+- Baran'ın isteğiyle oyuna eklendi (sacred-grace PR 78). Yüz 3 ve seçtiği saç aynen kullanıldı.
+- Gönderdiği dört parça (zırh, şort, etek, platform topuklu) bedene oturtuldu, yaklaşık 54.000 üçgene indirildi, zırh yıpranmış siyah yapıldı. Tek dosya: `assets/characters/outfits/isolde-gecici.res`. Hepsi geçici; Baran daha iyilerini bulacak.
+- Kıyafet ve saç `data/wardrobe.json` içindeki `outfit` ve `hair_file` alanlarından bağlanır. Hancı eski görünümle ayrı profile (`innkeeper`) alındı.
+- Bilinen sorunlar: diz yüksekken kısa etek önü yukarı kalkıyor. Kıyafetin LOD'u ayarlanmadı. Windows'ta denenmedi. Yüz kusurları Baran'ın kararını bekliyor.
