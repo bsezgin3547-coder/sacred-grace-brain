@@ -7,4 +7,5 @@
 - Bilinen: saç v1 yüzüne göre taslak, dudak köşesinde yandan küçük açık renk nokta var.
 - Tamam: kalça, telli mat saç, kıvrımlı bordo kadife elbise, 56 kemik, 67 yüz şekli, LOD0 105.609 ve LOD1 35.231 üçgen. Godot 4.4.1'de küçük projede denendi, oyunun içinde denenmedi. `assets/inbox/demether/` PR'ı açık.
 - Yüz v3 (31 Aralık): `refit.py` ciltli renderdaki işaret noktalarını portreyle karşılaştırıp geri besler, `photo.py` portre ayrıntısını ışığından ayırıp dokuya taşır. Göz kararı inceltme (`slim`) yüzü portreden uzaklaştırmıştı, bırakıldı. Baran kıyafet istemedi; elbise ve oyun modeli kenarda, PR 68 taslakta.
-- Sıradaki adım: Baran'ın yüz onayı. Bilinen: profilde burun ucu az kalkık, şakakta makyaj izi, saç taslak. Oyun modeli eski yüzle, onaydan sonra yeniden üretilmeli.
+- Baran v3 için "dandik çizgi film karakteri gibi" dedi. Yüz v4: `real.py` (kıl kaş/kirpik, ıslak göz, nötr ifade, stüdyo ışığı), `groom.py` (telden geçici saç), `photo.py`/`texd.py` (portredeki boya deseni ve kaş dokudan silindi, gözenek ve bölgesel pürüz eklendi). Görseller: demether/09_yuz_v4_*.jpg.
+- Sıradaki adım: Baran'ın yüz v4 onayı. Bilinen: eyeliner zayıf, burun ucu yandan kızarık, saç geçici. Çizim Cycles ile; Godot'ta denenmedi. Oyun modeli eski yüzle, onaydan sonra yeniden üretilmeli.
