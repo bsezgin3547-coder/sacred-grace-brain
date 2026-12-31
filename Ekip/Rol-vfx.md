@@ -19,3 +19,5 @@ Rapor yolu `Raporlar/vfx/R-vfx-NNN.md`. NNN görev numarasıdır.
 30 Aralık 2026: PR #13 Şef tarafından açıldı, birleşik test ve kullanıcı kararı bekleniyor.
 
 30 Aralık 2026: PR #13 birleşti, Windows CI başarılı. 003 araştırma ve görsel pilot; savaş efektleri görsel onaydan önce değişmesin. Web hedefi yok.
+
+31 Aralık 2026: G-vfx-003 kutsal efekt seti VFX Lab’da teslim edildi, [PR #64](https://github.com/bsezgin3547-coder/sacred-grace/pull/64). Rapor [[R-vfx-003]]. Engel yok; Baran’ın görsel onayı bekleniyor. Oyun efektleri değişmedi.
