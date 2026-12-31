@@ -129,3 +129,5 @@ MakeHuman beklemede. Web hedefi kaldırıldı; Morgan beklemede. SFX üretimi Ş
 - **31 Aralık 2026 · Demo harita FPS:** [PR #63](https://github.com/bsezgin3547-coder/sacred-grace/pull/63) birleşti. Sebep: 8 karakter her karede tam ayrıntıyla çiziliyordu (411 bin üçgen). Uzaklık basamakları ve mini harita dokusu ile 80 bin üçgen, 434 yerine 222 çizim. Miranda seti sebep değil (kare süresine yaklaşık %5); F8 stüdyo gövdesi ağırdı, o da hafifledi. Gerçek Windows FPS'i doğrulanmadı. Kural: kodda kurulan karakter mesh'i `MeshLod` ile eklenir.
 
 **Okçu siper davranışı (Codex, 31 Aralık 2026):** Okçu siper arkasındaki hedefe boşa ateş etmez, açık atış noktasına geçer. Hasar ve denge değişmedi. PR #59 maine birleştirildi. `archer_cover`, `build_004` ve `tactics` testleri Godot 4.8 ile geçti. Kalabalık ve gerçek oyun denenmedi. #36, #57, #58 ve #60 açık, Baran kararını bekliyor.
+
+- **31 Aralık 2026 — Marcus oyunda:** [PR #66](https://github.com/bsezgin3547-coder/sacred-grace/pull/66), [[R-marcus-oyunda-001]]. Onaylı yüz, yeni gövde, sivil kıyafet ve klip tabanlı hareketler. Konuşma jestleri diyaloğa bağlı değil, mob koşusu klipleri eksik. Windows denemesi bekliyor.
