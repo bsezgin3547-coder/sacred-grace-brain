@@ -11,3 +11,5 @@
 **Yüz V3 (2026-12-31):** Baran V2'yi reddetti (gözler pörtlek, burun kötü, cilt zayıf). Perspektif, burun tabanı, kapak kıvrımı ve iris yeniden çözüldü; kaş ve göz çevresi doğrudan görselden alındı. Saç bırakıldı. `07_yuz_sacsiz.jpg` onay bekliyor. Oyun GLB'leri V2 formundan, onaydan sonra yeniden üretilmeli.
 
 **Yüz V4 (2026-12-31):** Baran V3 için "yön doğru, canlı değil" dedi; burun şekli kabul. Göz tek parça ve kirpik gerçek kapak kenarından, üst dudak hacimli, nazal çizgi yumuşak, 54 bin tek tek gözenek. Burun 0,03 mm içinde sabit. `09` ve `10` numaralı kareler onay bekliyor. Godot'ta denenmedi.
+
+**Yüz V5 (2026-12-31):** Baran V4'ü beğendi ("Marcus dahil en iyisi"), dudak ve bakış düzeltmesi istedi; gözenek sonraya kaldı. Dudak rengi ve göz/kaş biçimi görselden ölçülerek düzeltildi, burun sabit. `11` ve `12` numaralı kareler onay bekliyor.
