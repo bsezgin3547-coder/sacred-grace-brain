@@ -22,7 +22,7 @@ Yalnız Windows, Godot 4.8. Oynanan: arena, geniş graybox demo haritası ve ma�
 ## Süren
 | İş | Not |
 |---|---|
-| **Astek demo bölümü** | Yeni ana iş; Harita görünümü hazır (arazi, taş, orman); sırada oyuna bağlamak ve moblar. [[26-Astek-Demo]] |
+| **Astek demo bölümü** | Yeni ana iş; Bölüm oynanıyor (ekip, moblar, Malgorath, yeşil taş); sırada giriş sahnesi. [[26-Astek-Demo]] |
 | Kutsal yetenek düzeltmeleri | Baran'ın 1 Ocak listesi. [[Yetenek]] · [[Savas]] |
 | Kamera | [[Kamera]] |
 | Arayüz ve küçük ayarlar | [[Arayuz]] |
