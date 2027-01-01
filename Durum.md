@@ -10,7 +10,7 @@ Yalnız Windows, Godot 4.8. Oynanan: arena, geniş graybox demo haritası ve ma�
 - **Dövüş:** sol/sağ tık düzeni, 6 kanat saldırıları, çan, beyaz alev (ilk deneme); bütün yeni kutsal efektler ve yetenekler oyunda (PR 71, 77, 83). Hasar, süre ve bedeller geçici. [[Savas]]
 - **Arayüz:** Tab yetenek ağacı, tuş atama, sade HUD (PR 81).
 - **Kamera:** zoom ve Ctrl+sağ tık döndürme her haritada (PR 62).
-- **Karakterler:** Marcus (PR 66), Isolde geçici kıyafetle (PR 78), Miranda kaba hâliyle (PR 85) oyunda. Diyalogda jest ve mimik (PR 67).
+- **Karakterler:** Marcus yeni gövde, kutsal kol ve kıyafetiyle, boy 1,82 m (PR 88, [[R-marcus-oyunda-002]]), Isolde geçici kıyafetle (PR 78), Miranda kaba hâliyle (PR 85) oyunda. Diyalogda jest ve mimik (PR 67).
 - **Düşman ve eşya:** uçan iblis, trol, cehennem köpeği, kurt ve ortak tepkiler (PR 74, 75); 19 yüzük (PR 79); okçu siper davranışı (PR 59).
 - **Altyapı:** demo FPS düzeltmesi (PR 63), bölge pişirme ve denetim araçları, asset lisans listeleri (PR 69).
 - **Hazır ama oyuna bağlı değil:** arazi, atmosfer, decal, mağara paketi, çevre objeleri, sivil kıyafet kataloğu, materyaller. Çoğu görsel onay bekliyor.
@@ -21,7 +21,6 @@ Yalnız Windows, Godot 4.8. Oynanan: arena, geniş graybox demo haritası ve ma�
 | Kutsal yetenek düzeltmeleri | Baran'ın 1 Ocak listesi. [[Yetenek]] · [[Savas]] |
 | Kamera | [[Kamera]] |
 | Arayüz ve küçük ayarlar | [[Arayuz]] |
-| Marcus'un yeni hâlini oyuna bağlama | Baran onayladı |
 | Demether görünüm düzeltmesi | Baran'ın onayını bekleyecek; mağaza taslağı [PR 68](https://github.com/bsezgin3547-coder/sacred-grace/pull/68) |
 
 ## Sırada
