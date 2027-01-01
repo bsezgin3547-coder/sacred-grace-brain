@@ -48,6 +48,11 @@ Sonraki adım: seçilen plan gri 3B kurulur, oyun kamerasından görüntü alın
 - Ağaç, bitki, yılan başı, mangal, çömlek ve araba Codex'te üretiliyor (`astek-demo/asset-promptlari.md`). Haritadaki ağaç ve araba yer tutucu.
 - Oyuna bağlı değil; gerçek ekran kartında hız ölçülmedi.
 
+## 2 Ocak 2027 · Orman ve süsler
+- Codex paketi (16 model) geldi ve haritaya kondu: ağaç, bitki, sarmaşık, merdivenlerde yılan başı, yanan mangal, çömlek. Kaynak paket proje klasöründe `All.tar.xz`. Görüntüler `astek-demo/orman/`.
+- Araba geçici (Carriage, Farkhad, CC BY 4.0). Baran kendi arabasını sonra detaylı yapacak. **At şimdilik yok** (Baran).
+- Karakteri örten ağaç kesiliyor; ayrı denemede doğrulandı, oyunda denenmedi.
+
 ## Açık
-- Codex modelleri Baran'dan gelecek.
+- Sırada: haritayı oyuna bağlamak, mobları ve ekibi koymak, sonra giriş sahnesi.
 - Eski demo, yeni bölüm açılır hâle gelince silinir (öneri).
