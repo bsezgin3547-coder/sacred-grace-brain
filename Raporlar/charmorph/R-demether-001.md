@@ -25,3 +25,9 @@
 - Siyah, orijinal ölçümün yaklaşık 0,6 katı parlaklıkta; mürdüm orijinal ölçümde.
 - Koşunun dört anı Godot test projesinde denendi: uyluk kapalı, diz tam bükülünce baldır etekten çıkıyor. Ağırlık ayarı yetmedi, kumaş fiziği ya da etek kemiği gerek.
 - Kapsam dışı: topuklu 1,96 m hali.
+
+## Oyuna bağlandı: 2027-01-01 (baran onayı, 14:10Z)
+- PR 68 main'e birleştirildi. Baş ve beden `studio/demether.res`, kıyafet `outfits/demether-gotik.res`, saç `outfits/demether-hair.res`; üretici `tools/character/import_demether.gd`.
+- Yüzü baran beğenmedi, sonra sıfırdan yapılacak: `import_demether.gd -- model.glb yeni_bas.glb`. Boyun dikişi aynı kalmalı.
+- Denenen: Godot 4.8'de `wardrobe`, `party`, `outfit` testleri; yürüme, koşma, üç vuruşluk kombo ve dua görüntüsü; rota sahnesi. Tam test takımı çalıştırılmadı, Windows derlemesi yapılmadı.
+- Bekleyen: yeni yüz; koşu ve derin hamlede baldırın etekten çıkması; topuklu 1,96 m hali.
