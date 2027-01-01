@@ -36,3 +36,11 @@ Boss tasarımında çoklu faz, denge kırılması, kırılabilir uzuvlar, belirl
 [[Guc]] · [[Emanetler]]
 
 Kutsal saldırılarda karma hasar, Arınma ve kontrol direnci için [[17-Etkiler]].
+
+## Baran kararları · 1 Ocak 2027
+- Çağrılan büyük çan ve haç Marcus'u takip etmez, çağrıldığı yerde kalır.
+- Sağ tık yıldırımı rakibe atılıyorsa yalnız rakibe çarpar; akıcılık için 3–4 ince kol dışarı sarkabilir. Işınlar iç içe ve kalabalık olmaz.
+- Sağ tıkta atılan kılıç Marcus'un başının üstünde belirir, hafif gerilip gider. Yakında düşman yokken bekleyen kılıçların sivri ucu tepeye değil Marcus'un baktığı yöne döner.
+- 6 kanat modunda yatay kılıç elde değil, Marcus'un biraz sağ önünde ve ondan ayrık durur; Marcus eliyle savurma hareketini yapmayı sürdürür.
+- Yumruk silüetleri hep dümdüz gelmez, bazıları eğimli gelir; Marcus'a bitişik değil, arada mesafeyle çıkar.
+- Aldatıcı klonların ayrıntısı [[Yetenek]] sayfasında.

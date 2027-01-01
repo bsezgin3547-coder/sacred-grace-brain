@@ -34,3 +34,10 @@ Yeni kayıt biçimi — tarih · karar / öneri / ertelendi · hangi kararın de
 - 2026-12-29 · [[24-Demo]] yetenekler, altı düşman rolü, boss, F8 ve arena görünümü onaylandı. [[Emanetler]] Üçüncü Göz saldırı alanı önizlemesiyle tanımlandı. [[25-Devir]] hazır.
 
 - 2026-12-29 · Karar · Hareket modu ayarlardan fare veya WASD olarak seçilir ve korunur. F8 yalnız arena değil bütün oynanabilir alanlarda çalışır. [[Kamera]] · [[24-Demo]] · [[G-codex-002]]
+
+- 2027-01-01 · Karar · İnfaz ultisi (%15 altı) tamamen holy auradan; gerçek mezar ve tabut yok. 4 holy klon (listedeki 5'in yerine). Ejderha ultisi bossun içinden geçmez. Yere bastırma mührü geri istenir, bekleme süreleri düşer. [[Yetenek]]
+- 2027-01-01 · Karar · Miranda'nın iyileştirme yeteneği yok. Yoldaş dövüş düzeni, Marcus–Demether ortak saldırıları ve replikleri. [[Yoldas-AI]] · [[Emanetler]]
+- 2027-01-01 · Karar · Çan ve haç yerinde kalır; kılıç ve yıldırım davranış düzeltmeleri. [[Savas]]
+- 2027-01-01 · Karar / deneme · Kamera istekleri ve TPS denemesi. [[Kamera]] Arena Esc menüsü ve yükleme ekranı. [[Arayuz]]
+- 2027-01-01 · Karar · Kanat modunda koşmak yerine süzülme, gidiş yönüne eğilip alçalarak ilerleme. Binek koşusu daha yumuşak, ruhani. Görmek için F8'de küreleri sürekli dolu tutan ayar.
+- 2027-01-01 · Açık · Zıplama, dash bedelleri, kitap duruşu. [[Acik-Kararlar]]

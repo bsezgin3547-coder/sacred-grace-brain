@@ -23,3 +23,5 @@
 Holy bütün canlı türlerine hasar verir. Ayrı hasar türü olan Beyaz Alev özellikle iblislere ve lanetli canlılara karşı güçlüdür. Maske yalnızca iblisleri etkiler.
 
 Miranda, Üçüncü Göz ile yaklaşan tehdidi takıma bildirir, kül askerlerini yönlendirir ve ışıkla düşmanları kör edebilir. Pray ile takım güçlendirmesi ve savunma sağlar. Miracle Book ilerledikçe seçeneklerini genişletir. İblislere özgü dua etkileri korunur. [[16-Farm]]
+
+**1 Ocak 2027 (Baran).** Miranda'nın iyileştirme yeteneği yoktur.

@@ -12,3 +12,17 @@
 
 
 [[Ordu]] · [[Denge]]
+
+## Baran kararları · 1 Ocak 2027
+- **İnfaz ultisi (yeni).** Canı %15'in altındaki hedefi tek vuruşta öldürür. Her öğe holy auradandır; gerçek mezar, tabut ya da taş nesne değildir. Sahne sırası:
+  1. Hedefin tepesinde, yüksekte büyük bir çan çalar. Geniş alanda küçük, haçlı mezar taşları belirir. Gökte keman ve arp çalan, büyükçe, bebek silüetli melekler durur.
+  2. Zincirler hedefi gövdesinin ortasından ve kollarından bağlar.
+  3. Yerden, aralarında boşluk olan tabut kapakları yükselip kapanır.
+  4. Melekler ellerinde beliren mızraklarla boşluklara hücum eder.
+  5. Alt ucu sivri dev bir haç tepeden tabutun içine iner, hedef ölür.
+  - Müzik olarak arkaya senfoni eklenecek.
+- **Holy klon (yeni).** Marcus'tan 4 holy klon çıkıp farklı yönlere dağılır, düşmanın kafasını karıştırır. Saldıramaz, tek vuruşta yok olur. (Listede 5 yazıyordu; son mesajdaki 4 geçerli.)
+- **Ejderha ultisi ve boss.** Hedef boss ise içinden geçip gitmez; ona çarpmaya devam eder ve sürekli hasar verir. Yukarıdaki "tek vuruş" kuralının boss istisnasıdır.
+- **Yere bastırma mührü.** Rakibin altında mühür çıkar; rakip zincirlenip yere çekilir. Baran yeteneğin oyundan silinmiş gibi göründüğünü söyledi, geri istiyor.
+- **Bekleme süreleri** şu an çok yüksek, düşürülecek; adrenalin zaten sınırlıyor. Gerekirse sonra yeniden ayarlanır.
+- **Mutlak savunma kalkanı** açıkken Marcus kalkanın dışına çıkamaz ve çağırma animasyonu yapar. (Baran "buda kalkanı" dedi; bu yeteneğe eşleme yorumdur.)
