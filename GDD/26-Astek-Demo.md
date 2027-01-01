@@ -6,6 +6,7 @@
 - Ufak bir açık alan, gerçek level design. Terk edilmiş, ormanın yuttuğu, yosunlu duvarlı Astek mimarisi. Zemin arazi sistemiyle, boss yeri kare seramik döşeme.
 - Başlangıç at arabasında, oyun içi canlı sinematik, kısa diyalog. Render video yok. Ateş başı ya da doğrudan araba, ikisi de olur.
 - Mob: kırmızı tenli, vücudunda dikenli sarmaşık olan düşmanlar.
+- Baran'ın verdiği mob modelleri (1 Ocak 2027), oyunda hazır: zombi düz mob (`hortlak_savasci`), boynuzlu iblis elit (`iblis_tank_elit`), Malgorath boss (`iblis_tank_boss`, yeşil efektler). Can, hasar ve süreler geçici. [[R-demo-moblari-001]]
 - Amaç boss'u öldürüp yeşil taşı almak. Taşın alnında olması fikir, kesin değil.
 - Isolde, Miranda ve Marcus'un büyük yenilemeleri çok sonraya kaldı.
 
