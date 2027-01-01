@@ -21,6 +21,12 @@
 - Süren alan `over` ile biter; `end` yalnız yetenek toparlanmasının sonudur.
 - Exe çıkarılmadı.
 
+## Oynayış düzeltmeleri (2027-01-01, Baran'ın listesi 1, 3, 5, 6, 8, 9, 12, 13 ve Buda kalkanı)
+- [PR #86](https://github.com/bsezgin3547-coder/sacred-grace/pull/86). Çan, haç ve kubbe çağrıldığı yerde kalır; oyuncu kubbeden çıkamaz.
+- Ejder boss'ta durup 2,2 sn vurur (`hold`, `ram_every`, `ram`); boss ölürse yoluna devam eder.
+- Yıldırım vurulan hedefe kilitlenir, 3 kol serbest. Kılıç yağmuru yükselip dalar. 6 kanat kılıcı elden uzakta. Yumruklar beş ayrı yoldan gelir.
+- Yeni yetenek `pin` (Yere mıhlama) ve `pin` durumu, efekt `GroundPin`. Geçmişte ayrı bir sürümü bulunamadı, tarifle kuruldu. Yoldaş replikleri `"pin" in unit.statuses` ile bağlanabilir.
+
 ## Teknik kararlar
 - Yer izleri ortak `ScarField` ile parçalardan rastgele kuruluyor; iki çizim çağrısı, sınırlı iz sayısı. Bazı parçalar PR #47 decal atlasından.
 - Modeller betikle üretiliyor (`tools/`), dış asset yok. Bütün figürler ortak aura malzemesini kullanıyor.
