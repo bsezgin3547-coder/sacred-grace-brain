@@ -20,7 +20,27 @@
 
 Sonraki adım: seçilen plan gri 3B kurulur, oyun kamerasından görüntü alınır, Baran boyatır, asset listesi boyalı resimden çıkar.
 
+## 2 Ocak 2027 · Plan C seçildi
+- Baran Plan C'yi (Teraslar) seçti. Gri 3B hâli kuruldu, üretimi `tools/region/astek/` içinde. Kotlar 0, 2, 4, 6 m; boss avlusu 44 × 44 m, arkasında piramit. Rota 171 m.
+- Ölçüm: kamp açıklıkları 27–45 m, boss 40 m. Harita geneli 24 m açıklık %48 (sınır %60), teras duvarları böldüğü için; kamp yerleri yeterli. Oyunda denenmedi.
+- Moblar: zombi, boynuzlu elit, boss Malgorath ([[R-demo-moblari-001]]).
+- Gri görüntüler `astek-demo/gri/`, Baran boyatacak.
+
+**Baran'ın modelleri** (`astek-demo/modeller/` ve proje klasörünün kökü; lisans ve atıfı Baran sonra toplu verecek)
+| Model | Yer |
+|---|---|
+| Takvim taşı (Världskulturmuseerna, 4K) | Boss avlusunun ortası |
+| Kafatası | Büyük taş kafa, boss merdivenleri |
+| Monument, idol 6 | Dev anıt ve dikili taşlar |
+| Tepetlacalli kutusu, kapaklı | Sandık (açık ve kapalı hâl) |
+| Podium | Üst meydan |
+| Yeşil taşlı yüzük | Boss'un yeşil taşı ya da ödül yüzük |
+| Temple | Yalnız sütun ve kapı parçaları, uzak dekor |
+| İkinci takvim taşı | Yedek, kırık duvar kabartması |
+| Chacmool | Beklemede: dosyadaki lisans CC BY-NC-ND, satış ve değişiklik yasak |
+
+**Eksik:** geniş yapraklı ağaç, sarmaşık, yer bitkisi, kapalı araba ve at, yılan başı, taş mangal. Duvar, merdiven, piramit ve seramik bizde üretilecek.
+
 ## Açık
-- Plan seçimi.
-- Kırmızı mobun kaynağı. Depoda ve notlarda sarmaşıklı bir tasarım yok; Baran'ın yüklediği kırmızı iblis büstü olabilir.
+- Boyalı resim Baran'dan gelecek.
 - Eski demo, yeni bölüm açılır hâle gelince silinir (öneri).
