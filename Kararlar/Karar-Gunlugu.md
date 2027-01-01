@@ -41,3 +41,4 @@ Yeni kayıt biçimi — tarih · karar / öneri / ertelendi · hangi kararın de
 - 2027-01-01 · Karar / deneme · Kamera istekleri ve TPS denemesi. [[Kamera]] Arena Esc menüsü ve yükleme ekranı. [[Arayuz]]
 - 2027-01-01 · Karar · Kanat modunda koşmak yerine süzülme, gidiş yönüne eğilip alçalarak ilerleme. Binek koşusu daha yumuşak, ruhani. Görmek için F8'de küreleri sürekli dolu tutan ayar.
 - 2027-01-01 · Açık · Zıplama, dash bedelleri, kitap duruşu. [[Acik-Kararlar]]
+- 2027-01-01 · Deneme · Yoldaş yapay zekâsının ilk sürümü oyunda. [[Yoldas-AI]] · [[Dusman]]

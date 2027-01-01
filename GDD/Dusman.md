@@ -16,3 +16,5 @@
 [[Yoldas-AI]] · [[Ordu]]
 
 Elit özellik havuzu, gizli denge ve ansiklopedi için [[17-Etkiler]].
+
+**Oyunda ([PR 93](https://github.com/bsezgin3547-coder/sacred-grace/pull/93)).** Kim kime saldırır kuralı arenada ve demoda çalışıyor; liderli sürüler hâlâ lidere en yakın olana gider. Görünmez suikastçı (insan, vampir) eklendi; arenada F8 panelinden çıkar, modeli yok. Kurtlar suikastçı sayılmaz, sürüyle çevreler.

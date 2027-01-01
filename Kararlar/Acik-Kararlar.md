@@ -23,7 +23,7 @@
 - [ ] Yaklaşık yedi aktif yetenek, normal saldırı maliyetinin miktarı, genel parry, Üçüncü Göz prototipi ve denge.
 - [ ] Eski bölgelere dönüş ve araba geliştirmelerinin zamanı.
 - [ ] Eski ilişki özetinden hangi karakter yolları taşınacak? Miranda’nın kontrolü bazı seçenekleri kilitleyebilir mi? Demeter ayrılabilir mi?
-- [ ] F1–F4 dağılımı için öneri sırasıyla burada dur, beni koru, şuraya saldır, serbest savaş. Geliştirici paneli F8 olarak belirlendi.
+- [ ] F1–F4 oyunda sırasıyla serbest, burada dur, beni koru, şuraya saldır ([[Yoldas-AI]]). Eski öneri serbesti F4'e koyuyordu; Baran oynayıp onaylayacak. Geliştirici paneli F8 olarak belirlendi.
 - [ ] Gider tutarları, diğer maaşlı yoldaşlar, parasız kalmanın sonuçları, araba kapasitesi ve zorunlu han gecelerinin koşullarını belirle.
 - [ ] [[18-Ekipman]] taş tarifi ve sökme kuralları, çarkın olasılıkları ve 7 parça etkisi açık. Parçalama ve büyüleme ertelendi.
 - [ ] Yakınlaştırma sınırlarını ve saldırırken hareket hızındaki küçük düşüşü oynayarak ayarla. İksir kısayollarını belirle.
