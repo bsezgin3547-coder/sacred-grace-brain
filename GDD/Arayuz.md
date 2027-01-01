@@ -18,3 +18,8 @@
 [[19-Iksirler]] için üç hızlı kullanım yuvası bulunur. Savaş sırasında yuvalara atanan iksirler değiştirilemez.
 
 F8 geliştirici panelinin kapsamı [[24-Demo]] içinde. Normal oyunda düşman saldırısı öncesi zemin işareti yalnızca [[Emanetler|Üçüncü Göz]] açıkken görünür.
+
+## Baran kararları · 1 Ocak 2027
+- Arenada Esc oyundan çıkarmaz, normal Esc menüsünü açar.
+- Yükleme ekranı yapılacak. Görselleri Baran verecek; düz resim olmasın, sağ altta dönen haç simgesi gibi hareketli bir öğe olsun.
+- Arayüz bitirilecek: hangi ekranların gerektiği ve hangisinin kodla, hangisinin görselle yapılacağı önerilecek.

@@ -9,3 +9,11 @@
 
 
 [[Iliskiler]] · [[Dusman]]
+
+## Baran kararları · 1 Ocak 2027
+- **Miranda'nın iyileştirme yeteneği yoktur.**
+- **Dövüş düzeni.** Miranda durup dua eder, Isolde onu korur; Marcus ve Demether önde savaşır. Marcus yoldaşları F1–F4 ile yönlendirir (komut dağılımı [[Acik-Kararlar]]).
+- **Marcus → Demether.** Marcus rakipleri yerine mıhlarsa Demether hızla gelip saldırır ve "Aferin evlat" gibi bir replik söyler.
+- **Demether → Marcus.** Demether rakipleri havaya fırlatırsa "Sen de evlat" gibi bir replik söyler; Marcus havadakilere saldırıp ek hasar verir.
+- **Uyarı.** Görünmez düşmanlar saldırırken Miranda arkadan uyarabilir.
+- Düşman hedef önceliği [[Dusman]] sayfasındaki gibidir.

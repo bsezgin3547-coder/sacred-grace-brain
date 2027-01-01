@@ -21,3 +21,5 @@
 **30 Aralık 2026 · Kullanıcı test prototipi kararı (önceki sabit kamera kararının yerini bu denemede alır).** Fare tekerleği geniş zoom, orta tık varsayılan kameraya dönme, Ctrl+sağ fare basılı sürükleme yatay dönüş. WASD dash hareket yönünde, normal hareket koşu, diyalog yakın planına ve geri dönüşe smooth geçiş. Görüşü kapatan yüksek duvarın zeminden yaklaşık Marcus boyunun %120'sine kadar alt bölümü görünür; yalnız üst görüş engelleyici bölüm fade/cutaway. Çarpışma ayak izi görünür kalır. Ayrı etkileşim tuşu ile dungeon/bölge geçişi. [[G-codex-010]] ile prototip doğrulaması bekleniyor.
 
 **31 Aralık 2026 · Kullanıcı onayı.** Serbest zoom ve Ctrl+sağ fare döndürme normal oyunda da açık kalır, F8 gerektirmez. Fareyle harekette sağ tuş basılı tutulunca karakter imleci canlı izler.
+
+**1 Ocak 2027 · Baran'ın istekleri (kamera çalışması sürüyor).** poe2 ve Diablo 4 araştırılacak. Varsayılan uzaklık biraz daha geriden bakılabilsin, efektler net görünsün; Marcus sürekli tam ortada olmayabilir (emin değil). Ctrl+sağ tık yatayın yanında dikey açıyı da değiştirsin; orta tık varsayılana döndürsün. Merak için basit bir TPS modu denensin.
