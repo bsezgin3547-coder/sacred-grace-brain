@@ -41,6 +41,13 @@ Sonraki adım: seçilen plan gri 3B kurulur, oyun kamerasından görüntü alın
 
 **Eksik:** geniş yapraklı ağaç, sarmaşık, yer bitkisi, kapalı araba ve at, yılan başı, taş mangal. Duvar, merdiven, piramit ve seramik bizde üretilecek.
 
+## 2 Ocak 2027 · Zemin
+- Boyalı resimler geldi (`astek-demo/boyali/`). Hedef tarz koyu, düzgün kareli boss resmi.
+- Arazi tek parça mesh, sekiz katmanlı boya; kare taşlar 2 m, 16 çeşit; duvar ve piramit taş örgü. Kaynak `assets/aztec01/`, üretim `tools/region/astek/`. Görüntüler `astek-demo/zemin/`.
+- Takvim taşı, kafatası, anıt ve idol haritaya kondu. Podium ve tepetlacalli henüz konmadı.
+- Ağaç, bitki, yılan başı, mangal, çömlek ve araba Codex'te üretiliyor (`astek-demo/asset-promptlari.md`). Haritadaki ağaç ve araba yer tutucu.
+- Oyuna bağlı değil; gerçek ekran kartında hız ölçülmedi.
+
 ## Açık
-- Boyalı resim Baran'dan gelecek.
+- Codex modelleri Baran'dan gelecek.
 - Eski demo, yeni bölüm açılır hâle gelince silinir (öneri).
