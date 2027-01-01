@@ -13,6 +13,7 @@ Yalnız Windows, Godot 4.8. Oynanan: arena, geniş graybox demo haritası ve ma�
 - **Kamera:** zoom ve Ctrl+sağ tık döndürme her haritada (PR 62).
 - **Karakterler:** Marcus yeni gövde, kutsal kol ve kıyafetiyle, boy 1,82 m (PR 88, [[R-marcus-oyunda-002]]), Isolde geçici kıyafetle (PR 78), Miranda kaba hâliyle (PR 85) oyunda. Diyalogda jest ve mimik (PR 67).
 - **Düşman ve eşya:** uçan iblis, trol, cehennem köpeği, kurt ve ortak tepkiler (PR 74, 75); 19 yüzük (PR 79); okçu siper davranışı (PR 59).
+- **Yoldaş yapay zekâsı:** dizilim, F1–F4, ortak saldırılar, replikler, düşman hedef önceliği, görünmez suikastçı ([PR 93](https://github.com/bsezgin3547-coder/sacred-grace/pull/93)). Sayılar geçici. [[Yoldas-AI]]
 - **Altyapı:** demo FPS düzeltmesi (PR 63), bölge pişirme ve denetim araçları, asset lisans listeleri (PR 69).
 - **Hazır ama oyuna bağlı değil:** arazi, atmosfer, decal, mağara paketi, çevre objeleri, sivil kıyafet kataloğu, materyaller. Çoğu görsel onay bekliyor.
 
@@ -26,7 +27,7 @@ Yalnız Windows, Godot 4.8. Oynanan: arena, geniş graybox demo haritası ve ma�
 
 ## Sırada
 1. **Yeni yetenekler:** infaz ultisi, 4 holy klon. [[Yetenek]]
-2. **Yoldaş yapay zekâsı:** F1–F4, ortak saldırılar, replikler. [[Yoldas-AI]] · [[Dusman]]
+2. **Yoldaş ince ayarı:** Baran oynadıktan sonra; taslak repliklerin onayı. [[Yoldas-AI]]
 
 ## Baran'dan beklenen
 - Açık tasarım soruları: [[Acik-Kararlar]] (en başta zıplama, dash bedelleri ve kitabın buff'ı).
