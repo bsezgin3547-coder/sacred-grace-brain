@@ -26,3 +26,4 @@
 - **Yere bastırma mührü.** Rakibin altında mühür çıkar; rakip zincirlenip yere çekilir. Baran yeteneğin oyundan silinmiş gibi göründüğünü söyledi, geri istiyor.
 - **Bekleme süreleri** şu an çok yüksek, düşürülecek; adrenalin zaten sınırlıyor. Gerekirse sonra yeniden ayarlanır.
 - **Mutlak savunma kalkanı** açıkken Marcus kalkanın dışına çıkamaz ve çağırma animasyonu yapar. (Baran "buda kalkanı" dedi; bu yeteneğe eşleme yorumdur.)
+- **Kodda (PR 94).** İnfaz ultisinin adı Son Hüküm: %15 üstünde ağır hasar, küçük boss ölür, adı ya da unvanı olan boss yalnız ağır hasar alır (öneri, Baran'ın cevabı bekleniyor). Klonlar 7 saniye yaşar. Bütün sayılar geçici. [[R-infaz-klon-001]]

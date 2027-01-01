@@ -9,6 +9,7 @@ Yalnız Windows, Godot 4.8. Oynanan: arena, geniş graybox demo haritası ve ma�
 ## Biten (kodda, çoğu Windows'ta denenmedi)
 - **Dövüş:** sol/sağ tık düzeni, 6 kanat saldırıları, çan, beyaz alev (ilk deneme); bütün yeni kutsal efektler ve yetenekler oyunda (PR 71, 77, 83). Hasar, süre ve bedeller geçici. [[Savas]]
 - **Hareket:** yumuşak ruhani binek, iki dash, kanatla süzülme, sol elde dua kitabı (PR 90). Ayrıntı aşağıdaki açık kararlarda. [[Kamera]]
+- **Yeni yetenekler:** Son Hüküm (infaz ultisi) ve 4 kutsal klon (PR 94, [[R-infaz-klon-001]]). Tuşu Tab'dan atanır; senfoni bekleniyor.
 - **Arayüz:** Tab yetenek ağacı, tuş atama, sade HUD (PR 81).
 - **Kamera:** zoom ve Ctrl+sağ tık döndürme her haritada (PR 62).
 - **Karakterler:** Marcus yeni gövde, kutsal kol ve kıyafetiyle, boy 1,82 m (PR 88, [[R-marcus-oyunda-002]]), Isolde geçici kıyafetle (PR 78), Miranda kaba hâliyle (PR 85) oyunda. Diyalogda jest ve mimik (PR 67).
@@ -26,13 +27,13 @@ Yalnız Windows, Godot 4.8. Oynanan: arena, geniş graybox demo haritası ve ma�
 | Demether görünüm düzeltmesi | Baran'ın onayını bekleyecek; mağaza taslağı [PR 68](https://github.com/bsezgin3547-coder/sacred-grace/pull/68) |
 
 ## Sırada
-1. **Yeni yetenekler:** infaz ultisi, 4 holy klon. [[Yetenek]]
-2. **Yoldaş ince ayarı:** Baran oynadıktan sonra; taslak repliklerin onayı. [[Yoldas-AI]]
+1. **Yoldaş ince ayarı:** Baran oynadıktan sonra; taslak repliklerin onayı. [[Yoldas-AI]]
 
 ## Baran'dan beklenen
 - Açık tasarım soruları: [[Acik-Kararlar]] (en başta zıplama, dash bedelleri ve kitabın buff'ı).
 - Görsel onaylar: Miranda'nın son görünümü, Isolde'nin yüzü ve kıyafeti, yeni efektler, asset mağazasındaki paketler.
 - Yükleme ekranı görselleri (Baran verecek).
+- Son Hüküm: hikâye boss'u %15 altında ölsün mü (şimdilik hayır), senfoni dosyası.
 - Windows çizici ölçüm dosyası (`CiziciOlcumu`, [[R-renderer-lab-001]]).
 
 ## Açık PR'lar (sacred-grace)
