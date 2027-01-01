@@ -30,7 +30,7 @@ Yalnız Windows, Godot 4.8. Oynanan: arena, geniş graybox demo haritası ve ma�
 1. **Yoldaş ince ayarı:** Baran oynadıktan sonra; taslak repliklerin onayı. [[Yoldas-AI]]
 
 ## Baran'dan beklenen
-- Açık tasarım soruları: [[Acik-Kararlar]] (en başta zıplama, dash bedelleri ve kitabın buff'ı).
+- Açık tasarım soruları: [[Acik-Kararlar]] (en başta zıplama, dash bedelleri ve kitabın duruşu).
 - Görsel onaylar: Miranda'nın son görünümü, Isolde'nin yüzü ve kıyafeti, yeni efektler, asset mağazasındaki paketler.
 - Yükleme ekranı görselleri (Baran verecek).
 - Son Hüküm: hikâye boss'u %15 altında ölsün mü (şimdilik hayır), senfoni dosyası.

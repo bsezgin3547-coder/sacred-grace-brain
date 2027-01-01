@@ -5,7 +5,7 @@
 ## 1 Ocak 2027'den açık kalanlar
 - [ ] Serbest zıplama eklensin mi? Baran öneri istedi.
 - [ ] Dash bedelleri. Baran'ın taslağı: basılı tutunca kanatla uzun dash (1 ya da 1,5 baklava), kısa basınca takla ya da uzun adım (yarım ya da 1). Oyunda deneme değeri (PR 90): kısa adım yarım, uzun dash toplam 1 baklava. Baran onayı bekliyor.
-- [ ] Sol elde sürekli Holy Book duruşu: yalnız bazı büyülerde mi, tuşla açılan güçlendirme mi, savaşta kalıcı mı? Baran görüş istedi. Oyunda deneme (PR 90): savaşta hep elde, yetenekte açılır, Y tuşu 8 sn hasar +%10 verir, 20 sn bekleme. Buff'ın etkisi geçici, Baran seçecek.
+- [ ] Sol elde sürekli Holy Book duruşu: yalnız bazı büyülerde mi, tuşla açılan güçlendirme mi, savaşta kalıcı mı? Baran görüş istedi. Oyunda deneme (PR 90): savaşta hep elde, yetenekte açılır, Y tuşu 6 m içindeki iblisleri 4 sn kör eder ve yavaşlatır, 20 sn bekleme (Baran şimdilik kabul etti, PR 95). Açık kalan: duruşun kalıcı olup olmayacağı.
 - [ ] İnfaz ultisi bosslara da işler mi?
 - [ ] Miranda için ek efektler: konuşulanlar hatırlanmıyor, Baran öneri istedi.
 - [ ] [[Kopus]] açılış diyaloğundaki "Seni iyileştirebilirim" repliği, Miranda'nın iyileştirme yeteneği olmaması kararıyla çelişebilir. Hikâye metni değiştirilmedi.
