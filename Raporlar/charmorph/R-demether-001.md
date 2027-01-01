@@ -18,3 +18,10 @@
 - Model: 161.562 / 56.023 üçgen, proje dosyalarında `demether/model/gotik_v2/`; ara veriler `demether/kaynak/v5/`.
 - Godot 4.4.1 ayrı test projesinde duruş, yürüme, koşma karesi denendi. Oyunun içinde denenmedi, depo testleri çalıştırılmadı.
 - Eksik: koşuda etek arkasında bacak açıklığı (kumaş kemiği gerek), topuklu 1,96 m hali.
+
+## Güncelleme: 2027-01-01
+- Saç çizgisi, şakak, cilt dokusu, göz makyajı, koyu siyah ve etek arkası düzeltildi. Durum: baran onayı bekliyor, oyuna bağlı değil.
+- Model: `demether/model/gotik_v3/` (161.561 / 56.023 üçgen). Ara veriler `demether/kaynak/v6/`.
+- Siyah, orijinal ölçümün yaklaşık 0,6 katı parlaklıkta; mürdüm orijinal ölçümde.
+- Koşunun dört anı Godot test projesinde denendi: uyluk kapalı, diz tam bükülünce baldır etekten çıkıyor. Ağırlık ayarı yetmedi, kumaş fiziği ya da etek kemiği gerek.
+- Kapsam dışı: topuklu 1,96 m hali.
