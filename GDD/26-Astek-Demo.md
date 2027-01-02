@@ -61,5 +61,5 @@ Sonraki adım: seçilen plan gri 3B kurulur, oyun kamerasından görüntü alın
 - Eski demo menüden çıktı, dosyaları duruyor.
 
 ## Açık
-- Sırada: giriş sahnesi (araba, kısa konuşma).
+- Giriş sahnesi hazır: oyun içi, yaklaşık 37 sn. Tapınaktan arabaya uçuş, ekibin yürüyüşü, yakın plan konuşma. Boşluk satırı, Esc sahneyi geçer; yeni oyunda bir kez oynar. Metin ve yerler oyun deposunda `data/astek_intro.json`. Replikler taslak, Baran bakacak. Baran bu sahnede 2D portre yerine yakın plan yüz istedi.
 - Eski demo, yeni bölüm açılır hâle gelince silinir (öneri).
