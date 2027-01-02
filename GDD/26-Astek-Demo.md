@@ -58,8 +58,7 @@ Sonraki adım: seçilen plan gri 3B kurulur, oyun kamerasından görüntü alın
 - Dört grup: 28 zombi, 4 boynuzlu iblis. Boss Malgorath (5200 can). Yenilince yeşil taş düşüyor, alınca demo bitiyor.
 - Ölünce son temizlenen gruptan devam; ölen moblar geri gelmiyor, boss baştan başlıyor.
 - Otomatik oyuncu bölümü baştan sona bitirdi; boss dövüşü 42 sn. Zorluk insan eliyle denenmedi. Sayılar `data/astek.json`.
-- Eski demo menüden çıktı, dosyaları duruyor.
+- Eski demo rotası silindi (Baran istedi). Bölge geçişi, araba yolculuğu ve kamp sistemi kodda duruyor, yalnız testlerde kullanılıyor.
 
 ## Açık
 - Giriş sahnesi hazır: oyun içi, yaklaşık 37 sn. Tapınaktan arabaya uçuş, ekibin yürüyüşü, yakın plan konuşma. Boşluk satırı, Esc sahneyi geçer; yeni oyunda bir kez oynar. Metin ve yerler oyun deposunda `data/astek_intro.json`. Replikler taslak, Baran bakacak. Baran bu sahnede 2D portre yerine yakın plan yüz istedi.
-- Eski demo, yeni bölüm açılır hâle gelince silinir (öneri).
