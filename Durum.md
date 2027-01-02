@@ -1,7 +1,7 @@
 # Sacred Grace · Durum
 [[Basla]] · [[Dizin]] · [[Karar-Gunlugu]] · [[Acik-Kararlar]]
 
-**Son güncelleme: 1 Ocak 2027.** Yeni sohbet önce yalnız bu sayfayı okur, sonra yalnız işinin GDD sayfasına gider. İşi biten ya da karar alan sohbet burayı kısaca günceller; ayrıntı rapora, eski satırlar [[Durum-2026-12-28-31|arşive]] gider.
+**Son güncelleme: 2 Ocak 2027.** Yeni sohbet önce yalnız bu sayfayı okur, sonra yalnız işinin GDD sayfasına gider. İşi biten ya da karar alan sohbet burayı kısaca günceller; ayrıntı rapora, eski satırlar [[Durum-2026-12-28-31|arşive]] gider.
 
 ## Nerede duruyoruz
 Yalnız Windows, Godot 4.8. Oynanan: arena, geniş graybox demo haritası ve mağara. Demo hâlâ prototip; Baran oynayıp düzeltme listesi yazdı (1 Ocak).
@@ -17,6 +17,7 @@ Yalnız Windows, Godot 4.8. Oynanan: arena, geniş graybox demo haritası ve ma�
 - **Astek demo mobları:** zombi (düz), boynuzlu iblis (elit) ve Malgorath (boss, yeşil efektli beş saldırı) arenada (PR 96, [[R-demo-moblari-001]]). Sayılar geçici, Baran bakmadı.
 - **Yoldaş yapay zekâsı:** dizilim, F1–F4, ortak saldırılar, replikler, düşman hedef önceliği, görünmez suikastçı ([PR 93](https://github.com/bsezgin3547-coder/sacred-grace/pull/93)). Sayılar geçici. [[Yoldas-AI]]
 - **Altyapı:** demo FPS düzeltmesi (PR 63), bölge pişirme ve denetim araçları, asset lisans listeleri (PR 69).
+- **Yükleme ve "Yanıt vermiyor":** Windows uyarısının nedeni Godot 4.8 hatasıydı, küçük kütüphaneyle giderildi (gerçek Windows'ta denendi). Sahne geçişleri `Curtain.travel` ile: perde hemen açılır, arkada yükler; moblar ve efektler perde arkasında derlenir ([PR 103](https://github.com/bsezgin3547-coder/sacred-grace/pull/103)). Yeni sahne ya da efekt ekleyen bu yolu kullanır. 1050 Ti'de Baran denemedi.
 - **Hazır ama oyuna bağlı değil:** arazi, atmosfer, decal, mağara paketi, çevre objeleri, sivil kıyafet kataloğu, materyaller. Çoğu görsel onay bekliyor.
 
 ## Süren
@@ -42,7 +43,7 @@ Yalnız Windows, Godot 4.8. Oynanan: arena, geniş graybox demo haritası ve ma�
 68 Demether · 65 Marcus savaş zırhı (görsel onay) · 76 sonbahar ağaçları · 60 ikonlar · 58 Miranda LOD · 57 düşman modelleri · 36 köy modülleri · 24, 19, 15 eski karakter editörü işleri.
 
 ## Bilinen sorunlar ve kurallar
-- Gerçek Windows ekran kartında FPS ölçülmedi. Baran efektlerde belirgin düşüş görmediğini söyledi (ilk kullanımda kısa takılma).
+- Gerçek Windows ekran kartında FPS ölçülmedi. Baran (1050 Ti) kalabalık dövüşte düşüş görmedi, GPU %55–75.
 - Miranda: hareket ederken çorap altından ten görünüyor, saç çizgisi kırık.
 - Yayından önce değişmeli: Marcus ve Isolde saçı (Yasak lisans), kurt gövdesi (kaynağı belirsiz). Künye ekranı yok.
 - Exe yalnız Baran isteyince "Windows sürümü" iş akışı elle çalıştırılarak çıkar.
