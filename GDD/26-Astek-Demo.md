@@ -53,6 +53,13 @@ Sonraki adım: seçilen plan gri 3B kurulur, oyun kamerasından görüntü alın
 - Araba geçici (Carriage, Farkhad, CC BY 4.0). Baran kendi arabasını sonra detaylı yapacak. **At şimdilik yok** (Baran).
 - Karakteri örten ağaç kesiliyor; ayrı denemede doğrulandı, oyunda denenmedi.
 
+## 2 Ocak 2027 · Oynanır hâl
+- Menüdeki **Demo** artık bu bölümü açıyor. Ekip (Demether dahil) arabanın önünde başlıyor.
+- Dört grup: 28 zombi, 4 boynuzlu iblis. Boss Malgorath (5200 can). Yenilince yeşil taş düşüyor, alınca demo bitiyor.
+- Ölünce son temizlenen gruptan devam; ölen moblar geri gelmiyor, boss baştan başlıyor.
+- Otomatik oyuncu bölümü baştan sona bitirdi; boss dövüşü 42 sn. Zorluk insan eliyle denenmedi. Sayılar `data/astek.json`.
+- Eski demo menüden çıktı, dosyaları duruyor.
+
 ## Açık
-- Sırada: haritayı oyuna bağlamak, mobları ve ekibi koymak, sonra giriş sahnesi.
+- Sırada: giriş sahnesi (araba, kısa konuşma).
 - Eski demo, yeni bölüm açılır hâle gelince silinir (öneri).
